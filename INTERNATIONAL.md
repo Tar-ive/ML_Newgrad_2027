@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**238** open roles
+**240** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-06 21:59 UTC_
+_Last refreshed: 2026-12-06 23:40 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -26,10 +26,11 @@ cliff after the first few days of a posting being live.
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | **today** | [Apply](https://joinbytedance.com/search/7670773781477394741) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[NVIDIA](https://www.nvidia.com)** | AI and Quant DevTech Engineer - New College Grad 2027 | Remote - Santa Clara, CA +2 | **1d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 | **Bureau of Reclamation** | FUL - Data Scientist | Lakewood, Colorado | **1d** | [Apply](https://usajobs.gov/job/894851500) |
 | **Johns Hopkins Applied Physics Laboratory** | AI Engineer | JHU/APL Main Facility | **1d** | [Apply](https://careers-jhuapl.icims.com/jobs/61276/job?in_iframe=1) |
-| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy / Stockholm, Sweden | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
+| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy +2 | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
 | **ByteDance** | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington / San Jose, California | **2d** | [Apply](https://joinbytedance.com/search/7714980060436498741) |
 | **Nvidia** | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | US, CA, Santa Clara | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
 | **Baseten** | AI Inference Engineer | London | **2d** | [Apply](https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546/application) |
@@ -40,7 +41,7 @@ cliff after the first few days of a posting being live.
 | **[Relativity](https://simplify.jobs/c/Relativity)** | Advanced AI Engineer | Illinois / Illinois, USA | **3d** | [Apply](https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | AI and Quant Devtech Engineer New Grad | California / NYC | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 | **Capgemini** | Junior Data & AI Engineer | New York / NYC | **3d** | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&career_job_req_id=603325) |
-| **Guidehouse** | Mathematical Biostatistician | MD, Bethesda | **3d** | [Apply](https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Mathematical-Biostatistician_47047) |
+| **Guidehouse** | Mathematical Biostatistician | MD, Bethesda | **4d** | [Apply](https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Mathematical-Biostatistician_47047) |
 | **[Circle K](https://www.circlek.com)** | Associate AI Scientist | India | **4d** | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Support-Office-India/Associate-AI-Scientist_R640399) |
 | **[IFF](https://www.iff.com/)** | Junior Data Scientist | China | **4d** | [Apply](https://iff.wd5.myworkdayjobs.com/en-US/iff_careers/job/Shanghai-IBP-China/Junior-Data-Scientist_R23282) |
 | **[BBVA](https://www.bbva.com)** | DATA SCIENTIST ASSOCIATE AI SOLUTIONS | Lima, Peru | **4d** | [Apply](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/Lima-San-Isidro/DATA-SCIENTIST-ASSOCIATE-AI-SOLUTIONS_JR00121852) |
@@ -98,6 +99,7 @@ and autonomy set.
 |---|---|---|---|---|
 | **ByteDance** | Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | San Jose, California | **today** | [Apply](https://joinbytedance.com/search/7673268418623293749) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | **today** | [Apply](https://joinbytedance.com/search/7670773781477394741) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[NVIDIA](https://www.nvidia.com)** | AI and Quant DevTech Engineer - New College Grad 2027 | Remote - Santa Clara, CA +2 | **1d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 | **ByteDance** | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington / San Jose, California | **2d** | [Apply](https://joinbytedance.com/search/7714980060436498741) |
 | **Nvidia** | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | US, CA, Santa Clara | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
@@ -134,7 +136,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | Seattle, Washington | 66d | [Apply](https://joinbytedance.com/search/7623550778255165701) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 66d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 | **[Adobe](https://www.adobe.com)** | 2027 University Graduate - Machine Learning Engineer | San Francisco, CA +4 | 72d | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 74d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 74d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **TikTok** | Model Optimization Specialist, DLO (KL) | Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, Malaysia | 74d | [Apply](https://lifeattiktok.com/search/7688608828722186501) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 75d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **ByteDance** | Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD) | Seattle, Washington / San Jose, California | 82d | [Apply](https://joinbytedance.com/search/7673946040656267573) |
@@ -200,7 +202,7 @@ new grads.
 |---|---|---|---|---|
 | **Bureau of Reclamation** | FUL - Data Scientist | Lakewood, Colorado | **1d** | [Apply](https://usajobs.gov/job/894851500) |
 | **Johns Hopkins Applied Physics Laboratory** | AI Engineer | JHU/APL Main Facility | **1d** | [Apply](https://careers-jhuapl.icims.com/jobs/61276/job?in_iframe=1) |
-| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy / Stockholm, Sweden | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
+| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy +2 | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
 | **[Aristocrat](https://www.aristocrat.com)** | Data Scientist | Barcelona, Spain | **3d** | [Apply](https://aristocrat.wd3.myworkdayjobs.com/en-US/aristocratexternalcareerssite/job/Barcelona-Spain/Data-Scientist_R0023128-1) |
 | **[marshmallow](https://www.marshmallow.co/)** | Junior Pricing Data Scientist | London, United Kingdom | **3d** | [Apply](https://jobs.ashbyhq.com/marshmallow/99c302d4-2772-4e23-bc03-55bfea905f66) |
 | **[Expedia Group](https://expediagroup.com/)** | Data Scientist I - Competitive Intelligence | London, United Kingdom | **3d** | [Apply](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1) |
@@ -209,7 +211,7 @@ new grads.
 | **[PayPal](https://www.paypal.com)** | Data Scientist | Chicago, IL +2 +5 | **3d** | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist_R0139174) |
 | **[Relativity](https://simplify.jobs/c/Relativity)** | Advanced AI Engineer | Illinois / Illinois, USA | **3d** | [Apply](https://kcura.wd1.myworkdayjobs.com/en-US/External_Career_Site/job/Illinois/Advanced-AI-Engineer_26-0536) |
 | **Capgemini** | Junior Data & AI Engineer | New York / NYC | **3d** | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=capgemitecP3&career_job_req_id=603325) |
-| **Guidehouse** | Mathematical Biostatistician | MD, Bethesda | **3d** | [Apply](https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Mathematical-Biostatistician_47047) |
+| **Guidehouse** | Mathematical Biostatistician | MD, Bethesda | **4d** | [Apply](https://guidehouse.wd1.myworkdayjobs.com/external/job/US---MD-Bethesda/Mathematical-Biostatistician_47047) |
 | **[Circle K](https://www.circlek.com)** | Associate AI Scientist | India | **4d** | [Apply](https://circlek.wd3.myworkdayjobs.com/en-US/circlekstorejobs/job/Support-Office-India/Associate-AI-Scientist_R640399) |
 | **[IFF](https://www.iff.com/)** | Junior Data Scientist | China | **4d** | [Apply](https://iff.wd5.myworkdayjobs.com/en-US/iff_careers/job/Shanghai-IBP-China/Junior-Data-Scientist_R23282) |
 | **[BBVA](https://www.bbva.com)** | DATA SCIENTIST ASSOCIATE AI SOLUTIONS | Lima, Peru | **4d** | [Apply](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/Lima-San-Isidro/DATA-SCIENTIST-ASSOCIATE-AI-SOLUTIONS_JR00121852) |
@@ -236,8 +238,8 @@ new grads.
 | **Zoom** | AI Engineer | Seattle (WA) | **6d** | [Apply](https://zoom.wd5.myworkdayjobs.com/Zoom/job/Seattle-WA/AI-Engineer_R19823-1) |
 | **Artellence** | Strong junior Machine learning engineer | Ukraine | **6d** | [Apply](https://djinni.co/jobs/842742-strong-junior-machine-learning-engineer/) |
 | **[Frontier Economics](https://simplify.jobs/c/Frontier-Economics)** | Junior Data Scientist | London, UK | **6d** | [Apply](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258) |
+| **[Safran.AI](https://www.safran-group.com/fr/societes/safran-ai)** | Junior Deep Learning Scientist - H/F | Paris, France | **7d** | [Apply](https://jobs.lever.co/safran-ai/934211e0-993c-49ec-998b-51fb586e32f8) |
 | **[Bosch](https://www.bosch.com/)** | Generative AI & Agent Systems Engineer | Bengaluru, India | 8d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163963058-generative-ai-agent-systems-engineer?oga=true) |
-| **[American Express GBT](https://www.amexglobalbusinesstravel.com)** | Commercial Data Science Analyst | United Kingdom | 8d | [Apply](https://travelhrportal.wd1.myworkdayjobs.com/en-US/jobs/job/United-Kingdom/Commercial-Data-Science-Analyst_J-85404) |
 | **[algo1](https://simplify.jobs/c/Algo1)** | Graduate Machine Learning Engineer | London, UK / London, United Kingdom | 9d | [Apply](https://jobs.ashbyhq.com/algo1/72ab70ec-fd98-44e5-97fc-a18588c88a04/application?embed=true) |
 | **[TensorOps](https://media.licdn.com)** | Junior Data Scientist | Portugal | 9d | [Apply](https://job-boards.eu.greenhouse.io/tensorops/jobs/5053913101) |
 | **[P&G - Procter & Gamble](https://us.pg.com)** | Data Scientist - Entry-Level | Panama | 9d | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/PANAMA-BUSINESS-CENTER/Data-Scientist--Entry-Level-_R000163080) |
@@ -257,7 +259,7 @@ new grads.
 | **DPHsoft** | Trainee / Junior Computer Vision and ML Engineer | Ukraine | 11d | [Apply](https://djinni.co/jobs/859861-trainee-junior-computer-vision-and-ml-enginee/) |
 | **[American Express](https://www.americanexpress.com)** | Analyst - Data Science | Gurugram, India | 11d | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016185) |
 | **[Accenture](https://www.accenture.com)** | AI/ML Computational Science Associate | Pune, India | 12d | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Pune/AI-ML-Computational-Science-Associate_AIOC-S01665346-1) |
-| **Guidehouse** | Data Scientist I | US - VA, Norfolk | 12d | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Norfolk/Data-Scientist-I_46799) |
+| **Guidehouse** | Data Scientist I | US - VA, Norfolk / VA, Norfolk | 12d | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Norfolk/Data-Scientist-I_46799) |
 | **Resurgent Capital Services** | Data Scientist I | SC - Greenville | 12d | [Apply](https://resurgent.wd1.myworkdayjobs.com/resurgent/job/sc---greenville/data-scientist-i_r0001377) |
 | **[CACI](https://www.caci.com)** | AI/ML Engineer | King of Prussia, PA +1 / King of Prussia, PA, US | 13d | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
 | **[Citi](https://www.citigroup.com)** | Junior Golang Engineer - Generative AI Platforms | London, United Kingdom | 13d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233) |
@@ -330,6 +332,7 @@ new grads.
 | **Pnc** | Data Scientist - Corporate & Institutional Banking | 9 Locations | 53d | [Apply](https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Data-Scientist---Corporate---Institutional-Banking_R216795-1) |
 | **[Continental AG](https://www.continental.com)** | Computer Vision Engineer | Hefei, China | 54d | [Apply](https://jobs.smartrecruiters.com/Continental/744000155159729-computer-vision-engineer?oga=true) |
 | **[KNOREX](https://knorex.com)** | MLOps Engineer | Ho Chi Minh City, Vietnam | 54d | [Apply](https://apply.workable.com/knorex/j/D80BDF2F84/) |
+| **[University of Texas at Austin](https://simplify.jobs/c/University-Of-Texas-Austin)** | Robotics and Autonomy Engineer | Texas | 54d | [Apply](https://utaustin.wd1.myworkdayjobs.com/UTstaff/job/PICKLE-RESEARCH-CAMPUS/Robotics-and-Autonomy-Engineer--ESA-_R_00048989-1) |
 | **[Cermati](http://www.cermati.com)** | Data Scientist - Risk Analytics & Modelling | Jakarta, Indonesia | 55d | [Apply](https://jobs.smartrecruiters.com/Cermaticom/744000154953329-data-scientist-risk-analytics-modelling?oga=true) |
 | **[Citi](https://simplify.jobs/c/Citigroup)** | Junior Software Engineer - Generative AI Platforms | London, UK | 59d | [Apply](https://citi.wd5.myworkdayjobs.com/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233) |
 | **[Coherent Solutions](https://coherentsolutions.lt)** | ML Engineer | Moldova / Georgia, USA +1 | 61d | [Apply](https://job-boards.eu.greenhouse.io/coherentsolutions/jobs/4975295101) |
