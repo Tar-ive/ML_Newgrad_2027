@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**230** open roles
+**232** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-07 15:46 UTC_
+_Last refreshed: 2026-12-07 17:32 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,11 +25,12 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | **1d** | [Apply](https://joinbytedance.com/search/7670773781477394741) |
 | **[NVIDIA](https://www.nvidia.com)** | AI and Quant DevTech Engineer - New College Grad 2027 | Remote - Santa Clara, CA +2 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 | **Bureau of Reclamation** | FUL - Data Scientist | Lakewood, Colorado | **2d** | [Apply](https://usajobs.gov/job/894851500) |
 | **Johns Hopkins Applied Physics Laboratory** | AI Engineer | JHU/APL Main Facility | **2d** | [Apply](https://careers-jhuapl.icims.com/jobs/61276/job?in_iframe=1) |
-| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy / Stockholm, Sweden | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
+| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy +2 | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
 | **ByteDance** | Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD) | Seattle, Washington / San Jose, California | **3d** | [Apply](https://joinbytedance.com/search/7714980060436498741) |
 | **Nvidia** | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 | US, CA, Santa Clara | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) |
 | **Baseten** | AI Inference Engineer | London | **3d** | [Apply](https://jobs.ashbyhq.com/baseten/56439678-00db-4d18-8ae8-80391adf0546/application) |
@@ -93,6 +94,7 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | San Jose, California | **1d** | [Apply](https://joinbytedance.com/search/7673268418623293749) |
 | **ByteDance** | LLM/AI Ops Development Engineer Graduate (Data Center Networking) - 2027 Start | San Jose, California | **1d** | [Apply](https://joinbytedance.com/search/7670773781477394741) |
 | **[NVIDIA](https://www.nvidia.com)** | AI and Quant DevTech Engineer - New College Grad 2027 | Remote - Santa Clara, CA +2 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
@@ -132,7 +134,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | Seattle, Washington | 67d | [Apply](https://joinbytedance.com/search/7623550778255165701) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 67d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 | **[Adobe](https://www.adobe.com)** | 2027 University Graduate - Machine Learning Engineer | San Francisco, CA +4 | 73d | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 74d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 74d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 75d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **ByteDance** | Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD) | Seattle, Washington / San Jose, California | 83d | [Apply](https://joinbytedance.com/search/7673946040656267573) |
 | **ByteDance** | AI Vision Research Engineer Graduate (Pico) - 2027 Start (PhD) | San Jose, California | 83d | [Apply](https://joinbytedance.com/search/7668433722454935861) |
@@ -187,7 +189,7 @@ new grads.
 |---|---|---|---|---|
 | **Bureau of Reclamation** | FUL - Data Scientist | Lakewood, Colorado | **2d** | [Apply](https://usajobs.gov/job/894851500) |
 | **Johns Hopkins Applied Physics Laboratory** | AI Engineer | JHU/APL Main Facility | **2d** | [Apply](https://careers-jhuapl.icims.com/jobs/61276/job?in_iframe=1) |
-| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy / Stockholm, Sweden | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
+| **[Visa](https://visa.com/)** | Data Science Graduate | Milan, Italy +2 | **2d** | [Apply](https://visa.wd5.myworkdayjobs.com/en-US/visa_early_careers/job/IT---Milan-Italy/Data-Science-Graduate_REF086089W) |
 | **[Aristocrat](https://www.aristocrat.com)** | Data Scientist | Barcelona, Spain | **3d** | [Apply](https://aristocrat.wd3.myworkdayjobs.com/en-US/aristocratexternalcareerssite/job/Barcelona-Spain/Data-Scientist_R0023128-1) |
 | **[Expedia Group](https://expediagroup.com/)** | Data Scientist I - Competitive Intelligence | London, United Kingdom | **3d** | [Apply](https://expedia.wd108.myworkdayjobs.com/en-US/search/job/UK---London/Data-Scientist-I--Competitive-Intelligence_R-110175-1) |
 | **[Shift Technologies](https://www.shift-technology.com)** | Data Scientist | Singapore | **3d** | [Apply](https://job-boards.greenhouse.io/shifttechnology/jobs/8220773003) |
@@ -295,6 +297,7 @@ new grads.
 | **Amgen** | Associate AI Engineer, OI&A | US - California - Thousand Oaks | 41d | [Apply](https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Associate-AI-Engineer--OI-A_R-255988) |
 | **Fuel Cycle** | Associate AI Engineer (Onsite in Los Angeles) | Los Angeles Office | 41d | [Apply](https://jobs.ashbyhq.com/Fuel-Cycle/0d24c1b6-e79b-4880-890f-a8ddb53b6d0d) |
 | **Travelers** | Data Engineer I (Databricks, MLOps) | 2 Locations | 42d | [Apply](https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Engineer-I--Databricks--MLOps-_R-53249) |
+| **Reply** | Edge AI/Computer Vision Engineer | Chicago, IL / Michigan | 42d | [Apply](https://jobs.lever.co/reply/790c1fc7-d76c-4603-b879-922e61fc7a90/apply) |
 | **Centerfield** | Data Scientist | Los Angeles, California | 42d | [Apply](https://jobs.ashbyhq.com/centerfield/600782a4-45ae-424f-ade2-f8217825ae32) |
 | **[Plaud](http://plaud.ai/)** | Machine Learning Engineer - Speech/Audio | Singapore, Singapore | 44d | [Apply](https://jobs.ashbyhq.com/Plaud/57a36c66-11ae-4e86-9587-987bfaac7fd8) |
 | **Magna** | Junior AI Engineer | Troy, Michigan, US | 45d | [Apply](https://magna.wd3.myworkdayjobs.com/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1) |
