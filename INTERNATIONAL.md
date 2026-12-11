@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**206** open roles
+**205** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-11 12:21 UTC_
+_Last refreshed: 2026-12-11 16:34 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -29,7 +29,6 @@ cliff after the first few days of a posting being live.
 | **GlobalFoundries** | AI/ML Device Modeling Engineer (2027 New College Graduate) | Illinois (+1 other) | **today** | [Apply](https://careers.gf.com/careers/job/563980770945693-ai-ml-device-modeling-engineer-2027-new-college-graduate--austin-texas-united-states-of-america) |
 | **Imh** | AI/ML Engineer 1 | Key Bank Tower | **today** | [Apply](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Key-Bank-Tower/AI-ML-Engineer-1_R191476) |
 | **Dataiku** | Associate GenAI Engineer | France, Paris; United Kingdom, London | **today** | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Aera Technology](https://www.aeratechnology.com)** | Associate Data Scientist - Modeling - Analytics & Pipelines | Pune, India | **1d** | [Apply](https://jobs.lever.co/aeratechnology/82c617f3-333b-4e91-b45c-f7990a2a8530) |
 | **[Monks](https://www.monks.com)** | Data Scientist | Cairo, Egypt | **1d** | [Apply](https://www.monks.com/careers/6113555004/job?gh_jid=6113555004) |
 | **[American Express](https://www.americanexpress.com)** | Analyst - Data Science | Singapore | **1d** | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26017682) |
@@ -90,7 +89,6 @@ and autonomy set.
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | **[Google](https://www.google.com)** | Research Scientist - Autonomous Agents - DeepMind | London, United Kingdom | **today** | [Apply](https://www.google.com/about/careers/applications/jobs/results/85623069250331334) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Microsoft](https://www.microsoft.com)** | Research Scientist - Economist | Redmond, WA +2 | **1d** | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
 | **Apple** | AIML - Machine Learning Researcher, MLR | Cupertino | **1d** | [Apply](https://jobs.apple.com/en-us/details/200608388) |
 | **Apple** | Privacy-Preserving Machine Learning Researcher | Chicago | **3d** | [Apply](https://jobs.apple.com/en-us/details/200698329) |
@@ -128,7 +126,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | San Jose, California / Seattle, Washington | 71d | [Apply](https://joinbytedance.com/search/7673264681083898165) |
 | **ByteDance** | Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | Seattle, Washington | 71d | [Apply](https://joinbytedance.com/search/7623552015124154629) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 71d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 78d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 78d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 79d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **ByteDance** | Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD) | Seattle, Washington | 87d | [Apply](https://joinbytedance.com/search/7673946040656267573) |
 | **ByteDance** | AI Vision Research Engineer Graduate (Pico) - 2027 Start (PhD) | San Jose, California | 87d | [Apply](https://joinbytedance.com/search/7668433722454935861) |
@@ -206,6 +204,7 @@ new grads.
 | **[IFF](https://www.iff.com/)** | Junior Data Scientist | China | 9d | [Apply](https://iff.wd5.myworkdayjobs.com/en-US/iff_careers/job/Shanghai-IBP-China/Junior-Data-Scientist_R23282) |
 | **[BBVA](https://www.bbva.com)** | DATA SCIENTIST ASSOCIATE AI SOLUTIONS | Lima, Peru | 9d | [Apply](https://bbva.wd3.myworkdayjobs.com/en-US/bbva/job/Lima-San-Isidro/DATA-SCIENTIST-ASSOCIATE-AI-SOLUTIONS_JR00121852) |
 | **[Flexspring](https://simplify.jobs/c/Flexspring)** | AI Model Training and Deployment Developer New Grad | Montreal, QC, Canada +2 | 9d | [Apply](https://flexspring.bamboohr.com/careers/71/) |
+| **[Capgemini](https://simplify.jobs/c/Capgemini)** | Junior Data & AI Engineer | NYC | 9d | [Apply](https://careers.capgemini.com/job/New-York,-NY-Junior-Data-&-AI-Engineer-NY-10001/1462693533/?ats=successfactors) |
 | **Booz Allen Hamilton** | Data Scientist, Junior | 2 Locations | 9d | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Stafford-VA/Data-Scientist--Junior_R0249560) |
 | **[Gartner](https://gartner.com)** | Associate Data Scientist | Arlington, VA +3 / Arlington, VA | 9d | [Apply](https://gartner.wd5.myworkdayjobs.com/en-US/ext/job/Arlington-VA/Associate-Data-Scientist_109825) |
 | **[ABB](https://global.abb/)** | Data Scientist - ML/AI Engineer - Agentic AI | Dalmine, Italy | 10d | [Apply](https://abb.wd3.myworkdayjobs.com/en-US/external_career_page/job/Dalmine-Bergamo-Italy/Data-Scientist--ML-AI-Engineer----Agentic-AI_JR00053030) |
@@ -245,7 +244,6 @@ new grads.
 | **[General Robotics](https://generalrobotics.company/)** | Systems Engineer - Robotics ML Infrastructure - Singapore | Singapore | 23d | [Apply](https://jobs.ashbyhq.com/generalrobotics/b61ea99d-d79d-4fc0-89d0-8a75a23cee74) |
 | **VeraData** | Junior Data Scientist | Europe | 23d | [Apply](https://djinni.co/jobs/258565-junior-data-scientist/) |
 | **[IQVIA](https://www.iqvia.com)** | Scientifique des données associé - confidentialité et désidentification/ Associate Data Scientist - Privacy and De-identification | Ottawa, Canada | 23d | [Apply](https://iqvia.wd1.myworkdayjobs.com/en-US/iqvia/job/Ottawa-Ontario-Canada/Scientifique-des-donnes-associ--confidentialit-et-dsidentification--Associate-Data-Scientist--Privacy-and-De-identification_R1569255) |
-| **PayPal** | Data Scientist - Capital Risk, Stress Testing | 3 Locations | 23d | [Apply](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist---Payments-Risk-Management---Data-Analytics_R0138042) |
 | **[SEB](https://sebgroup.com/)** | SEB Tech Trainee Programme 2027-28: AI Research Analyst - SEB - Stockholm | Stockholm, Sweden | 24d | [Apply](https://jobs.eu.lever.co/seb/6bb6f12e-d9ef-4a9b-9806-2cde4fee402d) |
 | **[Senstar](https://simplify.jobs/c/Senstar)** | Machine Learning Developer | Waterloo, ON, Canada / Waterloo, Canada | 24d | [Apply](https://senstar.bamboohr.com/careers/183/) |
 | **[AMS](https://simplify.jobs/c/AMS-Growth-Partner)** | Data Science Associate | Manhattan, NYC | 25d | [Apply](https://ats.rippling.com/ams/jobs/26e20c0b-d1ba-4a4e-8a04-707855517f49) |
