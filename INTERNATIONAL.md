@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**202** open roles
+**203** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-12 08:53 UTC_
+_Last refreshed: 2026-12-12 08:59 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -27,6 +27,7 @@ cliff after the first few days of a posting being live.
 |---|---|---|---|---|
 | **Salesforce** | Software Engineer | California - San Francisco | **today** | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805) |
 | **ByteDance** | Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD) | San Jose, California | **today** | [Apply](https://joinbytedance.com/search/7709968441256888629) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Google](https://www.google.com)** | Research Scientist - Autonomous Agents - DeepMind | London, United Kingdom | **1d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/85623069250331334) |
 | **GlobalFoundries** | AI/ML Device Modeling Engineer (2027 New College Graduate) | Illinois (+1 other) | **1d** | [Apply](https://careers.gf.com/careers/job/563980770945693-ai-ml-device-modeling-engineer-2027-new-college-graduate--austin-texas-united-states-of-america) |
 | **Dataiku** | Associate GenAI Engineer | France, Paris; United Kingdom, London | **1d** | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6271322004) |
@@ -92,6 +93,7 @@ and autonomy set.
 |---|---|---|---|---|
 | **Salesforce** | Software Engineer | California - San Francisco | **today** | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805) |
 | **ByteDance** | Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD) | San Jose, California | **today** | [Apply](https://joinbytedance.com/search/7709968441256888629) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Google](https://www.google.com)** | Research Scientist - Autonomous Agents - DeepMind | London, United Kingdom | **1d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/85623069250331334) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **1d** | [Apply](https://jobs.apple.com/en-us/details/200698338) |
 | **[Microsoft](https://www.microsoft.com)** | Research Scientist - Economist | Redmond, WA +2 | **2d** | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557130912) |
@@ -129,7 +131,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | San Jose, California / Seattle, Washington | 72d | [Apply](https://joinbytedance.com/search/7673264681083898165) |
 | **ByteDance** | Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | Seattle, Washington | 72d | [Apply](https://joinbytedance.com/search/7623552015124154629) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 72d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 79d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 79d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 80d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **ByteDance** | Research Scientist Graduate (DPU & AI Infra) - 2027 Start (PhD) | Seattle, Washington | 88d | [Apply](https://joinbytedance.com/search/7673946040656267573) |
 | **ByteDance** | AI Vision Research Engineer Graduate (Pico) - 2027 Start (PhD) | San Jose, California | 88d | [Apply](https://joinbytedance.com/search/7668433722454935861) |
