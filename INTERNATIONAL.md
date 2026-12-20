@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**229** open roles
+**230** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-20 01:17 UTC_
+_Last refreshed: 2026-12-20 02:25 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,6 +25,7 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Havas](https://www.havas.com/)** | Junior Data Scientist - all gender mit Schwerpunkt UI/UX | Düsseldorf, Germany | **1d** | [Apply](https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/XMLNAME--Junior--Data-Scientist--all-gender--mit-Schwerpunkt-UI-UX_JR0102341-1) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **1d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **[Accenture](https://www.accenture.com)** | AI/ML Computational Science Analyst | Bengaluru, India | **1d** | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bengaluru-BDC9A/AI-ML-Computational-Science-Analyst_AIOC-S01679550-1) |
@@ -47,6 +48,7 @@ cliff after the first few days of a posting being live.
 | **Apple** | AIML - Machine Learning Research | Cupertino | **2d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **[Xperteez Technology](https://xperteez.co.in)** | Junior Machine Learning Engineer - Remote | Worldwide | **2d** | [Apply](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **2d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700410) |
 | **[Genentech](https://simplify.jobs/c/Genentech)** | Machine Learning Scientist - Frontier Research, AI for Drug Discovery | NYC / New York, NY | **3d** | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) |
 | **CompliancePoint** | Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start | Georgia | **3d** | [Apply](https://www.recruit.net/job/software-engineer-ai-machine-learning-jobs/E3F6E9A9EF58F907) |
@@ -106,12 +108,14 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **1d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **[Uber](https://www.uber.com)** | Machine Learning Engineer II | San Francisco, CA +3 | **1d** | [Apply](https://www.uber.com/global/en/careers/list/304685) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **2d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | **2d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **2d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700410) |
 | **Apple** | AIML Resident - Human Centered Machine Learning | Pittsburgh | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700397) |
 | **Apple** | AIML Resident - Machine Learning Research | San Francisco | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700410/aiml-resident-machine-learning-research) |
@@ -158,7 +162,7 @@ and autonomy set.
 | **ByteDance** | Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | Seattle, Washington | 80d | [Apply](https://joinbytedance.com/search/7623552015124154629) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 80d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 | **[Qualcomm](https://www.qualcomm.com)** | Associate Engineer - CAD AI/ML | Bengaluru, India | 85d | [Apply](https://careers.qualcomm.com/careers/job/446721332822) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 87d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 87d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 87d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **[Qualcomm](https://www.qualcomm.com)** | System Performance Engineer - NSP/NPU - AI/ML | Bengaluru, India | 102d | [Apply](https://careers.qualcomm.com/careers/job/446721041865) |
 <!-- TABLE_BIGTECH_END -->
@@ -320,7 +324,6 @@ new grads.
 | **Guidehouse** | Data Scientist | US - MD, Bethesda +2 | 52d | [Apply](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---MD-Bethesda/Data-Scientist_44617) |
 | **[Humble Robotics](https://simplify.jobs/c/Humble-Robotics)** | Autonomy Engineer - Data | SF | 53d | [Apply](https://jobs.lever.co/humble-robotics/93ca2ae3-c549-402f-b6a6-ff0b84f554f9/apply) |
 | **Fuku** | AI engineer | Singapore, Singapore, Singapore | 53d | [Apply](https://apply.workable.com/fuku/j/835CAEDFC3/) |
-| **The Home Depot** | Associate Data Scientist, Merchandise Execution Team (MET) | STORE SUPPORT CENTER, ATLANTA - 9090 | 55d | [Apply](https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist--Merchandise-Execution-Team--MET-_Req197209) |
 | **[Plaud](http://plaud.ai/)** | Machine Learning Engineer - Speech/Audio | Singapore, Singapore | 57d | [Apply](https://jobs.ashbyhq.com/Plaud/57a36c66-11ae-4e86-9587-987bfaac7fd8) |
 | **Magna** | Junior AI Engineer | Troy, Michigan, US | 58d | [Apply](https://magna.wd3.myworkdayjobs.com/Magna/job/Troy-Michigan-US/Junior-AI-Enigneer_R00266828-1) |
 | **Makai Labs** | AI Engineer | New York | 58d | [Apply](https://jobs.ashbyhq.com/makai-labs/a350e730-8d80-4528-9d41-497acbd01223) |
