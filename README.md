@@ -13,12 +13,12 @@ Four kinds of role make the list, and nothing else does: **ML/AI**, **data scien
 specialization**. Everything is new grad through roughly three years.
 
 <!-- COUNT_START -->
-**493** open roles
+**489** open roles
 <!-- COUNT_END -->
 in the US · [🌍 International roles](/INTERNATIONAL.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-20 06:41 UTC_
+_Last refreshed: 2026-12-20 11:11 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -36,6 +36,14 @@ cliff after the first few days of a posting being live.
 | **Amazon** | Research Scientist I | Seattle, Washington, USA | **today** | [Apply](https://account.amazon.jobs/jobs/10631671/apply) |
 | **[Booz Allen](https://simplify.jobs/c/Booz-Allen)** | AI/ML Engineer | Arlington County, Arlington, VA +2 | **today** | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Arlington-VA/AI-ML-Engineer_R0255454-1) |
 | **[Amazon](https://www.amazon.com)** | Data Scientist II - AMZ10618354 | Arlington, VA +2 | **today** | [Apply](https://www.amazon.jobs/jobs/10631091/apply) |
+| **TikTok** | Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start | Seattle, Washington, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668582542044072245) |
+| **TikTok** | Software Engineer, Pangle - SIA | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7639632990934960389) |
+| **TikTok** | Software Engineer - TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7674029284265838853) |
+| **TikTok** | Software Engineer, AI Agent | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7626968373985429765) |
+| **TikTok** | Software Engineer, Ads Integrity | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7231665935751940413) |
+| **TikTok** | Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7675829388634392837) |
+| **TikTok** | Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668724383120804149) |
+| **TikTok** | Software Engineer - Infrastructure, TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7280570149262117179) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA / San Francisco, CA +2 | **1d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[General Dynamics Information Technology](https://simplify.jobs/c/GDIT)** | AI Engineer Associate | Falls Church, VA | **1d** | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/AI-Engineer-Associate_RQ232954-1) |
 | **JPMorgan Chase** | Quantitative Research \[Multiple Positions Available\] | New York, NY, United States | **1d** | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/210813942) |
@@ -59,7 +67,7 @@ cliff after the first few days of a posting being live.
 | **[Roblox](https://simplify.jobs/c/Roblox)** | Machine Learning Engineer – Early Career | San Mateo, CA / San Mateo, CA, United States | **3d** | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | **[Adobe](https://simplify.jobs/c/Adobe)** | Research Scientist New Grad | San Jose, CA / San Jose | **3d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700430) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA / San Jose, CA +2 | **3d** | [Apply](https://lifeattiktok.com/search/7720069798315804933) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA +2 | **3d** | [Apply](https://lifeattiktok.com/search/7720069798315804933) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | Santa Clara, CA / Santa Clara, CA / US, CA, Santa Clara | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) |
 | **VA** | Junior AI Engineer (onsite) | Austin, TX | **3d** | [Apply](https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16881383) |
 | **[Mistral AI](https://simplify.jobs/c/Mistral-AI)** | AI Scientist - Recursive Self-Improvement | Palo Alto, CA +6 | **3d** | [Apply](https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true) |
@@ -78,7 +86,7 @@ cliff after the first few days of a posting being live.
 | **[Edwards Lifesciences](https://www.edwards.com)** | Engineer I - AI/ML | — | **3d** | [Apply](https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers/job/Costa-Rica-Cartago-BSC/Engineer-I--AI-ML_Req-52948) |
 | **[Edwards Lifesciences](https://www.edwards.com)** | Engr I - AI/ML | — | **3d** | [Apply](https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers/job/Costa-Rica-Cartago-BSC/Engr-I--AI-ML_Req-52947) |
 | **[Lockheed Martin](https://www.lockheedmartin.com)** | Data Scientist Asc - Early Career | Fort Worth, TX | **3d** | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477990513) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **[Amazon](https://simplify.jobs/c/Amazon)** | Applied Scientist | Boston, MA +6 | **4d** | [Apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, United States | **4d** | [Apply](https://job-boards.greenhouse.io/roblox/jobs/8486186) |
 | **[neurohire.ai](https://simplify.jobs/c/Neurohire-Ai)** | AI & ML Engineer | Remote in USA | **4d** | [Apply](https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply) |
@@ -131,6 +139,14 @@ and autonomy set.
 | **[Amazon](https://www.amazon.com)** | Software Engineer I - Product Engineering - Discovery & Recommendations | San Francisco, CA +2 | **today** | [Apply](https://www.amazon.jobs/jobs/10633738/apply) |
 | **Amazon** | Research Scientist I | Seattle, Washington, USA | **today** | [Apply](https://account.amazon.jobs/jobs/10631671/apply) |
 | **[Amazon](https://www.amazon.com)** | Data Scientist II - AMZ10618354 | Arlington, VA +2 | **today** | [Apply](https://www.amazon.jobs/jobs/10631091/apply) |
+| **TikTok** | Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start | Seattle, Washington, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668582542044072245) |
+| **TikTok** | Software Engineer, Pangle - SIA | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7639632990934960389) |
+| **TikTok** | Software Engineer - TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7674029284265838853) |
+| **TikTok** | Software Engineer, AI Agent | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7626968373985429765) |
+| **TikTok** | Software Engineer, Ads Integrity | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7231665935751940413) |
+| **TikTok** | Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7675829388634392837) |
+| **TikTok** | Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7668724383120804149) |
+| **TikTok** | Software Engineer - Infrastructure, TikTok Search Engine | San Jose, California, United States of America | **today** | [Apply](https://lifeattiktok.com/search/7280570149262117179) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | San Francisco, California, USA / San Francisco, CA +2 | **1d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[Amazon](https://www.amazon.com)** | Front-End Engineer - Measurement - Ad Tech - and Data Science - Reporting Experience | Austin, TX | **1d** | [Apply](https://www.amazon.jobs/jobs/10633605/apply) |
 | **ByteDance** | New Grad 2027: LLM/AI Ops Development Engineer (Data Center Networking) | San Jose, CA +2 | **1d** | [Apply](https://joinbytedance.com/search/7670773781477394741) |
@@ -150,7 +166,7 @@ and autonomy set.
 | **ByteDance** | New Grad 2027: Agent Evaluation & Evolution Machine Learning Engineer | Seattle, WA +2 | **1d** | [Apply](https://joinbytedance.com/search/7672391016194066693) |
 | **ByteDance** | New Grad 2027: Machine Learning Engineer (AML-Engine-Orchestration) | San Jose, CA | **1d** | [Apply](https://joinbytedance.com/search/7671141679848933685) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - E-Commerce Recommendation/Search Alliance | San Jose, CA +4 | **1d** | [Apply](https://lifeattiktok.com/search/7669908897587824949) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - Brand Ads | San Jose, CA / San Jose, CA +2 | **1d** | [Apply](https://lifeattiktok.com/search/7668698260232702261) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - Brand Ads | San Jose, CA +2 | **1d** | [Apply](https://lifeattiktok.com/search/7668698260232702261) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Developer Technology Engineer New Grad - AI | Salt Lake City, UT +6 | **2d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **NVIDIA** | Developer Technology Engineer, AI (Master's) | Santa Clara, CA +5 | **2d** | [Apply](https://go.vansh.nyc/24k) |
 | **[DoorDash](https://simplify.jobs/c/DoorDash)** | Applied Scientist New Grad - Experimentation | Seattle, WA +7 | **2d** | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8294468) |
@@ -161,14 +177,14 @@ and autonomy set.
 | **[Roblox](https://simplify.jobs/c/Roblox)** | Machine Learning Engineer – Early Career | San Mateo, CA / San Mateo, CA, United States | **3d** | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) |
 | **[Adobe](https://simplify.jobs/c/Adobe)** | Research Scientist New Grad | San Jose, CA / San Jose | **3d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI and Machine Learning Resident - Siri Speech | Cupertino, CA | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700430) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA / San Jose, CA +2 | **3d** | [Apply](https://lifeattiktok.com/search/7720069798315804933) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer Graduate - Privacy Innovation Lab | San Jose, CA +2 | **3d** | [Apply](https://lifeattiktok.com/search/7720069798315804933) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | Santa Clara, CA / Santa Clara, CA / US, CA, Santa Clara | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) |
 | **Google LLC** | AI/ML Research Engineer — Build Next-Gen Systems \| 2027 | Mountain View, CA | **3d** | [Apply](https://www.jobleads.com/us/job/ai-ml-research-engineer-build-next-gen-systems-2027--mountain-view--e12040f841d197c1b5dfb9ce3ccf304e0) |
 | **Amazon** | Data Scientist II | Arlington, Virginia, USA | **3d** | [Apply](https://account.amazon.jobs/jobs/10631566/apply) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - Robotics Research - PhD New College Grad 2027 | Seattle, WA / US, WA, Seattle | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | **Qualcomm** | PE Software Engineer | Santa Clara, California, United States of America | **3d** | [Apply](https://careers.qualcomm.com/careers/job/446721155295) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Robotics Research | Seattle, WA +2 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Robotics Research | Seattle, WA +2 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **[Amazon](https://simplify.jobs/c/Amazon)** | Applied Scientist | Boston, MA +6 | **4d** | [Apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, United States | **4d** | [Apply](https://job-boards.greenhouse.io/roblox/jobs/8486186) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Autonomous Systems and Physical AI Research | Canada +6 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) |
@@ -191,13 +207,11 @@ and autonomy set.
 | **[Qualcomm](https://www.qualcomm.com)** | Associate Data Scientist | San Diego, CA / San Diego, California, United States of America | 10d | [Apply](https://careers.qualcomm.com/careers/job/446722543799) |
 | **Adobe** | 2027 University Graduate - Applied Scientist | Seattle, WA / Seattle, WA / Seattle | 10d | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) |
 | **Amazon** | Software Development Engineer, Robotics Manipulation and Automation - 2027 | North Reading, Massachusetts, USA | 10d | [Apply](https://www.amazon.jobs/en/jobs/10625889/software-development-engineer-robotics-manipulation-and-automation-2027) |
-| **[TikTok](https://www.tiktok.com)** | Algorithm Engineer - Multiple Positions | San Jose, CA | 11d | [Apply](https://lifeattiktok.com/search/7716723516015823157) |
-| **Uber** | Machine Learning Engineer I - Semantics - AV Labs | Sunnyvale, CA | 11d | [Apply](https://www.uber.com/global/en/careers/list/305884) |
+| **[TikTok](https://www.tiktok.com)** | Algorithm Engineer - Multiple Positions | San Jose, CA / San Jose, California, United States of America | 11d | [Apply](https://lifeattiktok.com/search/7716723516015823157) |
 | **Qualcomm** | AI Security Research Engineer | Boxborough, Massachusetts, United States of America | 11d | [Apply](https://careers.qualcomm.com/careers/job/446717371383) |
 | **[Adobe](https://simplify.jobs/c/Adobe)** | Research Scientist/Engineer | Seattle, WA / Seattle | 11d | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) |
 | **[Microsoft](https://www.microsoft.com)** | Data and Applied Scientist | Redmond, WA | 11d | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114664) |
-| **Google** | Software Engineer, Generative Media AI, Apparel ML | Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA / Mountain View, CA, USA | 11d | [Apply](https://www.google.com/about/careers/applications/jobs/results/124598213834351302) |
-| **[TikTok](https://www.tiktok.com)** | Machine Learning Engineer - Multiple Positions | San Jose, CA | 11d | [Apply](https://lifeattiktok.com/search/7716707959732881669) |
+| **[TikTok](https://www.tiktok.com)** | Machine Learning Engineer - Multiple Positions | San Jose, CA / San Jose, California, United States of America | 11d | [Apply](https://lifeattiktok.com/search/7716707959732881669) |
 | **[ByteDance](https://simplify.jobs/c/ByteDance)** | Research Scientist New Grad - Multiple Teams | San Jose, CA | 11d | [Apply](https://jobs.bytedance.com/en/position/7716613823698241797/detail) |
 | **[Adobe](https://simplify.jobs/c/Adobe)** | Research Scientist/Engineer New Grad | San Jose, CA +2 | 12d | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) |
 | **Adobe** | 2027 University Graduate - Research Scientist | San Jose, CA | 12d | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587) |
@@ -208,7 +222,7 @@ and autonomy set.
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - Conversational AI | San Jose, CA +5 | 16d | [Apply](https://lifeattiktok.com/search/7670686314588801333) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist II - AMZ1513176 | Seattle, WA | 17d | [Apply](https://www.amazon.jobs/jobs/10618909/apply) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Deep Learning Software Engineer New Grad - Inference and Model Optimization | Remote in USA +4 | 18d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Data Scientist Graduate - Product | San Jose, CA | 18d | [Apply](https://lifeattiktok.com/search/7714180602812221701) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Data Scientist Graduate - Product | San Jose, CA / San Jose, California, United States of America | 18d | [Apply](https://lifeattiktok.com/search/7714180602812221701) |
 | **Qualcomm** | Video Research Engineer (Multiple Levels) | San Diego, California, United States of America | 19d | [Apply](https://careers.qualcomm.com/careers/job/446716320059) |
 | **Qualcomm** | AI Software Engineer, CPU CAD & Engineering Productivity | Santa Clara, California, United States of America | 19d | [Apply](https://careers.qualcomm.com/careers/job/446722250929) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global | San Jose, CA +3 | 22d | [Apply](https://lifeattiktok.com/search/7668592348941273349) |
@@ -233,10 +247,11 @@ and autonomy set.
 | **Qualcomm** | GPU HW Research Engineer (San Diego/Boxborough) | Boxborough, Massachusetts, United States of America | 33d | [Apply](https://careers.qualcomm.com/careers/job/446716191606) |
 | **Microsoft** | Applied Sciences | Remote | 34d | [Apply](https://go.vansh.nyc/1A4) |
 | **Apple** | CAD Automation and ML Engineer | Austin, Texas, 78727, United States | 34d | [Apply](https://jobs.apple.com/en-us/details/200694953-0157) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer New Grad - Search Quality | San Jose, CA | 37d | [Apply](https://lifeattiktok.com/search/7665793152026740997) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer New Grad - Search Quality | San Jose, CA / San Jose, California, United States of America | 37d | [Apply](https://lifeattiktok.com/search/7665793152026740997) |
 | **TikTok** | Machine Learning Engineer Graduate - Data-Global E-Commerce-Search - 2027 Start - PhD | Seattle, WA | 37d | [Apply](https://lifeattiktok.com/search/7668389759463393589) |
 | **Google** | Associate Data Scientist, Causal Machine Learning, Decision Science Systems, gReach Program (Japanese, English) | — | 37d | [Apply](https://www.google.com/about/careers/applications/jobs/results/91377141089739462-associate-data-scientist-causal-machine-learning-decision-science-systems-greach-program-japanese-english) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer New Grad - Data Search Visual Search | San Jose, CA / San Jose, California, United States of America | 37d | [Apply](https://lifeattiktok.com/search/7667349591747758341) |
+| **Qualcomm** | CPU Performance Research Engineer | Santa Clara, California, United States of America | 37d | [Apply](https://careers.qualcomm.com/careers/job/446718593091) |
 | **Qualcomm** | AI/ML Software Engineer – Gateway & Edge AI | San Diego, California, United States of America | 38d | [Apply](https://careers.qualcomm.com/careers/job/446721614073) |
 | **Qualcomm** | Multiple roles in Machine Learning & Deep Learning NeurIPS 2026 | San Diego, California, United States of America | 38d | [Apply](https://careers.qualcomm.com/careers/job/446722098332) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - Siri Speech | Cupertino, CA | 39d | [Apply](https://jobs.apple.com/en-us/details/200693064-0836) |
@@ -246,7 +261,7 @@ and autonomy set.
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate | San Jose, CA / San Jose, California, United States of America | 45d | [Apply](https://lifeattiktok.com/search/7665797203155896581) |
 | **Google** | Post-Doctoral Researcher, PhD, DeepMind, 2026 Start (Fixed-Term Contract) | — | 46d | [Apply](https://www.google.com/about/careers/applications/jobs/results/129129141264884422-postdoctoral-researcher-phd-deepmind-2026-start-fixedterm-contract) |
 | **[ByteDance](https://simplify.jobs/c/ByteDance)** | Video/Image AI/ML Software Engineer Graduate - Video and Edge - Multimedia Lab | San Jose, CA | 46d | [Apply](https://jobs.bytedance.com/en/position/7704089625815468293/detail) |
-| **TikTok** | Machine Learning Engineer, E-commerce Feed Recommendation | Seattle, Washington, United States of America / San Jose, California, United States of America +2 | 47d | [Apply](https://lifeattiktok.com/search/7276262058998368572) |
+| **TikTok** | Machine Learning Engineer, E-commerce Feed Recommendation | Seattle, Washington, United States of America / San Jose, California, United States of America +2 +2 | 47d | [Apply](https://lifeattiktok.com/search/7276262058998368572) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer New Grad - Search Ads | San Jose, CA / San Jose, California, United States of America | 49d | [Apply](https://lifeattiktok.com/search/7669698543896054069) |
 | **[ByteDance](https://simplify.jobs/c/ByteDance)** | Large Language Model Inference System Engineer New Grad - Applied Machine Learning | San Jose, CA +2 | 49d | [Apply](https://joinbytedance.com/search/7667726338627356933) |
 | **ByteDance** | New Grad 2027: Software Engineer (Data-Speech-Product RD-Engineering-US) | San Jose, CA | 49d | [Apply](https://joinbytedance.com/search/7669899962768165173) |
@@ -295,7 +310,6 @@ and autonomy set.
 | **TikTok** | User Researcher | San Jose, California, United States of America | 57d | [Apply](https://lifeattiktok.com/search/7699070278786058549) |
 | **[ByteDance](https://simplify.jobs/c/ByteDance)** | Research Scientist New Grad - Video and Edge - Multimedia Lab | San Jose, CA | 57d | [Apply](https://jobs.bytedance.com/en/position/7670374385110599989/detail) |
 | **[Lyft](https://www.lyft.com)** | Data Scientist - Algorithms - Pricing - Rider Engagement | San Francisco, CA | 57d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8908005002?gh_jid=8908005002) |
-| **Qualcomm** | CPU Performance Research Engineer | Santa Clara, California, United States of America | 58d | [Apply](https://careers.qualcomm.com/careers/job/446718593091) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Fundamental Generative AI | Canada +5 | 58d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698) |
 | **TikTok** | Data Scientist, PGC Traffic Strategy and CRP - TikTok | San Jose, California, United States of America | 58d | [Apply](https://lifeattiktok.com/search/7495869430037186834) |
 | **Qualcomm** | #Machine Learning Engineer - Generative AI | San Diego, California, United States of America | 58d | [Apply](https://careers.qualcomm.com/careers/job/446721429496) |
@@ -309,20 +323,21 @@ and autonomy set.
 | **ByteDance** | Research Scientist Graduate - Quantum Chemistry and Machine Learning | San Jose, CA | 58d | [Apply](https://jobs.bytedance.com/en/position/7668595575944186117/detail) |
 | **TikTok** | Data Scientist, Post Purchase Experience - TikTok Shop | Seattle, Washington, United States of America | 58d | [Apply](https://lifeattiktok.com/search/7680411766715959605) |
 | **TikTok** | Data Scientist (Quant Modeling) - TikTok | San Jose, California, United States of America | 58d | [Apply](https://lifeattiktok.com/search/7464840513293912327) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer New Grad - Realtime Codec Optimizations-Video Codec | San Diego, CA / San Diego, CA +2 | 58d | [Apply](https://lifeattiktok.com/search/7670335888371927349) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Engineer New Grad - Realtime Codec Optimizations-Video Codec | San Diego, CA +2 | 58d | [Apply](https://lifeattiktok.com/search/7670335888371927349) |
 | **[ByteDance](https://simplify.jobs/c/ByteDance)** | Research Scientist | San Jose, CA | 59d | [Apply](https://jobs.bytedance.com/en/position/7667645514462480645/detail) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist Graduate | Seattle, WA | 67d | [Apply](https://lifeattiktok.com/search/7695929967028750645) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist New Grad | Seattle, WA | 67d | [Apply](https://lifeattiktok.com/search/7695927144126253317) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist Graduate | Seattle, WA / Seattle, Washington, United States of America | 67d | [Apply](https://lifeattiktok.com/search/7695929967028750645) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist New Grad | Seattle, WA / Seattle, Washington, United States of America | 67d | [Apply](https://lifeattiktok.com/search/7695927144126253317) |
 | **[Duolingo](https://simplify.jobs/c/Duolingo)** | AI Research Engineer New Grad | Pittsburgh, PA +3 | 68d | [Apply](https://careers.duolingo.com/jobs/8881612002?gh_jid=8881612002) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist New Grad - Conversational AI | San Jose, CA | 71d | [Apply](https://lifeattiktok.com/search/7670685496821713205) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Research Scientist New Grad - Conversational AI | San Jose, CA / San Jose, California, United States of America | 71d | [Apply](https://lifeattiktok.com/search/7670685496821713205) |
 | **[Amazon](https://www.amazon.com)** | Data Scientist II - AMZ10564056 | Culver City, CA | 71d | [Apply](https://www.amazon.jobs/jobs/10574837/apply) |
-| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA +2 | 71d | [Apply](https://lifeattiktok.com/search/7694346612567214389) |
+| **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - E-Commerce User Growth | Seattle, WA +3 | 71d | [Apply](https://lifeattiktok.com/search/7694346612567214389) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer New Grad - E-Commerce User Growth | San Jose, CA +3 | 71d | [Apply](https://lifeattiktok.com/search/7694352871949682997) |
 | **[TikTok](https://simplify.jobs/c/TikTok)** | Machine Learning Engineer Graduate - E-Commerce Knowledge Graph | Seattle, WA +3 | 72d | [Apply](https://lifeattiktok.com/search/7694054165508557109) |
 | **[Lyft](https://www.lyft.com)** | Data Scientist - Algorithms - Dynamic Pricing | San Francisco, CA | 78d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8856443002?gh_jid=8856443002) |
 | **Qualcomm** | Modem Software Engineer | San Diego, California, United States of America | 79d | [Apply](https://careers.qualcomm.com/careers/job/446721373024) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - Physical AI - Foundation Models - PhD New College Grad 2026 | Santa Clara, CA | 87d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032) |
-| **[TikTok](https://www.tiktok.com)** | US Ecosystem Analyst Graduate - LLM/Enforcement - TikTok LIVE - 2026 Start | Los Angeles, CA | 89d | [Apply](https://lifeattiktok.com/search/7687813753283332357) |
+| **Amazon** | Software Development Engineer I, Annapurna Labs, Early Career - 2027 | Austin, Texas, USA +3 | 87d | [Apply](https://account.amazon.jobs/jobs/10558915/apply) |
+| **[TikTok](https://www.tiktok.com)** | US Ecosystem Analyst Graduate - LLM/Enforcement - TikTok LIVE - 2026 Start | Los Angeles, CA / Los Angeles, California, United States of America | 89d | [Apply](https://lifeattiktok.com/search/7687813753283332357) |
 <!-- TABLE_BIGTECH_END -->
 
 ---
@@ -405,7 +420,6 @@ new grads.
 | **[SOSi](https://www.sosi.com)** | Data Scientist II | Chantilly, VA +2 | **5d** | [Apply](https://jobs.smartrecruiters.com/SOSi1/3743990017423826-data-scientist-ii?oga=true) |
 | **Lockheed Martin** | Forge A/AI Machine Learning Engineering Stf | Orlando, FL | **5d** | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996478493623) |
 | **[Persona AI](https://simplify.jobs/c/Persona-AI)** | Engineer 1 - Perception | Houston, TX | **6d** | [Apply](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true) |
-| **KBR Wyle Services** | Entry Level Software Engineer - Flight Software and Computer Vision | USA, Moffett Field, NASA Ames Research Center, Suite 204, Bldg. N269, California / Mountain View, CA | **6d** | [Apply](https://trinzic.wd115.myworkdayjobs.com/trinzic_careers/job/moffett-field-california/entry-level-software-engineer---flight-software-and-computer-vision_r3002155-1) |
 | **Major League Soccer** | AI Engineer | New York, New York, United States | **7d** | [Apply](https://careers-mlssoccer.icims.com/jobs/2566/job?in_iframe=1) |
 | **Leprino** | Data Scientist I (Machine Learning & AI Engineering) | Denver, CO USA | **7d** | [Apply](https://career4.successfactors.com/career?career_ns=job_listing&company=1059650P&career_job_req_id=32386) |
 | **Northrop Grumman** | Data Scientist | United States-California-El Segundo | **7d** | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/Data-Scientist_R10261954) |
@@ -474,7 +488,6 @@ new grads.
 | **[University of Chicago](https://simplify.jobs/c/University-Of-Chicago)** | Data Science Associate | Chicago, IL | 16d | [Apply](https://uchicago.wd5.myworkdayjobs.com/External/job/Chicago-IL/Data-Science-Associate--Climate-Institute_JR35901) |
 | **Twitch** | Applied Scientist II, Community | San Francisco, CA | 16d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8971851002) |
 | **Groundswell** | Associate Applied AI Engineer | Remote - Virginia / Remote - Virginia, USA +47 +6 | 16d | [Apply](https://groundswell.wd12.myworkdayjobs.com/groundswell/job/Remote---Virginia/Associate-Applied-AI-Engineer_JR101096) |
-| **[Johns Hopkins Applied Physics Laboratory](https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory)** | AI Engineer | Laurel, MD | 16d | [Apply](https://careers.jhuapl.edu/jobs/61276?icims=1&lang=en-us) |
 | **[DataVisor](https://simplify.jobs/c/DataVisor)** | Data Scientist Entry Level - LLMs for Fraud Detection | Mountain View, CA | 17d | [Apply](https://apply.workable.com/datavisor-jobs/j/26662D53C4/apply) |
 | **Honeywell Aerospace** | New Grad 2027: Information Systems, Cyber Engineer & Data Science | Remote | 17d | [Apply](https://go.vansh.nyc/1P9) |
 | **Honeywell Aerospace** | Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027 | Remote (US) | 17d | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511) |
@@ -487,11 +500,9 @@ new grads.
 | **[DataVisor](https://www.datavisor.com)** | Data Scientist - Fraud Analytics | Mountain View, CA | 17d | [Apply](https://apply.workable.com/datavisor-jobs/j/FC5ABB4A50/) |
 | **[Skydio](https://www.skydio.com/)** | Autonomy Software Engineer | San Mateo, CA / San Mateo, California, United States | 18d | [Apply](https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854) |
 | **[Honeywell Aerospace](https://simplify.jobs/c/Honeywell-Aerospace)** | Information Systems & Data Science New Grad | United States / Remote (US) | 18d | [Apply](https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120249) |
-| **[Integration Innovation (i3)](https://simplify.jobs/c/I3)** | Junior Machine Learning Engineer | Arlington County, Arlington, VA / Arlington, VA | 18d | [Apply](https://i3-corps.jibeapply.com/jobs/5417?icims=1) |
 | **JPMorgan Chase** | Data Scientist Associate | Plano, TX, United States | 18d | [Apply](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/job/210810053) |
 | **SAIC** | Data Scientist | Camp Smith, HI, United States / Chantilly, VA, United States / Camp Smith, HI, United States | 18d | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2617967) |
 | **Flagshippioneeringinc** | Scientist, Mass Spectrometry Data Science and Machine Learning | Cambridge, MA USA | 18d | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002) |
-| **[ITC Federal](https://simplify.jobs/c/ITC-Federal)** | Data Scientist | Springfield, VA +2 | 19d | [Apply](https://careers-itcfederal.icims.com/jobs/1773/job?mobile=true&needsRedirect=false) |
 | **[DMA](https://dmainc.com/)** | Data Scientist | Fort Wayne, IN | 19d | [Apply](https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/Data-Scientist_REQ811) |
 | **SpaceX** | Software Engineer, Kernels/CUDA (C++) | Seattle, WA / Palo Alto, CA | 20d | [Apply](https://boards.greenhouse.io/spacex/jobs/8955830002?gh_jid=8955830002) |
 | **SpaceX** | Software Engineer, Training/Inference (C++) | Palo Alto, CA / Seattle, WA | 20d | [Apply](https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002) |
@@ -509,7 +520,6 @@ new grads.
 | **Mount Sinai Health Systems** | Data Scientist I - Windreich Department of AI & Human Health | United States | 24d | [Apply](https://ejis.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3044752) |
 | **Scout AI** | AI Engineer (New Grad, 2027) | Sunnyvale, CA | 24d | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
 | **[SAIC](https://simplify.jobs/c/SAIC)** | Data Scientist Associate | Upper Marlboro, MD +2 | 25d | [Apply](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2615778) |
-| **[Johns Hopkins Applied Physics Laboratory](https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory)** | AI/ML Research Engineer | Laurel, MD / Laurel, MD / Laurel, Maryland, United States | 25d | [Apply](https://careers.jhuapl.edu/jobs/59548?icims=1) |
 | **AbbVie** | Associate Data Scientist II – Early Discovery Science | North Chicago, IL +2 | 25d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017066596) |
 | **PayPal** | Data Scientist - Capital Risk, Stress Testing | Chicago, Illinois, United States of America +2 | 25d | [Apply](https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist---Payments-Risk-Management---Data-Analytics_R0138042) |
 | **[Lila Sciences](https://simplify.jobs/c/Lila-Sciences)** | ML Scientist - Retrieval & RAG for Scientific Literature | Cambridge, MA / SF | 25d | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4477299009) |
@@ -522,17 +532,13 @@ new grads.
 | **Howmet Aerospace** | AI Engineer | Pittsburgh, PA | 26d | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120703) |
 | **[All Options](https://simplify.jobs/c/All-Options)** | Graduate Quantitative Researcher | Austin, TX | 27d | [Apply](https://alloptions.bamboohr.com/careers/86/) |
 | **Integra FEC** | Junior Data Scientist | Austin, TX / Austin, TX / Austin, Texas | 27d | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008) |
-| **[Enterprise Holdings](https://simplify.jobs/c/Enterprise-Holdings)** | Data Scientist 1 | St. Louis, MO | 27d | [Apply](https://us-erac.icims.com/jobs/595973/job?mobile=true&needsRedirect=false) |
-| **[Steampunk](https://simplify.jobs/c/Steampunk)** | Associate Data Scientist | McLean, VA +2 | 27d | [Apply](https://careers-steampunk.icims.com/jobs/5916/job?mobile=true&needsRedirect=false) |
 | **[SambaNova Systems](https://simplify.jobs/c/SambaNova-Systems)** | AI Performance Engineer New Grad | Austin, TX +5 | 27d | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224936004) |
 | **[Resurgent Capital Services](https://simplify.jobs/c/Resurgent-Capital-Services)** | Data Scientist 1 | Greenville, SC | 27d | [Apply](https://resurgent.wd1.myworkdayjobs.com/resurgent/job/SC---Greenville/Data-Scientist-I_R0001377) |
 | **[CACI](https://simplify.jobs/c/CACI)** | AI/ML Engineer | Aurora, CO / King of Prussia, PA | 27d | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/King-of-Prussia-PA-US/AI-ML-Engineer_335293) |
-| **Quotewell** | Applied AI Engineer | Austin, TX | 29d | [Apply](https://ats.rippling.com/quotewell/jobs/6e8e9170-74e3-4723-9069-ac3a83442dc9) |
 | **[Lawrence Livermore National Laboratory](http://www.llnl.gov)** | Machine Learning - ML Bioengineer | Livermore, CA | 29d | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016986066-machine-learning-ml-bioengineer?oga=true) |
 | **[GlobalFoundries](https://gf.com)** | AI/ML Device Modeling Engineer - 2027 New College Graduate | Texas, USA +2 | 30d | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/en-US/external/job/USA---Texas---Austin/AI-Enabled-Device-Modeling_JR-2606083) |
 | **Micron** | New College Grad - AI Innovation Research Engineer | San Jose, CA | 30d | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594) |
 | **Honeywell Aerospace** | New Grad 2027: Information Systems & Data Science | Remote | 30d | [Apply](https://go.vansh.nyc/1Ed) |
-| **[Systems Planning and Analysis](https://simplify.jobs/c/System-Planning-And-Analysis)** | Junior Modeling and Simulation Engineer | Alexandria, VA | 30d | [Apply](https://spa.jibeapply.com/jobs/23894?icims=1&lang=en-us) |
 | **[Cresta](https://cresta.com/)** | Applied Data Scientist | Remote - USA / United States (Remote) | 30d | [Apply](https://job-boards.greenhouse.io/cresta/jobs/5486727008) |
 | **Dell Technologies** | Applied Data Scientist, User Insights | Austin, TX, United States | 32d | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/302093) |
 | **Blue Cross Blue Shield of Michigan** | Data Science Analyst I | Detroit, MI | 32d | [Apply](https://go.vansh.nyc/1DR) |
@@ -552,7 +558,6 @@ new grads.
 | **[Upstart](https://simplify.jobs/c/Upstart)** | Applied Scientist | Remote in USA / Remote - USA | 37d | [Apply](https://careers.upstart.com/jobs?gh_jid=8360595) |
 | **Moring Ai** | AI Engineer | Alpharetta, Georgia, 30009, United States | 38d | [Apply](https://moring.zohorecruit.in/jobs/careers/234399000000849015) |
 | **Empire State Realty Trust** | Applied AI Engineer | New York, New York, United States | 38d | [Apply](https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267) |
-| **Cyngn** | Software Engineer, Autonomy - Calibration, Mapping & Localization | Mountain View, CA | 38d | [Apply](https://ats.rippling.com/cyngn/jobs/97edf572-a9ef-4ea6-a643-ee7b30226b6a) |
 | **Booz Allen Hamilton** | Agentic AI Engineer | USA, VA, Arlington (1550 Crystal Dr Suite 300) non-client / Arlington, VA / Arlington, VA | 38d | [Apply](https://bah.wd1.myworkdayjobs.com/bah_jobs/job/arlington-va/agentic-ai-engineer_r0253281) |
 | **AJAIA** | Junior AI Engineer | New York, United States | 38d | [Apply](https://apply.workable.com/ajaia/j/E67B131489) |
 | **Esrtreit** | Applied AI Engineer | New York, New York, United States | 38d | [Apply](https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267) |
@@ -591,11 +596,9 @@ new grads.
 | **Twitch** | Applied Scientist | San Francisco, CA | 58d | [Apply](https://job-boards.greenhouse.io/twitch/jobs/8872835002) |
 | **[R1 RCM](https://simplify.jobs/c/R1-RCM)** | Software Engineer - ML Ops | United States / Remote (US) | 58d | [Apply](https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/Software-Engineer---ML-Ops--R37-_R260000007542) |
 | **R1 RCM** | Machine Learning Engineer | Remote in USA / NYC | 58d | [Apply](https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/ML-Engineer--R37-_R260000007540) |
-| **[Johns Hopkins Applied Physics Laboratory](https://simplify.jobs/c/Johns-Hopkins-Applied-Physics-Laboratory)** | Neural Engineer | Laurel, MD +2 | 58d | [Apply](https://careers.jhuapl.edu/jobs/60068?icims=1) |
 | **Southern Company** | Data Scientist | Atlanta, GA | 58d | [Apply](https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/21914) |
 | **[Periodic Labs](https://simplify.jobs/c/Periodic-Labs)** | Research Scientist - Scaling RL | Montreal, QC, Canada +3 | 58d | [Apply](https://jobs.ashbyhq.com/periodic-labs/20b122c9-b8ec-4fb0-aaf4-9b45902affe0/application?embed=true) |
 | **Tabs** | Research Engineer, AI/ML | New York City, NY | 58d | [Apply](https://jobs.ashbyhq.com/tabs/72be3b7c-9c1a-43c7-8677-dedd9f05ba87/application) |
-| **Johns Hopkins Applied Physics Laboratory** | 2027 Graduate - Autonomous Systems Engineer: Navigation, Controls, Hardware, Software, and Simulation | Laurel, Maryland, United States | 58d | [Apply](http://careers.jhuapl.edu/jobs/60057) |
 | **[ASSA ABLOY](https://simplify.jobs/c/ASSA-ABLOY)** | AI Scientist | Austin, TX +2 | 58d | [Apply](https://assaabloy.jobs2web.com/job/Austin-AI-Scientist-TX-78753/1441539933/?ats=successfactors) |
 | **[Avathon](https://simplify.jobs/c/Avathon)** | Associate AI Engineer - Physical AI | Pleasanton, CA / Pleasanton, California, United States | 58d | [Apply](https://avathon.com/company/careers-job-listing/?gh_jid=4736834005) |
 | **BNY** | 2027 BNY Analyst Program - Engineering (Data Science) | Pittsburgh, PA | 58d | [Apply](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/82246) |
@@ -614,6 +617,7 @@ new grads.
 | **[Hive](https://hivedata.com)** | Machine Learning Engineer | Seattle, WA / San Francisco, CA | 64d | [Apply](https://jobs.lever.co/hive/8977b31f-787d-4b17-ab00-5825764774fe) |
 | **[Michelin](https://simplify.jobs/c/Michelin)** | Data Scientist | Woodburn, IN | 66d | [Apply](https://michelinhr.wd3.myworkdayjobs.com/Michelin/job/WOODBURN-IN/Data-Scientist_R-2026029871-1) |
 | **[GDIT](https://www.gdit.com)** | Data Scientist | USA | 66d | [Apply](https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1) |
+| **Booz Allen Hamilton** | Palantir Data Scientist | Springfield, VA | 67d | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Springfield-VA/Palantir-Data-Scientist_R0251630) |
 | **Becoming** | Applied AI Engineer | San Francisco, CA | 68d | [Apply](https://apply.workable.com/becoming/j/15A6DEBBF1) |
 | **Brillio** | AI Engineer | Dallas, Texas, United States / Dallas, TX | 69d | [Apply](https://jobs.lever.co/brillio-2/3de75f8b-9ddc-4908-b67d-d6e91bafd9e2) |
 | **[Petra Security](https://petrasecurity.com/)** | Quantitative Researcher | San Francisco, CA | 71d | [Apply](https://jobs.ashbyhq.com/petra-security/0cdef9cc-124c-4317-9df3-8423dfe33b30) |
@@ -633,8 +637,8 @@ new grads.
 | **Groundswell** | Applied AI Engineer | Remote - Virginia, USA +47 | 88d | [Apply](https://groundswell.wd12.myworkdayjobs.com/en-US/groundswell/job/Remote---Virginia/Applied-AI-Engineer_JR101095) |
 | **SpaceX** | Site Reliability Engineer (High Performance Computing) | Hawthorne, CA | 88d | [Apply](https://boards.greenhouse.io/spacex/jobs/8831632002?gh_jid=8831632002) |
 | **[CFD Research](https://www.cfd-research.com)** | Computer Vision Engineer - TS/SCI | Dayton, OH | 88d | [Apply](https://www.cfd-research.com/jobs?gh_jid=4411856009) |
-| **[Peraton](https://simplify.jobs/c/Peraton)** | Artificial Intelligence/Machine Learning Engineer 1 | Laurel, MD | 89d | [Apply](https://peraton.jibeapply.com/jobs/171011?icims=1) |
 | **PayPal** | Data Scientist - Payments Risk Management & Data Analytics | Chicago, IL | 95d | [Apply](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist---Payments-Risk-Management---Data-Analytics_R0138042) |
+| **Pfizer** | Translational AI Engineer | Massachusetts, USA | 107d | [Apply](https://pfizer.wd1.myworkdayjobs.com/en-US/pfizercareers/job/United-States---Massachusetts---Cambridge/Translational-AI-Engineer_4962398-1) |
 | **[P&G - Procter & Gamble](https://us.pg.com)** | Data Science - Master’s degree - 2027 Grads | Cincinnati, OH | 116d | [Apply](https://pg.wd5.myworkdayjobs.com/en-US/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Science--Master-s-degree---2027-Grads-_R000157919) |
 | **[KLA](https://simplify.jobs/c/KLA)** | AI Engineer - Computer Vision/Signal Processing | Milpitas, CA | 117d | [Apply](https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/AI-Engineer--Computer-Vision-Signal-Processing_2638582) |
 | **[Procter & Gamble](https://simplify.jobs/c/Procter-Gamble-Company)** | Data Science New Grad - Master’s degree | Cincinnati, OH | 118d | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Science--Master-s-degree---2027-Grads-_R000157919) |
