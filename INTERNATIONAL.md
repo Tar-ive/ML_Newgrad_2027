@@ -12,7 +12,7 @@ to find the twelve that train models.
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-20 18:42 UTC_
+_Last refreshed: 2026-12-20 20:45 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,7 +25,7 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **[Uber](https://www.uber.com)** | Machine Learning Engineer II | San Francisco, CA +3 | **1d** | [Apply](https://www.uber.com/global/en/careers/list/304685) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Havas](https://www.havas.com/)** | Junior Data Scientist - all gender mit Schwerpunkt UI/UX | Düsseldorf, Germany | **1d** | [Apply](https://havas.wd3.myworkdayjobs.com/en-US/mediaexternalcareersite/job/Dsseldorf/XMLNAME--Junior--Data-Scientist--all-gender--mit-Schwerpunkt-UI-UX_JR0102341) |
 | **Jobgether** | AI Engineer (Computer Vision) | India | **1d** | [Apply](https://jobs.lever.co/jobgether/e7314b00-3f52-44fe-9fbc-7d64c054c015) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **2d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
@@ -44,7 +44,8 @@ cliff after the first few days of a posting being live.
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **2d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **RTX** | AI Engineer (P2) - AI Accelerator | US-CT-EAST HARTFORD-RTRC L ~ 411 Silver Ln ~ RTRC L | **2d** | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-east-hartford-rtrc-l--411-silver-ln--rtrc-l/ai-engineer--p2----ai-accelerator_01894759) |
 | **Micron** | New College Grad - AI Engineer | Boise, ID - ID1 | **2d** | [Apply](https://micron.wd1.myworkdayjobs.com/external/job/boise-id---id1/ai-engineer_jr108949) |
-| **Apple** | AIML - Machine Learning Research | Cupertino | **2d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **2d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
+| **Apple** | AIML - Machine Learning Research | Cupertino | **3d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Xperteez Technology](https://xperteez.co.in)** | Junior Machine Learning Engineer - Remote | Worldwide | **3d** | [Apply](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
@@ -60,7 +61,6 @@ cliff after the first few days of a posting being live.
 | **Apple** | Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models | Beijing | **4d** | [Apply](https://jobs.apple.com/en-us/details/200699991/research-engineer-scientist-training-data-evaluation-apple-foundation-models) |
 | **NVIDIA** | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | US, CA, Santa Clara | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551) |
 | **[Barclays](https://simplify.jobs/c/Barclays)** | Customer and Digital Data Science New Grad | Glasgow, UK | **4d** | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328) |
-| **[Google](https://www.google.com)** | Research Scientist - DeepMind | London, United Kingdom | **4d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/137166267394990790) |
 | **Fitch Group** | Machine Learning Engineer (Chicago) | FGSI Chicago | **4d** | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=C0016306184P&career_job_req_id=51103) |
 | **Jobgether** | DevOps/MLOps Engineer | India | **4d** | [Apply](https://jobs.lever.co/jobgether/332a62be-7743-4b50-a442-7764f6b01505) |
 | **Amazon** | Data Scientist | US, WA, Seattle | **4d** | [Apply](https://www.amazon.jobs/en/jobs/10631567/data-scientist) |
@@ -108,10 +108,11 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **[Uber](https://www.uber.com)** | Machine Learning Engineer II | San Francisco, CA +3 | **1d** | [Apply](https://www.uber.com/global/en/careers/list/304685) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **2d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **2d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
-| **Apple** | AIML - Machine Learning Research | Cupertino | **2d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **2d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
+| **Apple** | AIML - Machine Learning Research | Cupertino | **3d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **3d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | **3d** | [Apply](https://jobs.apple.com/en-us/details/200700410) |
@@ -120,7 +121,6 @@ and autonomy set.
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - LLM and Foundation Model - PhD New College Grad 2027 | Santa Clara, CA +1 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **Apple** | Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models | Beijing | **4d** | [Apply](https://jobs.apple.com/en-us/details/200699991/research-engineer-scientist-training-data-evaluation-apple-foundation-models) |
 | **NVIDIA** | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | US, CA, Santa Clara | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551) |
-| **[Google](https://www.google.com)** | Research Scientist - DeepMind | London, United Kingdom | **4d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/137166267394990790) |
 | **Adobe** | 2027 University Graduate - Research Scientist | San Jose | **4d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **Amazon** | Data Scientist | US, WA, Seattle | **4d** | [Apply](https://www.amazon.jobs/en/jobs/10631567/data-scientist) |
 | **[Lyft](https://www.lyft.com)** | Data Scientist - Causal Inference - Offerings | Toronto, Canada | 8d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8982327002?gh_jid=8982327002) |
@@ -160,7 +160,7 @@ and autonomy set.
 | **ByteDance** | Research Scientist Graduates - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start | Seattle, Washington | 80d | [Apply](https://joinbytedance.com/search/7623552015124154629) |
 | **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 80d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 | **[Qualcomm](https://www.qualcomm.com)** | Associate Engineer - CAD AI/ML | Bengaluru, India | 85d | [Apply](https://careers.qualcomm.com/careers/job/446721332822) |
-| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore | 88d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
+| **[TikTok](https://www.tiktok.com)** | CV/NLP/Multimodal LLM Machine Learning Engineer Graduate - Trust and Safety Platform - 2027 Start - PhD | Singapore / Singapore, Singapore, Singapore | 88d | [Apply](https://lifeattiktok.com/search/7688653987118106933) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Amazon Shipping | Gurugram, India | 88d | [Apply](https://www.amazon.jobs/jobs/10557374/apply) |
 | **[Qualcomm](https://www.qualcomm.com)** | System Performance Engineer - NSP/NPU - AI/ML | Bengaluru, India | 103d | [Apply](https://careers.qualcomm.com/careers/job/446721041865) |
 <!-- TABLE_BIGTECH_END -->
