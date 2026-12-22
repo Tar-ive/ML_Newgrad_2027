@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**211** open roles
+**212** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-22 02:20 UTC_
+_Last refreshed: 2026-12-22 09:17 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -50,7 +50,7 @@ cliff after the first few days of a posting being live.
 | **[Xperteez Technology](https://xperteez.co.in)** | Junior Machine Learning Engineer - Remote | Worldwide | **4d** | [Apply](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | **4d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
-| **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Healthcare** | Core Speech Software Engineer - Saudi Arabia, Remote | SA, VIRTUAL | **5d** | [Apply](https://healthcare.wd1.myworkdayjobs.com/Search/job/SA-VIRTUAL/Core-Speech-Software-Engineer---Saudi-Arabia--Remote_R01136257-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | **5d** | [Apply](https://jobs.apple.com/en-us/details/200700410) |
 | **[Genentech](https://simplify.jobs/c/Genentech)** | Machine Learning Scientist - Frontier Research, AI for Drug Discovery | NYC / New York, NY | **5d** | [Apply](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458) |
@@ -62,6 +62,7 @@ cliff after the first few days of a posting being live.
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - LLM and Foundation Model - PhD New College Grad 2027 | Santa Clara, CA +1 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **[MSD](https://www.msd.com)** | Junior Data Scientist - Computer Vision | Prague, Czechia | **5d** | [Apply](https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/CZE---Central-Bohemian---Prague-Five/Junior-Data-Scientist--Computer-Vision_R428374-1) |
 | **Apple** | Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models | Beijing | **6d** | [Apply](https://jobs.apple.com/en-us/details/200699991/research-engineer-scientist-training-data-evaluation-apple-foundation-models) |
+| **NVIDIA** | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | US, CA, Santa Clara | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551) |
 | **[Barclays](https://simplify.jobs/c/Barclays)** | Customer and Digital Data Science New Grad | Glasgow, UK | **6d** | [Apply](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Glasgow-Campus/XMLNAME-2027-Customer-and-Digital---Data-Science-Graduate-Programme-Glasgow_JR-0000129328) |
 | **[Google](https://www.google.com)** | Research Scientist - DeepMind | London, United Kingdom | **6d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/137166267394990790) |
 | **Fitch Group** | Machine Learning Engineer (Chicago) | FGSI Chicago | **6d** | [Apply](https://career5.successfactors.eu/career?career_ns=job_listing&company=C0016306184P&career_job_req_id=51103) |
@@ -100,12 +101,13 @@ and autonomy set.
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **4d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **4d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | **4d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
-| **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | **5d** | [Apply](https://jobs.apple.com/en-us/details/200700410) |
 | **Apple** | AIML Resident - Human Centered Machine Learning | Pittsburgh | **5d** | [Apply](https://jobs.apple.com/en-us/details/200700397) |
 | **Apple** | AIML Resident - Machine Learning Research | San Francisco | **5d** | [Apply](https://jobs.apple.com/en-us/details/200700410/aiml-resident-machine-learning-research) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - LLM and Foundation Model - PhD New College Grad 2027 | Santa Clara, CA +1 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **Apple** | Research Engineer / Scientist - Training Data & Evaluation, Apple Foundation Models | Beijing | **6d** | [Apply](https://jobs.apple.com/en-us/details/200699991/research-engineer-scientist-training-data-evaluation-apple-foundation-models) |
+| **NVIDIA** | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027 | US, CA, Santa Clara | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2026_JR2027551) |
 | **[Google](https://www.google.com)** | Research Scientist - DeepMind | London, United Kingdom | **6d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/137166267394990790) |
 | **Adobe** | 2027 University Graduate - Research Scientist | San Jose | **6d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **Amazon** | Data Scientist | US, WA, Seattle | **6d** | [Apply](https://www.amazon.jobs/en/jobs/10631567/data-scientist) |
@@ -119,7 +121,7 @@ and autonomy set.
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | AI and Quant Devtech Engineer New Grad | California +2 | 19d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) |
 | **[Adobe](https://simplify.jobs/c/Adobe)** | Research Scientist/Engineer New Grad | SF / San Francisco | 20d | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600) |
 | **[NVIDIA](https://www.nvidia.com)** | Applied AI Engineer - New College Grad 2027 | Shanghai, China | 20d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/China-Shanghai/Applied-AI-Engineer---New-College-Grad-2027_JR2030657) |
-| **Nvidia** | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 | US, CA, Santa Clara / US, Remote | 22d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
+| **Nvidia** | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 | US, CA, Santa Clara / US, Remote | 22d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--Inference-and-Model-Optimization---New-College-Grad-2027_JR2030928) |
 | **[Amazon](https://www.amazon.com)** | Applied Scientist I - Print On Demand Science | Bengaluru, India | 26d | [Apply](https://www.amazon.jobs/jobs/10618216/apply) |
 | **NVIDIA** | Software Engineer, DL Kernel Libraries - New College Grad 2027 | US, CA, Santa Clara | 27d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
 | **[Google](https://www.google.com)** | Associate Data Scientist - Causal Machine Learning - Decision Science Systems - gReach Program - Japanese - English | Tokyo, Japan | 38d | [Apply](https://www.google.com/about/careers/applications/jobs/results/91377141089739462) |
@@ -190,7 +192,7 @@ new grads.
 | **[Cisco](https://www.cisco.com/)** | AI Researcher | Alpharetta, GA +2 | **3d** | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Alpharetta-Georgia-US/AI-Researcher_2028324) |
 | **[Bosch](https://www.bosch.com/)** | PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems | Botswana | **3d** | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167858999-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems?oga=true) |
 | **[Citi](https://www.citigroup.com)** | BANAMEX Analista de Advanced Analytics y Machine Learning | Mexico City, Mexico | **3d** | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Analista-de-Advanced-Analytics-y-Machine-Learning_261008163) |
-| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | **3d** | [Apply](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Senior-Autonomy-Systems-Engineering-Specialist_R0000398223) |
+| **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | **4d** | [Apply](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Senior-Autonomy-Systems-Engineering-Specialist_R0000398223) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Gaithersburg, MD | Gaithersburg - MD | **4d** | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Gaithersburg--MD_R-265959) |
 | **AstraZeneca** | Research and Development (R&D) Graduate programme – Data Sciences & AI – US - Cambridge, MA | Cambridge Kendall SQ - MA | **4d** | [Apply](https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958) |
 | **Invesco** | Early Career Analyst - Real Estate (Data Science) | Dallas, Texas | **4d** | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2) |

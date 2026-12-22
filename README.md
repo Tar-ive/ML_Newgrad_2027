@@ -13,12 +13,12 @@ Four kinds of role make the list, and nothing else does: **ML/AI**, **data scien
 specialization**. Everything is new grad through roughly three years.
 
 <!-- COUNT_START -->
-**470** open roles
+**472** open roles
 <!-- COUNT_END -->
 in the US · [🌍 International roles](/INTERNATIONAL.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-22 02:20 UTC_
+_Last refreshed: 2026-12-22 09:17 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -85,7 +85,7 @@ cliff after the first few days of a posting being live.
 | **[Edwards Lifesciences](https://www.edwards.com)** | Engineer I - AI/ML | — | **5d** | [Apply](https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers/job/Costa-Rica-Cartago-BSC/Engineer-I--AI-ML_Req-52948) |
 | **[Edwards Lifesciences](https://www.edwards.com)** | Engr I - AI/ML | — | **5d** | [Apply](https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers/job/Costa-Rica-Cartago-BSC/Engr-I--AI-ML_Req-52947) |
 | **[Lockheed Martin](https://www.lockheedmartin.com)** | Data Scientist Asc - Early Career | Fort Worth, TX | **5d** | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477990513) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **[Amazon](https://simplify.jobs/c/Amazon)** | Applied Scientist | Boston, MA +6 | **6d** | [Apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, United States | **6d** | [Apply](https://job-boards.greenhouse.io/roblox/jobs/8486186) |
 | **[neurohire.ai](https://simplify.jobs/c/Neurohire-Ai)** | AI & ML Engineer | Remote in USA | **6d** | [Apply](https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/apply) |
@@ -159,8 +159,8 @@ and autonomy set.
 | **Amazon** | Data Scientist II | Arlington, Virginia, USA | **5d** | [Apply](https://account.amazon.jobs/jobs/10631566/apply) |
 | **[NVIDIA](https://www.nvidia.com)** | Research Scientist - Robotics Research - PhD New College Grad 2027 | Seattle, WA | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) |
 | **Qualcomm** | PE Software Engineer | Santa Clara, California, United States of America | **5d** | [Apply](https://careers.qualcomm.com/careers/job/446721155295) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Robotics Research | Seattle, WA +2 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473) |
-| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **5d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Robotics Research | Seattle, WA +2 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2026_JR2011473) |
+| **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist - LLM and Foundation Model | Santa Clara, CA +4 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) |
 | **[Amazon](https://simplify.jobs/c/Amazon)** | Applied Scientist | Boston, MA +6 | **6d** | [Apply](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) |
 | **Roblox** | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA, United States | **6d** | [Apply](https://job-boards.greenhouse.io/roblox/jobs/8486186) |
 | **[NVIDIA](https://simplify.jobs/c/NVIDIA)** | Research Scientist New Grad - Autonomous Systems and Physical AI Research | Canada +6 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) |
@@ -381,6 +381,7 @@ new grads.
 | **[Haskell](https://simplify.jobs/c/Haskell)** | Construction Technology Specialist - AI Researcher | Jacksonville, FL | **6d** | [Apply](https://haskell.jibeapply.com/jobs/8832?icims=1&lang=en-us) |
 | **[KLA](https://simplify.jobs/c/KLA)** | AI Deep Learning and Image Processing Engineer | Milpitas, CA | **6d** | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-Deep-Learning-and-Image-Processing-Engineer_2638582) |
 | **[Booz Allen](https://www.boozallen.com)** | Data Scientist | Alexandria, VA +15 | **6d** | [Apply](https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Alexandria-VA/Data-Scientist_R0254405) |
+| **LabCorp** | Associate Data Scientist | Remote in USA / Remote - USA +2 | **7d** | [Apply](https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402) |
 | **[Veros Credit](https://www.veroscredit.com)** | Data Scientist | Santa Ana, CA / Santa Ana, CA / Santa Ana, California, United States | **7d** | [Apply](https://careers-veroscredit.icims.com/jobs/3398/data-scientist/job) |
 | **[Actfore](https://simplify.jobs/c/Actfore)** | Junior Data Scientist | Reston, VA | **7d** | [Apply](https://actfore.bamboohr.com/careers/58/) |
 | **E Clerx** | AI Engineer | New York, New York, United States | **7d** | [Apply](https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124) |
@@ -398,6 +399,7 @@ new grads.
 | **[Persona AI](https://simplify.jobs/c/Persona-AI)** | Engineer 1 - Perception | Houston, TX | 8d | [Apply](https://jobs.ashbyhq.com/persona.ai/7f823766-f874-4406-b2a4-86bb79d34bf6/application?embed=true) |
 | **Major League Soccer** | AI Engineer | New York, New York, United States | 9d | [Apply](https://careers-mlssoccer.icims.com/jobs/2566/job?in_iframe=1) |
 | **Leprino** | Data Scientist I (Machine Learning & AI Engineering) | Denver, CO USA | 9d | [Apply](https://career4.successfactors.com/career?career_ns=job_listing&company=1059650P&career_job_req_id=32386) |
+| **Northrop Grumman** | Data Scientist | United States-California-El Segundo | 9d | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/Data-Scientist_R10261954) |
 | **Shipt** | Data Scientist-1 | San Francisco, CA | 9d | [Apply](https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Data-Scientist-1_R4371) |
 | **[Atoms](https://simplify.jobs/c/Atoms)** | AI Researcher New Grad | SF +2 | 10d | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980501002) |
 | **[Atoms](https://simplify.jobs/c/Atoms)** | AI Researcher New Grad - PhD | SF +2 | 10d | [Apply](https://job-boards.greenhouse.io/atoms/jobs/8980500002) |
@@ -418,7 +420,7 @@ new grads.
 | **[42dot](https://42dot.ai/)** | Machine Learning Engineer - Autonomy | San Francisco, CA | 11d | [Apply](https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411) |
 | **[Fanduel](https://www.fanduel.com)** | Data Scientist - All Levels | Jersey City, NJ +2 | 11d | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8471896) |
 | **[Rivian](https://careers.rivian.com)** | New Grad 2027: AI Platform, Autonomy | Palo Alto, CA | 12d | [Apply](https://go.vansh.nyc/1VO) |
-| **[Caterpillar](https://simplify.jobs/c/Caterpillar-Inc)** | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Peoria, IL +2 | 12d | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
+| **Caterpillar** | Physical AI and Construction Autonomy: Robotics - Simulation and Software Engineering | Peoria, IL +2 | 12d | [Apply](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026) |
 | **[General Dynamics Information Technology](https://simplify.jobs/c/GDIT)** | Data Scientist | Hurlburt Field, FL +3 | 12d | [Apply](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485-1) |
 | **Parasail** | New Grad 2027: Forward Deploy Engineer, Model Inference | San Mateo, CA | 12d | [Apply](https://go.vansh.nyc/1WE) |
 | **Parasail** | Forward Deploy Engineer, Model Inference (New Graduate '27) | San Mateo, CA | 12d | [Apply](https://jobs.ashbyhq.com/parasail/da595923-4e35-4ba1-875d-383276069cf7/application) |
@@ -513,8 +515,8 @@ new grads.
 | **Dell Technologies** | Applied Data Scientist, User Insights | Austin, TX, United States | 34d | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/302093) |
 | **Blue Cross Blue Shield of Michigan** | Data Science Analyst I | Detroit, MI | 34d | [Apply](https://go.vansh.nyc/1DR) |
 | **Booz Allen Hamilton** | New Grad 2027: Data Scientist | Washington, DC / Honolulu, HI / Washington, DC | 35d | [Apply](https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Honolulu-HI/Data-Scientist_R0250815) |
-| **SpaceX** | Software Engineer (Starship) | Bastrop, TX +2 | 35d | [Apply](https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002) |
 | **[Pierre Fabre](https://www.pierre-fabre.com)** | Data Scientist Junior - Business Analytics - CDI - H/F | — | 35d | [Apply](https://pierrefabre.wd3.myworkdayjobs.com/en-US/external_career_site/job/Hauts-de-Seine-92/Data-Scientist-Junior---Business-Analytics_JR114497-1) |
+| **SpaceX** | Software Engineer (Starship) | Starbase, TX +2 | 35d | [Apply](https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002) |
 | **Flowcode** | Applied AI Engineer: Product & Experience | New York, NY | 39d | [Apply](https://boards.greenhouse.io/flowcode/jobs/4753183005) |
 | **Flowcode** | Applied AI Engineer: Solutions & Infrastructure | New York, NY | 39d | [Apply](https://boards.greenhouse.io/flowcode/jobs/4753182005) |
 | **E Clerx** | Junior AI Engineer | New York, New York, United States | 39d | [Apply](https://fa-ewji-dev1-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/82760) |
