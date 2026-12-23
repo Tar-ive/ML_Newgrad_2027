@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**217** open roles
+**215** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-23 22:11 UTC_
+_Last refreshed: 2026-12-23 23:20 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -31,7 +31,6 @@ cliff after the first few days of a posting being live.
 | **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **today** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **USAA** | Decision Science Analyst I - Credit Card Analytics | San Antonio | **today** | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-IIIII/Decision-Science-Analyst-I---Credit-Card-Analytics_R0123298) |
 | **Apple** | Machine Learning Engineer - NLP/LLM (2027 New Grad) | Beijing | **today** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[NXP Semiconductors](https://www.nxp.com)** | AI/ML Optimization Engineer - Edge AI - Graduate - f/m/d | Munich, Germany +1 | **1d** | [Apply](https://nxp.wd116.myworkdayjobs.com/en-US/careers/job/Munich/AI-ML-Optimization-Engineer--Edge-AI---Graduate---f-m-d-_R-10068468) |
 | **[Richemont](https://www.richemont.com)** | Junior Data Scientist - 2 years fixed term contract | Plan-les-Ouates, Switzerland | **1d** | [Apply](https://richemont.wd3.myworkdayjobs.com/en-US/richemont/job/PLAN-LES-OUATES/Junior-Data-Scientist---2-years-fixed-term-contract_JR137406-1) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **1d** | [Apply](https://jobs.apple.com/en-us/details/200698338/ai-ml-engineering-retail-marcom-engineering) |
@@ -59,7 +58,6 @@ cliff after the first few days of a posting being live.
 | **[Royal Bank of Canada](https://simplify.jobs/c/Royal-Bank-Of-Canada)** | Applied AI Scientist - Investment Analytics | Toronto, ON, Canada | **5d** | [Apply](https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/Applied-AI-Scientist--Investment-Analytics_R-0000194891-2) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **5d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **RTX** | AI Engineer (P2) - AI Accelerator | US-CT-EAST HARTFORD-RTRC L ~ 411 Silver Ln ~ RTRC L | **5d** | [Apply](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ct-east-hartford-rtrc-l--411-silver-ln--rtrc-l/ai-engineer--p2----ai-accelerator_01894759) |
-| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **5d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **[Xperteez Technology](https://xperteez.co.in)** | Junior Machine Learning Engineer - Remote | Worldwide | **6d** | [Apply](https://app.dover.io/apply/job/72283c16-039d-4643-b272-16041d4b57b2/) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | **6d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
@@ -96,11 +94,9 @@ and autonomy set.
 |---|---|---|---|---|
 | **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **today** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **Apple** | Machine Learning Engineer - NLP/LLM (2027 New Grad) | Beijing | **today** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **1d** | [Apply](https://jobs.apple.com/en-us/details/200698338/ai-ml-engineering-retail-marcom-engineering) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **5d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **5d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
-| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **5d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | **6d** | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | **6d** | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
