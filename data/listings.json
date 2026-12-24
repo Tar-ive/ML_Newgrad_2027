@@ -371,6 +371,461 @@
  },
  {
   "active": true,
+  "apply_url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+  "category": "Software",
+  "company": "Amazon",
+  "company_url": "https://simplify.jobs/c/Amazon",
+  "date_posted": 1798070400,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "e57088966703",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "Seattle, WA",
+   "Arlington County, Arlington, VA",
+   "NYC",
+   "Bellevue, WA",
+   "Sunnyvale, CA",
+   "Seattle, Washington, USA",
+   "Sunnyvale, California, USA",
+   "Bellevue, Washington, USA",
+   "Arlington, Virginia, USA",
+   "New York, New York, USA"
+  ],
+  "salary": null,
+  "sources": [
+   "ats",
+   "harrycodingnow",
+   "simplify",
+   "vanshb03",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Software Development Engineer - Machine Learning/Automated Reasoning",
+  "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+  "urls": [
+   "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "https://go.vansh.nyc/28W",
+   "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "https://account.amazon.jobs/jobs/10637561/apply"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": 1798070400,
+   "reason": "",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
+   "v": 1,
+   "via": "amazon",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract",
+  "category": null,
+  "company": "Google",
+  "company_url": null,
+  "date_posted": null,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1798070400,
+  "id": "fccd0bb07ca2",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Pre-Doctoral Researcher, University Graduate, 2027 Starts (Fixed-Term Contract)",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract",
+  "urls": [
+   "https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://www.google.com/about/careers/applications/jobs/results/131764895048704710-predoctoral-researcher-university-graduate-2027-starts-fixedterm-contract",
+   "v": 1,
+   "via": "google",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7668582542044072245",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "1eb358cca487",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "Seattle, Washington, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start",
+  "url": "https://lifeattiktok.com/search/7668582542044072245",
+  "urls": [
+   "https://lifeattiktok.com/search/7668582542044072245",
+   "https://lifeattiktok.com/search/7668582086900680965"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7668582542044072245",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7674029284265838853",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 2,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "14632b709838",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer - TikTok Search Engine",
+  "url": "https://lifeattiktok.com/search/7674029284265838853",
+  "urls": [
+   "https://lifeattiktok.com/search/7674029284265838853"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7674029284265838853",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7639632990934960389",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 2,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "6017dfe36177",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer, Pangle - SIA",
+  "url": "https://lifeattiktok.com/search/7639632990934960389",
+  "urls": [
+   "https://lifeattiktok.com/search/7639632990934960389"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7639632990934960389",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7626968373985429765",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 1,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "faa17f31e130",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer, AI Agent",
+  "url": "https://lifeattiktok.com/search/7626968373985429765",
+  "urls": [
+   "https://lifeattiktok.com/search/7626968373985429765"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7626968373985429765",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7231665935751940413",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 2,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "c63e890710d1",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer, Ads Integrity",
+  "url": "https://lifeattiktok.com/search/7231665935751940413",
+  "urls": [
+   "https://lifeattiktok.com/search/7231665935751940413"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7231665935751940413",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7675829388634392837",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 0,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "dcdb7d7708b0",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start",
+  "url": "https://lifeattiktok.com/search/7675829388634392837",
+  "urls": [
+   "https://lifeattiktok.com/search/7675829388634392837"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7675829388634392837",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7668724383120804149",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "24962c917cba",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start",
+  "url": "https://lifeattiktok.com/search/7668724383120804149",
+  "urls": [
+   "https://lifeattiktok.com/search/7668724383120804149"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7668724383120804149",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7280570149262117179",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 2,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "4f2301fc23ec",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer - Infrastructure, TikTok Search Engine",
+  "url": "https://lifeattiktok.com/search/7280570149262117179",
+  "urls": [
+   "https://lifeattiktok.com/search/7280570149262117179"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7280570149262117179",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7657821105365027077",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1798070400,
+  "id": "d3f1ebe1aec0",
+  "is_usa": false,
+  "last_seen": 1798070400,
+  "locations": [
+   "Sydney, New South Wales, Australia"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS)",
+  "url": "https://lifeattiktok.com/search/7657821105365027077",
+  "urls": [
+   "https://lifeattiktok.com/search/7657821105365027077"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7657821105365027077",
+   "v": 1,
+   "via": "tiktok",
+   "years": null
+  }
+ },
+ {
+  "active": true,
   "apply_url": "https://boards.greenhouse.io/spacex/jobs/8975377002?gh_jid=8975377002",
   "category": null,
   "company": "SpaceX",
@@ -966,6 +1421,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -1112,47 +1568,6 @@
  },
  {
   "active": true,
-  "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
-  "category": null,
-  "company": "Lockheed Martin",
-  "company_url": null,
-  "date_posted": 1797984000,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1797897600,
-  "id": "8daa1cf1c458",
-  "is_usa": true,
-  "last_seen": 1798070400,
-  "locations": [
-   "Littleton, CO"
-  ],
-  "salary": null,
-  "sources": [
-   "zapply"
-  ],
-  "tier": "other",
-  "title": "A/AI Machine Learning Engineering Asc - Early Career",
-  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
-  "urls": [
-   "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
-   "https://lockheedmartin.eightfold.ai/careers/job/996477266627"
-  ],
-  "verification": {
-   "checked": 1798110000,
-   "confirmed": 1798110000,
-   "evidence": null,
-   "posted": 1797967388,
-   "reason": "posting page renders",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
-   "v": 1,
-   "via": "page",
-   "years": null
-  }
- },
- {
-  "active": true,
   "apply_url": "https://jobs.ashbyhq.com/mistral.ai/538da5e5-3f09-4eeb-8df2-07667a4161dd/application?embed=true",
   "category": "AI/ML/Data",
   "company": "Mistral AI",
@@ -1219,11 +1634,11 @@
    "https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "recheck failed: board not scraped this run",
+   "reason": "on the employer's board",
    "status": "live",
    "strikes": 0,
    "url": "https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad",
@@ -1304,13 +1719,12 @@
    "https://www.dreamworkhq.com/job/66832819-9e60-4bb3-989c-6c3d646f0ff3"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 24,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 25,
    "url": "https://www.google.com/about/careers/applications/jobs/results/124598213834351302",
    "v": 1,
    "via": "google",
@@ -1345,7 +1759,7 @@
    "https://draftkings.wd1.myworkdayjobs.com/en-US/campus_career_portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "At least 1 year of professional experience in Data Science, Machine Learning, or a related technical role.",
    "posted": 1792713600,
@@ -1790,6 +2204,47 @@
    "v": 1,
    "via": "ashby",
    "years": "2+ yrs"
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
+  "category": null,
+  "company": "Lockheed Martin",
+  "company_url": null,
+  "date_posted": 1797897600,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1797897600,
+  "id": "8daa1cf1c458",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "Littleton, CO"
+  ],
+  "salary": null,
+  "sources": [
+   "zapply"
+  ],
+  "tier": "other",
+  "title": "A/AI Machine Learning Engineering Asc - Early Career",
+  "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
+  "urls": [
+   "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
+   "https://lockheedmartin.eightfold.ai/careers/job/996477266627"
+  ],
+  "verification": {
+   "checked": 1798110000,
+   "confirmed": 1798110000,
+   "evidence": null,
+   "posted": 1797967388,
+   "reason": "posting page renders",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477304546",
+   "v": 1,
+   "via": "page",
+   "years": null
   }
  },
  {
@@ -2438,7 +2893,7 @@
    "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/AI-Research---Development-Trainee_JR108741-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -2637,6 +3092,7 @@
   ],
   "salary": null,
   "sources": [
+   "ats",
    "dreamworkhq",
    "harrycodingnow"
   ],
@@ -2645,7 +3101,8 @@
   "url": "https://www.amazon.jobs/en/jobs/10628801/machine-learning-engineer-exr-ops-tech-team",
   "urls": [
    "https://www.amazon.jobs/en/jobs/10628801/machine-learning-engineer-exr-ops-tech-team",
-   "https://www.dreamworkhq.com/job/8553d92a-2b79-4244-9694-d1e81b24d431"
+   "https://www.dreamworkhq.com/job/8553d92a-2b79-4244-9694-d1e81b24d431",
+   "https://account.amazon.jobs/jobs/10628801/apply"
   ],
   "verification": {
    "checked": 1797930000,
@@ -2688,7 +3145,7 @@
    "https://www.dreamworkhq.com/job/c6916b73-04b8-427c-8856-8f5c984b7415"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "5+ years of experience developing software, machine learning, AI, or data-driven solutions through professional, academic, research, or internship experience.",
    "posted": 1796860800,
@@ -3615,7 +4072,7 @@
    "https://www.dreamworkhq.com/job/19164d75-79b1-4672-a209-77568af8bc23"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Maximum 5 years of total professional experience in Data Analytics, Data Science, Data Engineering, or related fields.",
    "posted": 1795149761,
@@ -3670,6 +4127,49 @@
  },
  {
   "active": true,
+  "apply_url": "https://account.amazon.jobs/jobs/10585203/apply",
+  "category": "Other",
+  "company": "Amazon",
+  "company_url": null,
+  "date_posted": 1797811200,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1792540800,
+  "id": "3305de935287",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "North Reading, Massachusetts, USA",
+   "Pasadena, California, USA"
+  ],
+  "salary": "Not listed",
+  "sources": [
+   "ats",
+   "coconight"
+  ],
+  "tier": "bigtech",
+  "title": "Applied Scientist II",
+  "url": "https://account.amazon.jobs/jobs/10585203/apply",
+  "urls": [
+   "https://account.amazon.jobs/jobs/10585203/apply",
+   "https://account.amazon.jobs/jobs/10634364/apply"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": null,
+   "evidence": "- At least 1 year of relevant academic research or industry experience within Robotics, Computer Vision, Machine Learning, Optimization, Manipulation, Perception, Motion Planning and Controls, Movemen",
+   "posted": 1792540800,
+   "reason": "mass closure suppressed (not in search)",
+   "status": "unknown",
+   "strikes": 40,
+   "url": "https://account.amazon.jobs/jobs/10585203/apply",
+   "v": 1,
+   "via": "amazon",
+   "years": "1+ yrs"
+  }
+ },
+ {
+  "active": true,
   "apply_url": "https://account.amazon.jobs/jobs/10631671/apply",
   "category": "Other",
   "company": "Amazon",
@@ -3686,6 +4186,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -3772,6 +4273,7 @@
   ],
   "salary": "$186k/yr",
   "sources": [
+   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -3945,12 +4447,12 @@
    "https://www.dreamworkhq.com/job/1638ed4e-ad4f-4918-888b-972b4b9d859e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 12,
+   "strikes": 13,
    "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=scotiabank&career_job_req_id=282674",
    "v": 1,
    "via": "page",
@@ -3987,13 +4489,12 @@
    "https://www.dreamworkhq.com/job/06fa1ff0-4495-44ee-b71c-caff6e2046d7"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
    "evidence": "2+ years of experience developing software, data, or machine learning solutions",
    "posted": 1796947200,
-   "reason": "recheck failed: blocked: HTTP 429",
-   "status": "live",
-   "strikes": 1,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 2,
    "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/ai-engineer_r0255166",
    "v": 1,
    "via": "workday",
@@ -4105,7 +4606,7 @@
    "https://www.dreamworkhq.com/job/2b157971-fa19-4a2b-a163-41eef2ec8319"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -4145,7 +4646,7 @@
    "https://www.dreamworkhq.com/job/d6ee75f1-54d7-4369-ae39-18e1ebdb477e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -4680,13 +5181,12 @@
    "https://www.uber.com/global/en/careers/list/304685"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 9,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 10,
    "url": "https://www.uber.com/global/en/careers/list/304685",
    "v": 1,
    "via": "uber",
@@ -4720,7 +5220,7 @@
    "https://www.dreamworkhq.com/job/9ab7c0c0-52f6-4356-bedf-61826dc505a3"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -4799,12 +5299,12 @@
    "https://www.dreamworkhq.com/job/1638ed4e-ad4f-4918-888b-972b4b9d859e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 12,
+   "strikes": 13,
    "url": "https://www.dreamworkhq.com/job/1638ed4e-ad4f-4918-888b-972b4b9d859e",
    "v": 1,
    "via": "page",
@@ -5805,12 +6305,12 @@
    "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958"
   ],
   "verification": {
-   "checked": 1797883200,
-   "confirmed": 1797883200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": ": 0-2 years of hands-on experience in Data Science, AI, Machine Learning, Statistics, Computational Biology, Computational Chemistry, Bioinformatics, or Cheminformatics.",
    "posted": 1796601600,
-   "reason": "recheck failed: blocked: HTTP 429",
-   "status": "live",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 0,
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
    "v": 1,
@@ -6006,7 +6506,7 @@
    "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Technical-Product-Owner--Layer-6----AI---Machine-Learning-Solutions_R_1517682"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -6223,8 +6723,8 @@
    "https://mlp.eightfold.ai/careers/job/755960456965"
   ],
   "verification": {
-   "checked": 1797883200,
-   "confirmed": 1797883200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "* 3+ years of experience in a Quantitative Research or Quantitative Trading role, with a significant or exclusive focus on algorithmic execution for US equities",
    "posted": 1797552000,
    "reason": "description requires 3+ yrs",
@@ -6302,11 +6802,11 @@
    "https://www.dreamworkhq.com/job/8ccc96a9-81cd-4c17-84b5-c2c41b352f62"
   ],
   "verification": {
-   "checked": 1797994800,
-   "confirmed": 1797994800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
-   "posted": 1797565179,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1797545482,
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/8ccc96a9-81cd-4c17-84b5-c2c41b352f62",
@@ -6548,7 +7048,7 @@
    "https://frontiereconomics.wd3.myworkdayjobs.com/en-US/frontier_economics_careers/job/London/XMLNAME-2027-Junior-Data-Scientist---London_JR10258"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797507483,
@@ -6630,12 +7130,12 @@
    "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Business-Insights-Specialist--US----Decision-Science--Auto-Finance_R_1528902"
   ],
   "verification": {
-   "checked": 1797847200,
-   "confirmed": 1797847200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "5+ year of relevant experience;",
-   "posted": 1797552000,
-   "reason": "recheck failed: blocked: HTTP 429",
-   "status": "too_senior",
+   "posted": 1798063881,
+   "reason": "found by board search",
+   "status": "live",
    "strikes": 0,
    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Business-Insights-Specialist--US----Decision-Science--Auto-Finance_R_1528902",
    "v": 1,
@@ -6672,13 +7172,12 @@
    "https://jobs.uber.com/en/jobs/305229/"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 9,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 10,
    "url": "https://jobs.uber.com/en/jobs/304685/",
    "v": 1,
    "via": "uber",
@@ -6790,7 +7289,7 @@
    "https://www.dreamworkhq.com/job/8edaca25-2961-4f2a-aac8-86effa175d96"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797465600,
@@ -7277,7 +7776,7 @@
    "confirmed": 1798081200,
    "evidence": null,
    "posted": 1797465600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "recheck failed: blocked: HTTP 403",
    "status": "live",
    "strikes": 1,
    "url": "https://www.dreamworkhq.com/job/0759928c-0778-4ffe-bfa2-19e9feb1aeb9",
@@ -7368,46 +7867,6 @@
    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---ID1/AI-Engineer_JR108949",
    "v": 1,
    "via": "workday",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
-  "category": null,
-  "company": "Apple",
-  "company_url": null,
-  "date_posted": 1797552000,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1797465600,
-  "id": "195df95380ca",
-  "is_usa": false,
-  "last_seen": 1798070400,
-  "locations": [
-   "Cupertino"
-  ],
-  "salary": null,
-  "sources": [
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "AIML - Machine Learning Research",
-  "url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
-  "urls": [
-   "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research"
-  ],
-  "verification": {
-   "checked": 1798113600,
-   "confirmed": 1798113600,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
-   "v": 1,
-   "via": "apple",
    "years": null
   }
  },
@@ -7534,6 +7993,86 @@
    "url": "https://www.dreamworkhq.com/job/f930d4ea-3c46-461e-bca2-c5a7d3990426",
    "v": 1,
    "via": "workday",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://account.amazon.jobs/jobs/10633466/apply",
+  "category": null,
+  "company": "Amazon",
+  "company_url": null,
+  "date_posted": 1797552000,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1797552000,
+  "id": "a759785b6830",
+  "is_usa": false,
+  "last_seen": 1798070400,
+  "locations": [
+   "Toronto, Ontario, CAN"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
+  "url": "https://account.amazon.jobs/jobs/10633466/apply",
+  "urls": [
+   "https://account.amazon.jobs/jobs/10633466/apply"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": 1797552000,
+   "reason": "",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://account.amazon.jobs/jobs/10633466/apply",
+   "v": 1,
+   "via": "amazon",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
+  "category": null,
+  "company": "Apple",
+  "company_url": null,
+  "date_posted": null,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1797465600,
+  "id": "195df95380ca",
+  "is_usa": false,
+  "last_seen": 1798070400,
+  "locations": [
+   "Cupertino"
+  ],
+  "salary": null,
+  "sources": [
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "AIML - Machine Learning Research",
+  "url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
+  "urls": [
+   "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research"
+  ],
+  "verification": {
+   "checked": 1798113600,
+   "confirmed": 1798113600,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research",
+   "v": 1,
+   "via": "apple",
    "years": null
   }
  },
@@ -7857,7 +8396,7 @@
    "https://www.dreamworkhq.com/job/69af2246-08d3-43a5-81c0-cccbdd191e74"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years of experience in artifi cia l intelligence (AI), ML, data science, data engineering, or sof tware development, including developing and deploying ML models",
    "posted": 1794441600,
@@ -8134,11 +8673,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -8311,12 +8852,12 @@
    "https://mdanderson.referrals.selectminds.com/jobs/assistant-data-scientist-gu-radiation-oncology-research-79240"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 27,
+   "strikes": 28,
    "url": "https://mdanderson.referrals.selectminds.com/jobs/assistant-data-scientist-gu-radiation-oncology-research-79240",
    "v": 1,
    "via": "page",
@@ -8448,12 +8989,12 @@
    "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458"
   ],
   "verification": {
-   "checked": 1797883200,
-   "confirmed": 1797883200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1797465600,
-   "reason": "recheck failed: blocked: HTTP 429",
-   "status": "live",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 0,
    "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458",
    "v": 1,
@@ -8915,6 +9456,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -9160,6 +9702,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -9408,7 +9951,7 @@
    "https://www.dreamworkhq.com/job/5a7e1507-1489-4d41-9c41-a0d410d5da16"
   ],
   "verification": {
-   "checked": 1797883200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "no employer link on page",
@@ -9487,7 +10030,7 @@
    "https://www.dreamworkhq.com/job/649cced6-2e2e-416b-8b56-448b847bb120"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -9603,7 +10146,7 @@
    "https://edwards.wd5.myworkdayjobs.com/en-US/edwardscareers/job/Costa-Rica-Cartago-BSC/Engr-I--AI-ML_Req-52947"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797379200,
@@ -11420,11 +11963,11 @@
    "https://www.dreamworkhq.com/job/dd3c1611-7cfd-4dd3-a0ba-b9178226a6c8"
   ],
   "verification": {
-   "checked": 1797940800,
-   "confirmed": 1797940800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "1+ year of related experience in software development, business systems, automation, or information technology.",
    "posted": 1797292800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/dd3c1611-7cfd-4dd3-a0ba-b9178226a6c8",
@@ -11583,7 +12126,7 @@
    "https://careers-here.icims.com/jobs/85071/data-scientist/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -11944,7 +12487,7 @@
    "https://labcorp.wd1.myworkdayjobs.com/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797300816,
@@ -12107,7 +12650,7 @@
    "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/USA---Remote---Michigan---Eastern-Time/Associate-Data-Scientist_2642402"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797206400,
@@ -12147,11 +12690,11 @@
    "https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 403",
+   "reason": "blocked: HTTP 429",
    "status": "unknown",
    "strikes": 5,
    "url": "https://selinc.wd1.myworkdayjobs.com/en-US/sel/job/Washington---Pullman/Associate-Software-Engineer---AI-ML_2026-21421",
@@ -12824,13 +13367,12 @@
    "https://www.dreamworkhq.com/job/5ed4ae6c-352f-45c8-be73-606d7b9a4d10"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 2,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 3,
    "url": "https://www.dreamworkhq.com/job/5ed4ae6c-352f-45c8-be73-606d7b9a4d10",
    "v": 1,
    "via": "workday",
@@ -13431,12 +13973,12 @@
    "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1796947200,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 23,
+   "strikes": 24,
    "url": "https://trinzic.wd115.myworkdayjobs.com/trinzic_careers/job/moffett-field-california/entry-level-software-engineer---flight-software-and-computer-vision_r3002155-1",
    "v": 1,
    "via": "workday",
@@ -14069,7 +14611,7 @@
    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-El-Segundo/Data-Scientist_R10261954"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "field with at least 2 years of experience OR",
    "posted": 1796083200,
@@ -14111,11 +14653,11 @@
    "https://www.dreamworkhq.com/job/d6896cba-3634-436b-a112-203a05a2c304"
   ],
   "verification": {
-   "checked": 1798020000,
-   "confirmed": 1798020000,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "You have 2+ years of hands-on industry experience (or equivalent applied research/internship experience) solving quantitative problems with real-world data.",
-   "posted": 1796898516,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1796860800,
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://shipt.wd1.myworkdayjobs.com/Shipt_External/job/San-Francisco-CA/Data-Scientist-1_R4371",
@@ -14525,12 +15067,12 @@
    "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1796947200,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 21,
+   "strikes": 22,
    "url": "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210",
    "v": 1,
    "via": "workday",
@@ -14639,6 +15181,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -15467,7 +16010,7 @@
    "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Quantitative-Researcher_R-15755-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -15507,10 +16050,11 @@
    "https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1796947200,
-   "reason": "requisition not in board search (strike 1/2)",
+   "reason": "blocked: HTTP 429",
    "status": "unknown",
    "strikes": 1,
    "url": "https://sanofi.wd3.myworkdayjobs.com/en-US/sanoficareers/job/Waltham-MA/XMLNAME-2027-Summer-Co-op-Process-and-CMC-Data-Science-Waltham-MA_R2864640",
@@ -15866,7 +16410,7 @@
    "https://www.dreamworkhq.com/job/eda33d18-eb9b-4b3f-a348-cff28c3982f4"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1797020444,
@@ -15987,12 +16531,12 @@
    "https://us.trabajo.org/job-2283-cc46a222e80e3fe5f6401848949e9300"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "Candidates should be pursuing or have completed a relevant BS/MS degree and graduate by December 2026 or Summer 2027, with at least 1 year of experience or an equivalent combination of education and e",
    "posted": 1796688000,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 16,
+   "strikes": 17,
    "url": "https://us.trabajo.org/job-2283-cc46a222e80e3fe5f6401848949e9300",
    "v": 1,
    "via": "page",
@@ -16148,12 +16692,12 @@
    "https://jobright.ai/jobs/info/6a6b736dca1f9338465fa69a"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1785369600,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 23,
+   "strikes": 24,
    "url": "https://career.auburn.edu/jobs/old-mission-quantitative-researcher-ph-d-2027-graduate-program-august-start",
    "v": 1,
    "via": "page",
@@ -16437,11 +16981,11 @@
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378"
   ],
   "verification": {
-   "checked": 1797991200,
-   "confirmed": 1797991200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
-   "posted": 1796860800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1796940682,
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378",
@@ -17626,11 +18170,12 @@
    "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1796896443,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 5,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Bengaluru-India/Associate--AI-Data-Scientist--Private-Markets_R264031",
    "v": 1,
@@ -18231,6 +18776,7 @@
   ],
   "salary": "Not listed",
   "sources": [
+   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -18688,12 +19234,12 @@
    "https://nature.wd108.myworkdayjobs.com/en-US/externalcareers/job/Remote-Brazil/Data-Science-Analyst--Analista-Cincias-I-_JR104582-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1796774400,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 51,
+   "strikes": 52,
    "url": "https://nature.wd108.myworkdayjobs.com/en-US/externalcareers/job/Remote-Brazil/Data-Science-Analyst--Analista-Cincias-I-_JR104582-1",
    "v": 1,
    "via": "workday",
@@ -19488,7 +20034,7 @@
    "confirmed": 1797976800,
    "evidence": null,
    "posted": 1797465600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "recheck failed: blocked: HTTP 403",
    "status": "live",
    "strikes": 1,
    "url": "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Irving-Texas/Physical-AI-and-Construction-Autonomy--Robotics--Simulation-and-Software-Engineering_R0000409026",
@@ -19714,10 +20260,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
+   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -19768,13 +20316,12 @@
    "https://www.uber.com/global/en/careers/list/305884"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 26,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 27,
    "url": "https://www.uber.com/global/en/careers/list/305884",
    "v": 1,
    "via": "uber",
@@ -19888,7 +20435,7 @@
    "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD/job/San-Antonio-Home-Office-I/Data-Scientist-III--Entry-Level----Pricing---Product-Analytics_R0122982"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -20594,10 +21141,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
+   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -21095,13 +21644,12 @@
    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 3,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 4,
    "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist_R173587",
    "v": 1,
    "via": "workday",
@@ -21272,7 +21820,7 @@
    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1796169600,
@@ -21394,7 +21942,7 @@
    "https://massmutual.wd1.myworkdayjobs.com/MMCareers/job/Springfield-MA/AI-Engineer-Associate_R20724"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -22018,11 +22566,12 @@
    "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/DC-Washington/Washington-DC---Tax-LLM---Associate---Summer-Fall-2027_52926104EIB-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1796601600,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 4,
    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/us_entry_level_careers/job/DC-Washington/Washington-DC---Tax-LLM---Associate---Summer-Fall-2027_52926104EIB-1",
    "v": 1,
@@ -22098,11 +22647,11 @@
    "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958"
   ],
   "verification": {
-   "checked": 1797976800,
-   "confirmed": 1797976800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": ": 0-2 years of hands-on experience in Data Science, AI, Machine Learning, Statistics, Computational Biology, Computational Chemistry, Bioinformatics, or Cheminformatics.",
    "posted": 1796601600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
@@ -22821,12 +23370,12 @@
    "https://nature.wd108.myworkdayjobs.com/en-US/externalcareers/job/Remote-Brazil/Data-Science-Specialist-I---Especialista-Cincias-I_JR104532"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1796342400,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 53,
+   "strikes": 54,
    "url": "https://nature.wd108.myworkdayjobs.com/en-US/externalcareers/job/Remote-Brazil/Data-Science-Specialist-I---Especialista-Cincias-I_JR104532",
    "v": 1,
    "via": "workday",
@@ -22860,12 +23409,12 @@
    "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704143"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 64,
+   "strikes": 65,
    "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704143",
    "v": 1,
    "via": "page",
@@ -23223,7 +23772,7 @@
    "https://www.amazon.jobs/jobs/10621352/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 2+ years of applied scientist experience",
    "posted": 1796342400,
@@ -23984,7 +24533,7 @@
    "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Dallas-Texas/Early-Career-Analyst---Real-Estate--Data-Science-_R-15938-2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -25147,7 +25696,7 @@
    "https://www.dreamworkhq.com/job/b114262e-ce1c-4fe1-b465-7cd20867cbf7"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -25782,7 +26331,7 @@
    "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173589?s=gh-new-grad-data-science-jobs-2027"
   ],
   "verification": {
-   "checked": 1797883200,
+   "checked": 1798149600,
    "evidence": "0-1 + years of experience in specific skill/field(s)",
    "posted": 1796169600,
    "reason": "workday requisition not found",
@@ -27854,7 +28403,7 @@
    "https://jobs.lever.co/pentagrp/32e124e9-1980-452e-9e03-6e98ccf094a9"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1-2 years of professional experience in quantitative research",
    "posted": 1793216971,
@@ -29633,11 +30182,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "speedyapply"
   ],
@@ -29696,7 +30247,7 @@
    "https://www.dreamworkhq.com/job/c31b0f1a-1f49-4b3a-a88d-bb90dda88b56"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793318400,
@@ -29778,7 +30329,7 @@
    "https://www.dreamworkhq.com/job/62cab1e2-8e80-41cf-b804-a8d0bdc7ec42"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1796182687,
@@ -30021,12 +30572,12 @@
    "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1795996800,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 54,
+   "strikes": 55,
    "url": "https://comcast.wd115.myworkdayjobs.com/en-US/comcast_careers/job/NY---New-York-1407-Broadway-Floor-12/Machine-Learning-Engineer-1_R445311",
    "v": 1,
    "via": "workday",
@@ -31456,11 +32007,11 @@
    "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334"
   ],
   "verification": {
-   "checked": 1797883200,
-   "confirmed": 1797883200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
-   "posted": 1796070066,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1796076681,
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://hastingsdirect.wd3.myworkdayjobs.com/external_careers/job/Leicester/Data-Science-Graduate_60014334",
@@ -31906,12 +32457,12 @@
    "https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16876504"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 61,
+   "strikes": 62,
    "url": "https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16876504",
    "v": 1,
    "via": "page",
@@ -31945,7 +32496,7 @@
    "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Data-Scientist--HYBRID-_R100103423"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Minimum 3 years of relevant experience required",
    "posted": 1795737600,
@@ -32155,7 +32706,7 @@
    "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/San-Diego-CA/Data-Scientist--Junior_R0251120"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience in the development of algorithms leveraging R, Python, or SQL and NoSQL",
    "posted": 1795596978,
@@ -32196,7 +32747,7 @@
    "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/Atlanta-GA/Health-Data-Scientist_R0252701"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795392000,
@@ -32284,12 +32835,12 @@
    "https://vitaverstaffing.catsone.com/careers/5543/jobs/16876504-Data-Scientist-onsite"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 61,
+   "strikes": 62,
    "url": "https://vitaverstaffing.catsone.com/careers/5543/jobs/16876504-Data-Scientist-onsite",
    "v": 1,
    "via": "page",
@@ -32407,11 +32958,11 @@
    "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
-   "posted": 1796786973,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1796688000,
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://cgg.wd103.myworkdayjobs.com/viridiencareers/job/Houston-United-States-of-America/Machine-Learning-Researcher---Seismic-Foundation-Models_JR101586",
@@ -32540,7 +33091,7 @@
    "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Delivery-Data-Science_Req198509"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794873600,
@@ -32862,7 +33413,7 @@
    "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/CZE---Central-Bohemian---Prague-Five/Junior-Data-Scientist_R421276-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795737600,
@@ -33066,7 +33617,7 @@
    "http://www.ifit.com/careers?gh_jid=4438032009"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791491497,
@@ -33830,12 +34381,12 @@
    "https://wiredpeople.applytojob.com/apply/HZWAqFmQay/Junior-Data-Scientist"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "Qualifying professional experience in data analysis, statistical modeling, or database administration may substitute for the required education on a year-for-year basis (1 year of professional experie",
    "posted": 1795564800,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 59,
+   "strikes": 60,
    "url": "https://wiredpeople.applytojob.com/apply/HZWAqFmQay/Junior-Data-Scientist",
    "v": 1,
    "via": "page",
@@ -34192,12 +34743,12 @@
    "https://go.vansh.nyc/1JW"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 86,
+   "strikes": 87,
    "url": "https://go.vansh.nyc/1JW",
    "v": 1,
    "via": "page",
@@ -34231,12 +34782,12 @@
    "https://go.vansh.nyc/1JX"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 86,
+   "strikes": 87,
    "url": "https://go.vansh.nyc/1JX",
    "v": 1,
    "via": "page",
@@ -34312,7 +34863,7 @@
    "https://jobs.keysight.com/jobs/56742?lang=en-us"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-2 years of industry experience.",
    "posted": 1795459500,
@@ -35363,7 +35914,7 @@
    "https://www.amazon.jobs/jobs/10618216/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1796083200,
@@ -35783,7 +36334,7 @@
    "https://paypal.wd1.myworkdayjobs.com/Jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist---Payments-Risk-Management---Data-Analytics_R0138042"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience.",
    "posted": 1794948019,
@@ -35906,12 +36457,12 @@
    "https://careers.adobe.com/us/en/job/R173462/2027-University-Graduate-Data-Scientist"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "0 - 2 years of relative work experience",
    "posted": 1795737600,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 81,
+   "strikes": 82,
    "url": "https://careers.adobe.com/us/en/job/R173462/2027-University-Graduate-Data-Scientist",
    "v": 1,
    "via": "page",
@@ -38606,7 +39157,7 @@
    "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Junior-Software-Engineer---Generative-AI-Platforms_26989233"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "We\u2019re looking for candidates with around 1\u20132 years of software engineering experience, but we\u2019re equally interested in strong graduates and early-career engineers who can demonstrate their ability thr",
    "posted": 1795392000,
@@ -38729,7 +39280,7 @@
    "https://careers-mercuryinsurance.icims.com/jobs/7485/job?in_iframe=1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Typically requires 2 years of relevant experience in AI native analytics",
    "posted": 1795150800,
@@ -38769,12 +39320,12 @@
    "https://weeghmanandbriggs.isolvedhire.com/jobs/1909599"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1795132800,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 37,
+   "strikes": 38,
    "url": "https://weeghmanandbriggs.isolvedhire.com/jobs/1909599",
    "v": 1,
    "via": "page",
@@ -39998,7 +40549,7 @@
    "https://www.amazon.jobs/jobs/10536326/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788998400,
@@ -40116,7 +40667,7 @@
    "https://www.amazon.jobs/en/jobs/10602707/robotics-sde-safe-autonomy-compass"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 3+ years of non-internship professional software development experience",
    "posted": 1794355200,
@@ -40278,7 +40829,7 @@
    "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-REMOTE/Full-Stack-AI-ML-Developer--Remote-_01890761"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- Bachelor\u2019s degree in Computer Science, Engineering, Data Science, or related technical field with 2+ years of applicable work experience.",
    "posted": 1795046400,
@@ -41072,7 +41623,7 @@
    "confirmed": 1797994800,
    "evidence": "1+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience.",
    "posted": 1795132800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "recheck failed: blocked: HTTP 403",
    "status": "live",
    "strikes": 0,
    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Bangalore-Karnataka-India/Machine-Learning-Engineer--Fraud--Crypto---Debit-Card-_R0139149",
@@ -41188,7 +41739,7 @@
    "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/arlington-va/data-scientist_r0253749"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience with data science in a professional environment",
    "posted": 1794960000,
@@ -41427,7 +41978,7 @@
    "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795046400,
@@ -41467,7 +42018,7 @@
    "https://account.amazon.jobs/jobs/10604692/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- Master\u2019s degree and 3+ years of applied science, research, or robotics engineering experience \u2014 OR a PhD \u2014 in computer science, robotics, control, mechanical engineering, electrical engineering, or ",
    "posted": 1794528000,
@@ -41708,7 +42259,7 @@
    "https://www.amazon.jobs/en/jobs/10604970/software-development-engineer-ml-prime-video-personalization-harmonia-optimizer"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 3+ years of non-internship professional software development experience",
    "posted": 1794528000,
@@ -42074,7 +42625,7 @@
    "https://www.dreamworkhq.com/job/29e38c41-91c2-49a0-93fb-c7a1c4323315"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -43274,12 +43825,12 @@
    "https://go.vansh.nyc/1su"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 134,
+   "strikes": 135,
    "url": "https://go.vansh.nyc/1su",
    "v": 1,
    "via": "page",
@@ -43313,7 +43864,7 @@
    "https://ats.rippling.com/free-market-health/jobs/23d56451-04d9-48e8-8872-4e97c313a230"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -43362,7 +43913,7 @@
    "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8234195"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1783957044,
@@ -44076,7 +44627,7 @@
    "https://www.amazon.jobs/jobs/10610227/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795392000,
@@ -44645,7 +45196,7 @@
    "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/United-States-Work-at-Home/Data-Science-Advisor---EviCore---Remote_26014035"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794873600,
@@ -44841,7 +45392,7 @@
    "https://www.amazon.jobs/jobs/10601368/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794873600,
@@ -46350,12 +46901,12 @@
    "https://senstar.bamboohr.com/careers/183"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 40,
+   "strikes": 41,
    "url": "https://senstar.bamboohr.com/careers/183",
    "v": 1,
    "via": "page",
@@ -46430,7 +46981,7 @@
    "https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/Data-Scientist-I_R0119840"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Bachelor\u2019s degree and zero to 4 or more years of experience in a quantitative field such as Finance, Mathematics, Analytics, Data Science, Computer Science, or Engineering, or equivalent education and",
    "posted": 1794441600,
@@ -46470,12 +47021,12 @@
    "https://go.vansh.nyc/1nj"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 141,
+   "strikes": 142,
    "url": "https://go.vansh.nyc/1nj",
    "v": 1,
    "via": "page",
@@ -47501,12 +48052,12 @@
    "https://go.vansh.nyc/1B2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 56,
+   "strikes": 57,
    "url": "https://go.vansh.nyc/1B2",
    "v": 1,
    "via": "page",
@@ -47555,7 +48106,7 @@
  },
  {
   "active": true,
-  "apply_url": "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002",
+  "apply_url": "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
   "category": null,
   "company": "SpaceX",
   "company_url": null,
@@ -47563,12 +48114,12 @@
   "experience": 2,
   "family": "swe_ml",
   "first_seen": 1794873600,
-  "id": "e8005545268c",
+  "id": "87ceec84fcf2",
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Starbase, TX",
-   "Bastrop, TX"
+   "Bastrop, TX",
+   "Starbase, TX"
   ],
   "salary": null,
   "sources": [
@@ -47576,20 +48127,20 @@
   ],
   "tier": "other",
   "title": "Software Engineer (Starship)",
-  "url": "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002",
+  "url": "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
   "urls": [
-   "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002",
-   "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002"
+   "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
+   "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": 1798135200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "OR 2+ years of professional experience building software or data pipelines in lieu of a degree",
-   "posted": 1794430558,
+   "posted": 1794959509,
    "reason": "",
    "status": "live",
    "strikes": 0,
-   "url": "https://boards.greenhouse.io/spacex/jobs/8937000002?gh_jid=8937000002",
+   "url": "https://boards.greenhouse.io/spacex/jobs/8949363002?gh_jid=8949363002",
    "v": 1,
    "via": "greenhouse",
    "years": "2+ yrs"
@@ -47979,7 +48530,7 @@
    "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Texas/AI-Engineer-II_R14847"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -48332,7 +48883,7 @@
    "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/honolulu-hi/data-scientist_r0253537"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -48645,12 +49196,12 @@
    "https://ravelin.pinpointhq.com/en/postings/f1ee34f5-4260-43c8-b86d-b585a6c9bd9e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "Around 1 year's experience building and deploying ML models using the Python data stack (numpy, pandas, sklearn or pytorch).",
    "posted": 1794389638,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 47,
+   "strikes": 48,
    "url": "https://ravelin.pinpointhq.com/en/postings/f1ee34f5-4260-43c8-b86d-b585a6c9bd9e",
    "v": 1,
    "via": "page",
@@ -48726,7 +49277,7 @@
    "https://equifax.wd5.myworkdayjobs.com/external/job/USA---Georgia---Alpharetta---30005/Data-Scientist---Alternative-Finance_J00180061"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20132 years of experience in an analytical or data science role, including academic or project-based experience developing predictive models.",
    "posted": 1794441600,
@@ -48768,13 +49319,12 @@
    "https://www.dreamworkhq.com/job/8a5efe53-7fa7-4cb4-b376-f8c93d48a32d"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 19,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 20,
    "url": "https://www.google.com/about/careers/applications/jobs/results/139205347142181574",
    "v": 1,
    "via": "google",
@@ -49352,10 +49902,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
+   "ats",
    "coconight",
    "simplify",
    "vanshb03"
@@ -49805,7 +50357,7 @@
    "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/mclean-va/data-scientist_r0253332"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794268800,
@@ -49924,7 +50476,7 @@
    "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/remote---karnataka/generative-ai-developer---engineer-analyst_r46242"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2\u20133 years of hands-on experience",
    "posted": 1794355200,
@@ -50143,7 +50695,7 @@
    "https://www.jumptrading.com/hr/job?gh_jid=6032511"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1783546622,
@@ -50854,12 +51406,12 @@
    "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Data-Scientist-Campus-Full-Time/14272"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 144,
+   "strikes": 145,
    "url": "https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Data-Scientist-Campus-Full-Time/14272",
    "v": 1,
    "via": "page",
@@ -51132,7 +51684,7 @@
    "https://jobs.lever.co/shieldai/f8e0f87f-0e12-4e05-a491-4e8272494896/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793138140,
@@ -51212,7 +51764,7 @@
    "https://jobs.lever.co/shieldai/cd641bcb-f613-44dd-b66d-2df360067319"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793138597,
@@ -51839,6 +52391,7 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -52056,7 +52609,7 @@
    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -52096,7 +52649,7 @@
    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Scientist_R173462"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0 - 2 years of relative work experience",
    "posted": 1794441600,
@@ -52295,7 +52848,7 @@
    "https://jobs.lever.co/shieldai/d2050861-fd48-4ac6-9606-e1e502a817af"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "* Typically 2+ years of related experience with a Bachelor's degree, or equivalent work experience;",
    "posted": 1793138380,
@@ -52337,7 +52890,7 @@
    "https://www.amazon.jobs/jobs/10600616/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794182400,
@@ -53212,7 +53765,7 @@
    "https://jobs.lever.co/shieldai/9017c8c2-2668-45d6-aff5-a7e348107c12"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -53530,7 +54083,7 @@
    "https://www.amazon.jobs/jobs/10610227/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795392000,
@@ -53570,7 +54123,7 @@
    "https://www.amazon.jobs/jobs/10601943/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794268800,
@@ -53690,7 +54243,7 @@
    "https://account.amazon.jobs/jobs/10601059/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Must have (1) 1 year of research or work experience in the following skill(s): programming in Java, C++, Python, or equivalent programming language;",
    "posted": 1794268800,
@@ -53860,12 +54413,12 @@
    "https://go.vansh.nyc/1uk"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 83,
+   "strikes": 84,
    "url": "https://go.vansh.nyc/1uk",
    "v": 1,
    "via": "page",
@@ -54020,13 +54573,12 @@
    "https://jobs.apple.com/en-us/details/200658504-3337"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 52,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 53,
    "url": "https://jobs.apple.com/en-us/details/200658504-3337",
    "v": 1,
    "via": "apple",
@@ -54060,13 +54612,12 @@
    "https://jobs.apple.com/en-us/details/200658504-0836"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 52,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 53,
    "url": "https://jobs.apple.com/en-us/details/200658504-0836",
    "v": 1,
    "via": "apple",
@@ -54100,7 +54651,7 @@
    "https://www.amazon.jobs/jobs/10577453/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Must have 1 year of experience in the following skill(s): (1) building statistical models and machine learning models using large datasets from multiple resources;",
    "posted": 1791849600,
@@ -54140,7 +54691,7 @@
    "https://www.amazon.jobs/jobs/10571881/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791331200,
@@ -54180,7 +54731,7 @@
    "https://www.amazon.jobs/jobs/10535012/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 1+ years of building models for business application experience",
    "posted": 1788912000,
@@ -54340,7 +54891,7 @@
    "https://uscareers-worldpac.icims.com/jobs/4762/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -55649,7 +56200,7 @@
    "https://www.amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794268800,
@@ -55814,12 +56365,12 @@
    "https://go.vansh.nyc/1p5"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1794355200,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 4,
+   "strikes": 5,
    "url": "https://go.vansh.nyc/1p5",
    "v": 1,
    "via": "page",
@@ -55894,7 +56445,7 @@
    "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Data-Engineer_R173455"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0 - 2 years of relative work experience",
    "posted": 1794182400,
@@ -58242,7 +58793,7 @@
    "https://cmu.wd115.myworkdayjobs.com/sei/job/pittsburgh-pa/associate-data-scientist_2025156"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791936000,
@@ -58282,7 +58833,7 @@
    "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/reston-va/data-scientist_r0253078"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience with data exploration, data cleaning, data analysis, data visualization, or data mining",
    "posted": 1793836800,
@@ -58322,7 +58873,7 @@
    "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Remote-Location/Data-Scientist-I---Center-for-Diagnostics-and-Artificial-Intelligence_356735"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793923200,
@@ -58797,12 +59348,12 @@
    "https://www.dreamworkhq.com/job/6b3f53eb-5117-4d67-9f8e-2d5ece47e9bb"
   ],
   "verification": {
-   "checked": 1797883200,
-   "confirmed": 1797883200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": "0-2 years\u2019 experience in software engineering, cloud development, machine learning, AI engineering, or a related technical discipline.",
    "posted": 1793923200,
-   "reason": "recheck failed: blocked: HTTP 429",
-   "status": "live",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/6b3f53eb-5117-4d67-9f8e-2d5ece47e9bb",
    "v": 1,
@@ -59907,7 +60458,7 @@
    "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Chicago-IL/Software-engineer-1---AI-ML-Engineer--Generative-AI-_2026-0027055"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Two to 3 years of relevant experience",
    "posted": 1796169600,
@@ -60108,7 +60659,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1796601600,
@@ -60141,6 +60692,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -60234,7 +60786,7 @@
    "https://gdit.wd5.myworkdayjobs.com/External_Career_Site/job/Any-Location--Remote/Healthcare-Data-Scientist--Medicare-Medicaid-_RQ231484-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2 + years of related experience",
    "posted": 1793750400,
@@ -61209,7 +61761,7 @@
    "https://hss.wd1.myworkdayjobs.com/en-US/hss_careers/job/New-York-NY/Data-Scientist_JR2026-106598"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "A more independent individual contributor, generally with three to 5 or more years of experience, who can own ambiguous work end to end and move across more than one domain when needed.",
    "posted": 1794182400,
@@ -61289,7 +61841,7 @@
    "https://ats.rippling.com/shadowdragon/jobs/69df1efd-5f05-4a79-9432-30925eb6db3c"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -61368,7 +61920,7 @@
    "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Data-Science-Associate--CMO_4966542-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793664000,
@@ -61489,12 +62041,12 @@
    "https://careers.pnnl.gov/jobs/12956?icims=1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1793748960,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 97,
+   "strikes": 98,
    "url": "https://careers.pnnl.gov/jobs/12956?icims=1",
    "v": 1,
    "via": "page",
@@ -61568,7 +62120,7 @@
    "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Associate-Data---AI-Engineer---Medical-Imaging--Bedford--MA-_594180"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793577600,
@@ -61608,7 +62160,7 @@
    "https://account.amazon.jobs/jobs/10592726/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1) 3 years of experience in UX research",
    "posted": 1793232000,
@@ -61650,7 +62202,7 @@
    "https://spgi.wd5.myworkdayjobs.com/en-US/spgi_internal/job/New-York-NY/Machine-Learning-Engineer_330796"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1794528000,
@@ -61690,7 +62242,7 @@
    "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/MACHINE-LEARNING-ENGIENEER-II--REMOTE-_Req196650-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793664000,
@@ -61730,7 +62282,7 @@
    "https://stvinc.wd5.myworkdayjobs.com/en-US/stv/job/Empire-State-Building-New-York-New-York/AI-Engineer_JR5923"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -62168,7 +62720,7 @@
    "https://www.dreamworkhq.com/job/64051f6e-9496-40b7-bf80-eac49e7c4239"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years of experience developing and training RL agents",
    "posted": 1793664000,
@@ -65134,6 +65686,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -65175,11 +65728,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -65224,6 +65779,7 @@
   "salary": "$121,600 - $243,200 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -65267,6 +65823,7 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "vanshb03",
@@ -65370,7 +65927,7 @@
    "https://lendingclub.wd1.myworkdayjobs.com/en-US/external/job/San-Francisco-CA/Associate-Data-Scientist--Fraud-Strategy_R0007503"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience in data science, fraud analytics, decision science, or a related analytical role",
    "posted": 1793232000,
@@ -65452,7 +66009,7 @@
    "https://maxar.wd1.myworkdayjobs.com/en-US/Vantor/job/Remote-United-States/Junior-Data-Scientist_R24603"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "A master\u2019s degree may count as 2 years of experience.).",
    "posted": 1789430400,
@@ -67598,6 +68155,7 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67642,6 +68200,7 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67687,6 +68246,7 @@
   "salary": "$128,000 - $316,800 annually",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67734,6 +68294,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67781,6 +68342,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67952,7 +68514,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793318400,
@@ -67992,7 +68554,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--ML-Systems---New-College-Grad-2026_JR2010161"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793318400,
@@ -68032,12 +68594,12 @@
    "https://careers.nrgenergy.com/nrg/job/Houston-Data-Science-Analyst-Agentic-AI-Developer-TX-77010/1441481900?ats=successfactors"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 218,
+   "strikes": 219,
    "url": "https://careers.nrgenergy.com/nrg/job/Houston-Data-Science-Analyst-Agentic-AI-Developer-TX-77010/1441481900?ats=successfactors",
    "v": 1,
    "via": "page",
@@ -68114,7 +68676,7 @@
    "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Data-Scientist-Machine-Learning-Engineer_R016761"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-1 years or more of experience in AI/ML, data science and related work",
    "posted": 1793318400,
@@ -68154,7 +68716,7 @@
    "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2026-Data-Scientist_R015833"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-1 year of industry work experience",
    "posted": 1793318400,
@@ -68352,7 +68914,7 @@
    "https://servicetitan.wd1.myworkdayjobs.com/en-US/servicetitan/job/US-Remote/AI-Engineer_JR116391"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-3 years of professional, internship or substantial project experience building software.",
    "posted": 1793318400,
@@ -69151,7 +69713,7 @@
    "https://zoom.wd5.myworkdayjobs.com/zoom/job/Seattle-WA/AI-Engineer_R19823-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20133 years of software engineering experience;",
    "posted": 1795996800,
@@ -69431,11 +69993,11 @@
    "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Aurora/Associate-Data-Scientist---Pathways---Aurora-CO_R10258253-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0 Years experience with a Bachelors in a related STEM field",
    "posted": 1793232000,
-   "reason": "blocked: HTTP 429",
+   "reason": "blocked: HTTP 403",
    "status": "unknown",
    "strikes": 35,
    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Colorado-Aurora/Associate-Data-Scientist---Pathways---Aurora-CO_R10258253-1",
@@ -70224,7 +70786,7 @@
    "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20132 years of relevant experience through coursework, internships, research projects, academic projects, hackathons, or data science competitions.",
    "posted": 1795046400,
@@ -70303,7 +70865,7 @@
    "https://resmed.wd3.myworkdayjobs.com/en-US/resmed_external_careers/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -70436,11 +70998,11 @@
    "https://go.vansh.nyc/ZR"
   ],
   "verification": {
-   "checked": 1797904800,
-   "confirmed": 1797904800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1792627200,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://bah.wd1.myworkdayjobs.com/Confidential/job/McLean-VA/University---Data-Scientist_R0252282",
@@ -70555,7 +71117,7 @@
    "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Compiler-Engineer-for-AI-DSLs_JR0288433"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience with: C/C++, SYCL, CUDA, DSLs programming, object-oriented design principles, and complex data structures.",
    "posted": 1794873600,
@@ -70754,7 +71316,7 @@
    "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Data-Science-Analyst-I--Full-Time----United-States-GSC-SCT-ETR_2028889-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "-High school diploma (or equivalent) with 2 years of work experience.",
    "posted": 1793145600,
@@ -70794,7 +71356,7 @@
    "https://roche.wd3.myworkdayjobs.com/en-US/rog-a2o-gene/job/South-San-Francisco/Machine-Learning-Engineer--AI-Enablement-_202610-127752"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "\u00b7 Bachelor\u2019s degree with 1-3 years of experience with AI/ML frameworks, libraries, and toolsets.",
    "posted": 1793145600,
@@ -70834,7 +71396,7 @@
    "https://guidehouse.wd1.myworkdayjobs.com/en-US/external/job/US---DC-Washington/Junior-Data-Scientist_45736"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793145600,
@@ -72203,11 +72765,11 @@
    "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Abbott-Park/Data-Scientist--Abbott-Park--IL_31165701"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-3 yrs experience or previous internship",
    "posted": 1793059200,
-   "reason": "blocked: HTTP 429",
+   "reason": "blocked: HTTP 403",
    "status": "unknown",
    "strikes": 42,
    "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Abbott-Park/Data-Scientist--Abbott-Park--IL_31165701",
@@ -72367,7 +72929,7 @@
    "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Data-Science-Analyst-I--Full-Time----United-States-GSC-SCT-ETR_2028889-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "-High school diploma (or equivalent) with 2 years of work experience.",
    "posted": 1793145600,
@@ -72447,7 +73009,7 @@
    "https://go.vansh.nyc/XA"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "or -High school diploma (or equivalent) with 2 years of work experience.",
    "posted": 1793145600,
@@ -72487,12 +73049,12 @@
    "https://go.vansh.nyc/XC"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "-High school diploma (or equivalent) with 2 years of work experience.",
    "posted": 1793232000,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 197,
+   "strikes": 198,
    "url": "https://go.vansh.nyc/XC",
    "v": 1,
    "via": "page",
@@ -72685,7 +73247,7 @@
    "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers/job/United-States---Illinois---Abbott-Park/Data-Scientist--Abbott-Park--IL_31165701-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -73319,7 +73881,7 @@
    "https://abnormal.ai/careers/jobs/8002099003?gh_jid=8002099003"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -73631,12 +74193,12 @@
    "https://go.vansh.nyc/Tp"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "1+ year of experience in any field, or equivalent combination of education and experience",
    "posted": 1786665600,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 63,
+   "strikes": 64,
    "url": "https://go.vansh.nyc/Tp",
    "v": 1,
    "via": "page",
@@ -73713,7 +74275,7 @@
    "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Generative-BI_Req192214"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792972800,
@@ -73755,7 +74317,7 @@
    "https://coreweave.com/careers/job?4703438006=&board=coreweave&gh_jid=4703438006"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20133 years of software engineering experience (or equivalent) building cloud/distributed services in production.",
    "posted": 1790350722,
@@ -73959,7 +74521,7 @@
    "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Cupertino-CA/Data-Scientist--Multiple-openings--in-Cupertino--CA_2026-0033084"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "This position requires a Master\u2019s degree or equivalent in Applied Data Science, Data Science, or Computer Science and 1 year of experience in a data science or related occupation.",
    "posted": 1792972800,
@@ -74316,7 +74878,7 @@
    "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/Data-Scientist--Abbott-Park--IL_31165701-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -74716,11 +75278,11 @@
    "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10A-Singapore/DATA-SCIENTIST_JR115642"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "Minimum 1-2 years of hands-on experience developing and deploying scalable AI applications in manufacturing, semiconductor, or electronics industries.",
    "posted": 1792972800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://micron.wd1.myworkdayjobs.com/en-US/external/job/Fab-10A-Singapore/DATA-SCIENTIST_JR115642",
@@ -74875,7 +75437,7 @@
    "https://usbank.wd1.myworkdayjobs.com/en-US/us_bank_careers/job/Cupertino-CA/Data-Scientist--Multiple-openings--in-Cupertino--CA_2026-0033084"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "This position requires a Master\u2019s degree or equivalent in Applied Data Science, Data Science, or Computer Science and 1 year of experience in a data science or related occupation.",
    "posted": 1792972800,
@@ -75228,12 +75790,12 @@
    "https://go.vansh.nyc/Dx"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1792022400,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 61,
+   "strikes": 62,
    "url": "https://go.vansh.nyc/Dx",
    "v": 1,
    "via": "page",
@@ -75308,7 +75870,7 @@
    "https://jobs.lever.co/reply/790c1fc7-d76c-4603-b879-922e61fc7a90/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793051253,
@@ -75824,11 +76386,11 @@
    "https://rsm.wd1.myworkdayjobs.com/en-US/rsmcareers/job/Chicago/AI-Machine-Learning-Engineer_JR122103"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1\u20132 years of experience in machine learning, data science, or software development (internship or academic projects acceptable).",
    "posted": 1792713600,
-   "reason": "blocked: HTTP 403",
+   "reason": "blocked: HTTP 429",
    "status": "unknown",
    "strikes": 45,
    "url": "https://rsm.wd1.myworkdayjobs.com/en-US/rsmcareers/job/Chicago/AI-Machine-Learning-Engineer_JR122103",
@@ -75960,11 +76522,11 @@
  {
   "active": true,
   "apply_url": "https://lifeattiktok.com/search/7699070278786058549",
-  "category": "Other",
+  "category": null,
   "company": "TikTok",
   "company_url": null,
-  "date_posted": 1792800000,
-  "experience": null,
+  "date_posted": null,
+  "experience": 1,
   "family": "ml",
   "first_seen": 1792800000,
   "id": "c8629080d789",
@@ -75973,10 +76535,9 @@
   "locations": [
    "San Jose, California, United States of America"
   ],
-  "salary": "$108000 - $208800 annually",
+  "salary": null,
   "sources": [
-   "ats",
-   "coconight"
+   "ats"
   ],
   "tier": "bigtech",
   "title": "User Researcher",
@@ -76523,46 +77084,6 @@
  },
  {
   "active": true,
-  "apply_url": "https://account.amazon.jobs/jobs/10585203/apply",
-  "category": "Other",
-  "company": "Amazon",
-  "company_url": null,
-  "date_posted": 1792713600,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1792540800,
-  "id": "3305de935287",
-  "is_usa": true,
-  "last_seen": 1798070400,
-  "locations": [
-   "North Reading, Massachusetts, USA"
-  ],
-  "salary": "Not listed",
-  "sources": [
-   "coconight"
-  ],
-  "tier": "bigtech",
-  "title": "Applied Scientist II",
-  "url": "https://account.amazon.jobs/jobs/10585203/apply",
-  "urls": [
-   "https://account.amazon.jobs/jobs/10585203/apply"
-  ],
-  "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
-   "evidence": "- At least 1 year of relevant academic research or industry experience within Robotics, Computer Vision, Machine Learning, Optimization, Manipulation, Perception, Motion Planning and Controls, Movemen",
-   "posted": 1792540800,
-   "reason": "mass closure suppressed (not in search)",
-   "status": "unknown",
-   "strikes": 40,
-   "url": "https://account.amazon.jobs/jobs/10585203/apply",
-   "v": 1,
-   "via": "amazon",
-   "years": "1+ yrs"
-  }
- },
- {
-  "active": true,
   "apply_url": "https://jobs.bytedance.com/en/position/7670374385110599989/detail",
   "category": "AI/ML/Data",
   "company": "ByteDance",
@@ -76833,7 +77354,7 @@
    "https://www.amazon.jobs/en/jobs/10587772/software-development-engineer-ml-symphony-ml-symphony"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -76994,7 +77515,7 @@
    "https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Data-Scientist_R0008457"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791244800,
@@ -77074,13 +77595,12 @@
    "https://starfish.wd501.myworkdayjobs.com/Careers/job/Colorado-Springs-CO/Junior-Level-Data-Scientist_R1702"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": "2+ years of related experience.",
    "posted": 1794787200,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 50,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 51,
    "url": "https://starfish.wd501.myworkdayjobs.com/Careers/job/Colorado-Springs-CO/Junior-Level-Data-Scientist_R1702",
    "v": 1,
    "via": "workday",
@@ -77233,7 +77753,7 @@
    "https://jobs.lever.co/auw/6f317af6-4362-4dea-accc-e86ec1d102a5"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792775454,
@@ -77433,7 +77953,7 @@
    "https://amazon.jobs/en/jobs/10584797/software-development-engineer-i-ai-ml-network-infrastructure-annapurna-labs"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792540800,
@@ -77473,7 +77993,7 @@
    "https://account.amazon.jobs/jobs/10584797/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792540800,
@@ -77717,7 +78237,7 @@
    "https://www.newrocket.com/careers/job?gh_jid=6163544004&gh_jid=6163544004"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1\u20133 years of relevant experience through internships, academic projects, research, freelance work, or professional roles",
    "posted": 1787754985,
@@ -77800,7 +78320,7 @@
    "https://careers.jhuapl.edu/jobs/60569?icims=1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791908760,
@@ -77840,7 +78360,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795478400,
@@ -78128,13 +78648,12 @@
    "https://www.google.com/about/careers/applications/jobs/results/96109534967145158"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 109,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 110,
    "url": "https://www.google.com/about/careers/applications/jobs/results/96109534967145158",
    "v": 1,
    "via": "google",
@@ -78521,7 +79040,7 @@
    "https://analogdevices.wd1.myworkdayjobs.com/external/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790121600,
@@ -78602,7 +79121,7 @@
    "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---People-Analytics_Req194104"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790640000,
@@ -78735,13 +79254,12 @@
    "https://starfish.wd501.myworkdayjobs.com/en-US/Careers/job/Colorado-Springs-CO/Junior-Level-Data-Scientist_R1702"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": "2+ years of related experience.",
    "posted": 1794787200,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 46,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 47,
    "url": "https://starfish.wd501.myworkdayjobs.com/en-US/Careers/job/Colorado-Springs-CO/Junior-Level-Data-Scientist_R1702",
    "v": 1,
    "via": "workday",
@@ -78982,7 +79500,7 @@
    "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/AI-and-Machine-Learning-Engineering-Graduate_1213475"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Typically, 0-2 years\u2019 experience.",
    "posted": 1789257600,
@@ -79022,13 +79540,12 @@
    "https://www.google.com/about/careers/applications/jobs/results/114077679900074694"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 19,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 20,
    "url": "https://www.google.com/about/careers/applications/jobs/results/114077679900074694",
    "v": 1,
    "via": "google",
@@ -79062,7 +79579,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Machine-Learning-Engineer--AI-Inference-Solutions--University-Grad-_JR-202610103"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789084800,
@@ -79223,7 +79740,7 @@
    "http://careers.jhuapl.edu/jobs/59653"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1796051760,
@@ -79263,7 +79780,7 @@
    "https://careers.jhuapl.edu/jobs/59967?icims=1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788540660,
@@ -79345,7 +79862,7 @@
    "http://careers.jhuapl.edu/jobs/59849"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788450540,
@@ -79385,7 +79902,7 @@
    "https://www.amazon.jobs/en/jobs/10523945/data-scientist-amazon-transportation-services-nest"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 2+ years of data scientist experience",
    "posted": 1788220800,
@@ -79425,7 +79942,7 @@
    "https://account.amazon.jobs/jobs/10522632/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788134400,
@@ -79671,7 +80188,7 @@
    "https://account.amazon.jobs/jobs/10508073/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Must have 1 year of research or work experience in the following skill(s): (1) programming with a major programming language including Java, C++, C#, C, or Python;",
    "posted": 1787184000,
@@ -79796,7 +80313,7 @@
    "https://kyndryl.wd5.myworkdayjobs.com/en-US/KyndrylProfessionalCareers/job/USDALFRI---Dallas-Frisco-AI-HUB-FRI/Early-Career-Consult-Program---Associate-AI-Engineer_R-66739-2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-3 years of experience in software engineering, AI, machine learning, data engineering, analytics, or related technical fields.",
    "posted": 1790899200,
@@ -79962,7 +80479,7 @@
    "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Associate-Data-Scientist---Decision-Analytics_Req186435"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790899200,
@@ -80125,7 +80642,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/careers_gm/job/Warren-Michigan-United-States-of-America/Entry-Level---AI-and-Machine-Learning-for-Automation-Researcher_JR-202621769"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791763200,
@@ -80165,11 +80682,11 @@
    "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Systems-Engineer---Fault-Management-and-System-Autonomy--AHT-_R10255917"
   ],
   "verification": {
-   "checked": 1797940800,
-   "confirmed": 1797940800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": "Bachelors of Science degree in technical field and 2+ years of experience, or Masters of Science degree in technical field",
    "posted": 1793664000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Dulles/Systems-Engineer---Fault-Management-and-System-Autonomy--AHT-_R10255917",
@@ -80205,7 +80722,7 @@
    "https://axos.wd5.myworkdayjobs.com/Axos/job/HQ---San-Diego-CA/JBATA---AI-Engineer_JR5526"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791331200,
@@ -80245,13 +80762,12 @@
    "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Generative-AI-Engineer_J00179159"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": "1+ years of experience working within modern cloud environments.",
    "posted": 1790726400,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 44,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 45,
    "url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Generative-AI-Engineer_J00179159",
    "v": 1,
    "via": "workday",
@@ -80327,7 +80843,7 @@
    "https://careers.amd.com/jobs/91746?lang=en-us"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788464880,
@@ -80367,7 +80883,7 @@
    "https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Associate-Data-Scientist_2025156-2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791936000,
@@ -80407,7 +80923,7 @@
    "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Junior-Data-Scientist_R24603"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "A master\u2019s degree may count as 2 years of experience.).",
    "posted": 1789430400,
@@ -80447,7 +80963,7 @@
    "https://senecaholdings.com/jobs?gh_jid=4737811005"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790701928,
@@ -80487,13 +81003,12 @@
    "https://www.google.com/about/careers/applications/jobs/results/93873755381473990"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "board not scraped this run",
-   "status": "unknown",
-   "strikes": 55,
+   "reason": "absent from board scrape",
+   "status": "closed",
+   "strikes": 56,
    "url": "https://www.google.com/about/careers/applications/jobs/results/93873755381473990",
    "v": 1,
    "via": "google",
@@ -80695,7 +81210,7 @@
    "https://bah.wd1.myworkdayjobs.com/BAH_Jobs/job/San-Diego-CA/Sustainment-Data-Scientist_R0251809"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792454400,
@@ -80818,7 +81333,7 @@
    "https://republic.wd5.myworkdayjobs.com/republic/job/Phoenix-AZ-USA/Data-Scientist-I_R-181844"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1 year of experience with advanced programming in Python and SQL, conducting complex statistical analysis and building machine learning algorithms or AI applications with large databases.",
    "posted": 1791158400,
@@ -80943,7 +81458,7 @@
    "https://globalfoundries.wd1.myworkdayjobs.com/external/job/USA---Texas---Richardson/AI-ML-Systems-Engineer--2027-New-College-Graduate-_JR-2604163"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792368000,
@@ -80983,12 +81498,12 @@
    "https://jobs.farmersinsurance.com/job/Associate-Data-Scientist/1375029557?ats=successfactors"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 238,
+   "strikes": 239,
    "url": "https://jobs.farmersinsurance.com/job/Associate-Data-Scientist/1375029557?ats=successfactors",
    "v": 1,
    "via": "page",
@@ -81022,7 +81537,7 @@
    "https://amazon.jobs/en/jobs/10522632/applied-scientist-amazon-cryptographic-libraries"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788134400,
@@ -81228,11 +81743,12 @@
    "https://otis.wd504.myworkdayjobs.com/en-US/rec_ext_gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Data-Science---Analytics---Early-Career-Digital-Technology-Rising-Leaders-Program_20170326"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": null,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 125,
    "url": "https://otis.wd504.myworkdayjobs.com/en-US/rec_ext_gateway/job/OTCTH-Connecticut-Home-Offices-Remote-Location-Remote-City-CT-06032-USA/Data-Science---Analytics---Early-Career-Digital-Technology-Rising-Leaders-Program_20170326",
    "v": 1,
@@ -81267,11 +81783,11 @@
    "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/HLS-Software-Systems-Engineer-ll---Lunar-Permanence_R72468"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of experience in systems engineering, preferably in avionics and software systems including software requirements derivation, management and verification",
    "posted": 1792540800,
-   "reason": "blocked: HTTP 429",
+   "reason": "blocked: HTTP 403",
    "status": "unknown",
    "strikes": 43,
    "url": "https://blueorigin.wd5.myworkdayjobs.com/BlueOrigin/job/Denver-CO/HLS-Software-Systems-Engineer-ll---Lunar-Permanence_R72468",
@@ -81349,7 +81865,7 @@
    "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/Data-Scientist-I_R13840"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792627200,
@@ -81945,7 +82461,7 @@
    "https://jobs.lever.co/auw/515a3498-4257-4e68-91ff-cf82e854f12d"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792775183,
@@ -81985,7 +82501,7 @@
    "https://jobs.lever.co/auw/9234d6e2-f306-48d9-9cd6-9192d34d889c"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792775321,
@@ -83373,7 +83889,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/Machine-Learning-Engineer--AI-Inference-Solutions--University-Grad-_JR-202610103"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791158400,
@@ -83770,47 +84286,6 @@
  },
  {
   "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7464840513293912327",
-  "category": "Quantitative Finance",
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": 1792713600,
-  "experience": null,
-  "family": "ds",
-  "first_seen": 1792195200,
-  "id": "4272792ac615",
-  "is_usa": true,
-  "last_seen": 1798070400,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": "$136800 - $277200 annually",
-  "sources": [
-   "ats",
-   "coconight"
-  ],
-  "tier": "bigtech",
-  "title": "Data Scientist (Quant Modeling) - TikTok",
-  "url": "https://lifeattiktok.com/search/7464840513293912327",
-  "urls": [
-   "https://lifeattiktok.com/search/7464840513293912327"
-  ],
-  "verification": {
-   "checked": 1798110000,
-   "confirmed": 1798110000,
-   "evidence": null,
-   "posted": null,
-   "reason": "posting page renders its title",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7464840513293912327",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
   "apply_url": "https://apply.workable.com/moomoo/j/8B0263D75A/",
   "category": null,
   "company": "Moomoo",
@@ -84197,7 +84672,7 @@
    "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Remote/Junior-AI-Engineer--Applied-AI_JR_15319-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792540800,
@@ -84595,7 +85070,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/High-Performance-LLM-Training-Engineer---New-College-Grad-2027_JR2028237"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792540800,
@@ -84834,12 +85309,12 @@
    "https://northmark.wd108.myworkdayjobs.com/en-US/nms/job/Dallas-TX/AI-Engineer-I_R13431"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "0\u20132 years of professional experience in IT, systems administration, or software/AI engineering.",
    "posted": 1792454400,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 79,
+   "strikes": 80,
    "url": "https://northmark.wd108.myworkdayjobs.com/en-US/nms/job/Dallas-TX/AI-Engineer-I_R13431",
    "v": 1,
    "via": "workday",
@@ -85773,6 +86248,7 @@
   "salary": "$128K/yr - $256K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -86907,7 +87383,7 @@
    "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineer--2027-New-College-Graduate-_JR-2604163"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792368000,
@@ -87559,6 +88035,46 @@
    "url": "https://zillow.wd5.myworkdayjobs.com/en-US/referrals/job/Mexico-City/Data-Scientist_P751528-1",
    "v": 1,
    "via": "workday",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://lifeattiktok.com/search/7464840513293912327",
+  "category": null,
+  "company": "TikTok",
+  "company_url": null,
+  "date_posted": null,
+  "experience": 2,
+  "family": "ds",
+  "first_seen": 1792195200,
+  "id": "4272792ac615",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "San Jose, California, United States of America"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Data Scientist (Quant Modeling) - TikTok",
+  "url": "https://lifeattiktok.com/search/7464840513293912327",
+  "urls": [
+   "https://lifeattiktok.com/search/7464840513293912327"
+  ],
+  "verification": {
+   "checked": 1798110000,
+   "confirmed": 1798110000,
+   "evidence": null,
+   "posted": null,
+   "reason": "posting page renders its title",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://lifeattiktok.com/search/7464840513293912327",
+   "v": 1,
+   "via": "tiktok",
    "years": null
   }
  },
@@ -90428,11 +90944,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Diego, CA"
+   "San Diego, CA",
+   "San Diego, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -90920,7 +91438,7 @@
    "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---California---Thousand-Oaks/CD-A-Data-Scientist--Obesity---Associate---Hybrid---Thousand-Oaks_R-258217"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "High school diploma/GED and 6 years of relevant experience",
    "posted": 1791936000,
@@ -92196,7 +92714,7 @@
    "https://www.dreamworkhq.com/job/429ccdca-377f-40ed-81b4-9e8560e43f20"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2\u20133 years of relevant, post\u2011graduate professional experience as a Data Scientist or in a comparable analytics role.",
    "posted": 1791849600,
@@ -92384,11 +92902,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -92429,11 +92949,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "speedyapply"
@@ -92534,7 +93056,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Mountain-View-California-United-States-of-America/Entry-Level---AI-Machine-Learning-Researcher_JR-202621753"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1795478400,
@@ -93213,12 +93735,12 @@
    "https://jobs.dayforcehcm.com/en-US/navex/jobopenings/jobs/7051"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "closed-posting text",
    "status": "closed",
-   "strikes": 260,
+   "strikes": 261,
    "url": "https://jobs.dayforcehcm.com/en-US/navex/jobopenings/jobs/7051",
    "v": 1,
    "via": "page",
@@ -94163,11 +94685,12 @@
    "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---AI-and-Machine-Learning-for-Automation-Researcher_JR-202621769"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1791763200,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 17,
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Warren-Michigan-United-States-of-America/Entry-Level---AI-and-Machine-Learning-for-Automation-Researcher_JR-202621769",
    "v": 1,
@@ -94797,7 +95320,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Software-Engineer--TensorRT-Performance---New-College-Grad-2027_JR2027083"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2 years of relevant software development experience.",
    "posted": 1791763200,
@@ -95422,6 +95945,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -95826,6 +96350,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -95864,11 +96389,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -95964,7 +96491,7 @@
    "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Data-Scientist_R-257589"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Master's degree and 1 to 3 years of Computer Science, IT or related field experience OR",
    "posted": 1791504000,
@@ -96207,11 +96734,11 @@
    "https://xcelenergy.wd1.myworkdayjobs.com/en-US/external/job/Denver-CO-80223/Associate-Data-Scientist_JR116914-2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1791504000,
-   "reason": "blocked: HTTP 403",
+   "reason": "blocked: HTTP 429",
    "status": "unknown",
    "strikes": 56,
    "url": "https://xcelenergy.wd1.myworkdayjobs.com/en-US/External/job/Denver-CO-80223/Associate-Data-Scientist_JR116914-2",
@@ -96526,7 +97053,7 @@
    "https://www.amazon.jobs/jobs/10574837/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Must have 1 year of experience in the following skill(s): (1) building statistical models and machine learning models using large datasets from multiple resources;",
    "posted": 1791504000,
@@ -96725,7 +97252,7 @@
    "https://mbda.wd3.myworkdayjobs.com/en-US/virtual-posting/job/Bristol/Computer-Vision-and-Artificial-Intelligence-Engineer---Graduate-Programme-2027_R37479-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1792454400,
@@ -98527,6 +99054,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "speedyapply",
    "wonofakind"
@@ -98574,6 +99102,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -98617,11 +99146,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "speedyapply"
   ],
@@ -98708,6 +99239,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -102696,7 +103228,7 @@
    "https://dealertire.wd5.myworkdayjobs.com/en-US/dealertirellc-careers/job/Remote-California/Associate-Data-Scientist_R13774"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20132 years of experience in data science, analytics, or related roles -OR- advanced degree",
    "posted": 1793145600,
@@ -104720,11 +105252,11 @@
    "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Data---AI-Engineer_R00355262"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1791244800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Data---AI-Engineer_R00355262",
@@ -106298,7 +106830,7 @@
    "https://www.dreamworkhq.com/job/6d918d1e-5072-4c4b-b0bb-f7b2e6fddb2e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -106338,11 +106870,11 @@
    "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760"
   ],
   "verification": {
-   "checked": 1797994800,
-   "confirmed": 1797994800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1791331200,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://gresearch.wd103.myworkdayjobs.com/en-US/g-research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760",
@@ -106887,11 +107419,11 @@
    "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760"
   ],
   "verification": {
-   "checked": 1798081200,
-   "confirmed": 1798081200,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1791331200,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Graduate-Machine-Learning-Engineer_R3760",
@@ -107476,7 +108008,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Developer-Technology-Engineer_JR2026967-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790899200,
@@ -108634,7 +109166,7 @@
    "https://www.pinterestcareers.com/jobs/?gh_jid=8140363"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790874027,
@@ -110991,7 +111523,7 @@
    "https://www.pinterestcareers.com/jobs/?gh_jid=8140363"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -111029,11 +111561,11 @@
    "https://lseg.wd3.myworkdayjobs.com/en-US/careers/job/POL-Gdynia-3T-Office-Park-Tower-C/Associate-Data-Scientist_R0121709-1"
   ],
   "verification": {
-   "checked": 1797940800,
-   "confirmed": 1797940800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1790812800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://lseg.wd3.myworkdayjobs.com/en-US/careers/job/POL-Gdynia-3T-Office-Park-Tower-C/Associate-Data-Scientist_R0121709-1",
@@ -116332,7 +116864,7 @@
    "https://jobs.lever.co/runlaminar/827f30da-67cd-4274-91e7-87fb12019a23"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790693158,
@@ -117917,7 +118449,7 @@
    "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---New-York---Malta/AI-ML-Analytics-Engineer--2027-New-College-Graduate-_JR-2604942"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790553600,
@@ -122328,7 +122860,7 @@
    "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/Pittsburgh-PA/R-D-Engineer---Data-Science_R90815"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1-3 years of experience applying machine learning in an academic or professional setting",
    "posted": 1793145600,
@@ -122836,7 +123368,7 @@
    "https://amat.wd1.myworkdayjobs.com/en-US/external/job/AustinTX/Data-Scientist-New-College-Grad--Bachelor-s-Master-s--Austin--TX-_R2627684"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790208000,
@@ -123198,7 +123730,7 @@
    "https://www.dreamworkhq.com/job/62a3c445-698f-409a-8be7-4304da92ea48"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2\u20134 years of experience in quantitative research, data analysis, or data science.",
    "posted": 1790373181,
@@ -126948,6 +127480,49 @@
  },
  {
   "active": true,
+  "apply_url": "https://account.amazon.jobs/jobs/10558915/apply",
+  "category": null,
+  "company": "Amazon",
+  "company_url": null,
+  "date_posted": 1790208000,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1790208000,
+  "id": "8294107e7dca",
+  "is_usa": true,
+  "last_seen": 1798070400,
+  "locations": [
+   "Austin, Texas, USA",
+   "Seattle, Washington, USA",
+   "New York, New York, USA",
+   "Cupertino, California, USA"
+  ],
+  "salary": null,
+  "sources": [
+   "ats"
+  ],
+  "tier": "bigtech",
+  "title": "Software Development Engineer I, Annapurna Labs, Early Career - 2027",
+  "url": "https://account.amazon.jobs/jobs/10558915/apply",
+  "urls": [
+   "https://account.amazon.jobs/jobs/10558915/apply"
+  ],
+  "verification": {
+   "checked": 1798149600,
+   "confirmed": 1798149600,
+   "evidence": null,
+   "posted": 1790208000,
+   "reason": "",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://account.amazon.jobs/jobs/10558915/apply",
+   "v": 1,
+   "via": "amazon",
+   "years": null
+  }
+ },
+ {
+  "active": true,
   "apply_url": "https://lifeattiktok.com/search/7688653987118106933",
   "category": null,
   "company": "TikTok",
@@ -126960,10 +127535,12 @@
   "is_usa": false,
   "last_seen": 1798070400,
   "locations": [
-   "Singapore"
+   "Singapore",
+   "Singapore, Singapore, Singapore"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "speedyapply"
   ],
   "tier": "bigtech",
@@ -127055,7 +127632,7 @@
    "https://internal-vtgdefense.icims.com/jobs/9172/data-scientist/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -127954,7 +128531,7 @@
    "https://parsons.wd5.myworkdayjobs.com/en-US/search/job/US---DC-Washington/Data-Scientist-I_R186422"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0-2 years of direct data science experience",
    "posted": 1790035200,
@@ -127994,7 +128571,7 @@
    "https://denverhealth.wd1.myworkdayjobs.com/en-US/dhha-main/job/Administrative-Offices---601-Broadway-Denver-CO-80203/Data-Scientist_R18321-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1-3 years of professional experience working with relational databases, summarizing data, and reporting meaningful results to end users.",
    "posted": 1790035200,
@@ -128114,7 +128691,7 @@
    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Washington-DC/Secure-AI-Engineer_R0245884"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years of experience developing applications using LLMs and modern AI frameworks",
    "posted": 1789948800,
@@ -130944,12 +131521,12 @@
    "https://www.careers.peraton.com/jobs/artificial-intelligence-machine-learning-ai-ml-engineer-1-laurel-maryland-171011-jobs--cms-scientific-research-analysis--"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1790090239,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 77,
+   "strikes": 78,
    "url": "https://www.careers.peraton.com/jobs/artificial-intelligence-machine-learning-ai-ml-engineer-1-laurel-maryland-171011-jobs--cms-scientific-research-analysis--",
    "v": 1,
    "via": "page",
@@ -131338,7 +131915,7 @@
    "https://www.dreamworkhq.com/job/212b5f68-4dcf-4e10-8165-130a215b9538"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -132276,10 +132853,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Los Angeles, CA"
+   "Los Angeles, CA",
+   "Los Angeles, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
+   "ats",
    "speedyapply"
   ],
   "tier": "bigtech",
@@ -134014,7 +134593,7 @@
    "https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/San-Jose-California-United-States-of-America/AI-and-Machine-Learning-Engineer-I-Graduate_1211881"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Typically, 0-2 years\u2019 experience.",
    "posted": 1789689600,
@@ -134056,7 +134635,7 @@
    "https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1-4 years as a professional software developer",
    "posted": 1789070932,
@@ -134219,7 +134798,7 @@
    "https://zapply.jobs/l/d/workday-aig-aig-JR2603656?s=gh-new-grad-data-science-jobs-2027"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789689600,
@@ -134461,6 +135040,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -134553,7 +135133,7 @@
    "https://employees-hrblock.icims.com/jobs/76907/machine-learning-engineer/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -134868,7 +135448,7 @@
    "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Chicago-Illinois/Data-Scientist-I--Cat-Digital_R0000394255"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789603200,
@@ -141929,7 +142509,7 @@
    "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chicago-Illinois-United-States-of-America/Data-Scientist---Payments-Risk-Management---Data-Analytics_R0138042"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience.",
    "posted": 1794873600,
@@ -150711,7 +151291,7 @@
    "https://jobs.eu.lever.co/cirrus/39e72f1c-e12b-4395-8f42-7e23b4928e98"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years of relevant software engineering experience.",
    "posted": 1789414686,
@@ -157529,7 +158109,7 @@
    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Washington-DC/Data-Scientist--Junior_R0248942"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789084800,
@@ -157609,7 +158189,7 @@
    "https://dentsuaegis.wd3.myworkdayjobs.com/en-US/dan_global/job/Chicago---N-State/AI-Engineer_R1131381"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789084800,
@@ -160721,7 +161301,7 @@
    "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/San-Francisco-CA/Analyst--Quantitative-Research_R266430"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0\u20132 years of experience in the financial industry.",
    "posted": 1788998400,
@@ -163548,7 +164128,7 @@
    "https://transunion.wd5.myworkdayjobs.com/en-US/transunion/job/Chicago-Illinois/Data-Scientist_19042174"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -166770,7 +167350,7 @@
    "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1793318400,
@@ -166850,12 +167430,12 @@
    "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Data-Scientist---New-Grad--2027-Start_R999616-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1789084800,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 138,
+   "strikes": 139,
    "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Data-Scientist---New-Grad--2027-Start_R999616-1",
    "v": 1,
    "via": "workday",
@@ -170732,7 +171312,7 @@
    "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---Biostatistics-and-Research-and-Decision-Sciences---Health-Economics---Data-Science-Intern_R413126"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1788825600,
@@ -171321,7 +171901,7 @@
    "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Chicago-Illinois/Data-Scientist---Technical-Analyst_R0000392872"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -172808,7 +173388,7 @@
    "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Mossville-Illinois/Autonomy-and-Robotics-Engineer_R0000392427"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789084800,
@@ -172965,12 +173545,12 @@
    "https://careers.tiktok.com/resume/7633605978976520453/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 385,
+   "strikes": 386,
    "url": "https://careers.tiktok.com/resume/7633605978976520453/apply",
    "v": 1,
    "via": "page",
@@ -174015,11 +174595,11 @@
    "https://www.dreamworkhq.com/job/5931fe93-f62f-47b5-a6d1-cef44763c908"
   ],
   "verification": {
-   "checked": 1797994800,
-   "confirmed": 1797994800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1788307200,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/5931fe93-f62f-47b5-a6d1-cef44763c908",
@@ -174329,7 +174909,7 @@
    "https://caa.wd1.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Jr-Data-Scientist_JR9171"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1790812800,
@@ -174369,12 +174949,12 @@
    "http://kaizenanalytix.applytojob.com/apply/0Lkt3mpdKK/Data-Scientist"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": "PhD in Operations Research, Econometrics, or other applied mathematical discipline with at least 1 year of relevant professional experience",
    "posted": 1788220800,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 302,
+   "strikes": 303,
    "url": "http://kaizenanalytix.applytojob.com/apply/0Lkt3mpdKK/Data-Scientist",
    "v": 1,
    "via": "page",
@@ -174558,7 +175138,7 @@
    "https://careers-cotiviti.icims.com/jobs/20232/data-scientist-i---ai-ml/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -175917,7 +176497,7 @@
    "https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/US---Massachusetts---Cambridge/Data-Scientist_R-248086"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -176775,6 +177355,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "speedyapply",
    "wonofakind"
@@ -176990,7 +177571,7 @@
    "https://jobs.lever.co/layup/024d2772-e251-4cdf-9b12-0cd919390b8e"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1785869610,
@@ -177070,7 +177651,7 @@
    "https://jobs.lever.co/field-ai/b600a2ab-cff1-4b8f-9940-4bd851c05e37"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2+ years of hands-on industry experience developing and deploying machine learning systems for 3D point clouds, perception, or spatial understanding tasks.",
    "posted": 1752724863,
@@ -177588,7 +178169,7 @@
    "https://jobs.lever.co/shieldai/b682f55e-ca09-444b-8251-38422567ada8"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2-3 years of experience in one or more of the following: software sub-system scheduling and integration, behavior planning, task and resource allocation, motion planning, optimization, or flight contr",
    "posted": 1777580562,
@@ -178295,11 +178876,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "vanshb03"
   ],
@@ -178338,11 +178921,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -178621,6 +179206,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -181089,7 +181675,7 @@
    "https://non-clinical-emory.icims.com/jobs/170743/associate-ai-engineer/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -181352,7 +181938,7 @@
    "https://caa.wd1.myworkdayjobs.com/en-US/careers/job/Los-Angeles-CA/Junior-Data-Scientist_JR9151"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -181963,11 +182549,12 @@
    "https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Boston-MA/Translational-Data-Scientist--Multi-Omics---Target-Biology_R-110354"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1789344000,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 403",
+   "status": "unknown",
    "strikes": 142,
    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/lly/job/US-Boston-MA/Translational-Data-Scientist--Multi-Omics---Target-Biology_R-110354",
    "v": 1,
@@ -182316,11 +182903,11 @@
    "https://go.vansh.nyc/Pj"
   ],
   "verification": {
-   "checked": 1797994800,
-   "confirmed": 1797994800,
+   "checked": 1798149600,
+   "confirmed": 1798149600,
    "evidence": null,
    "posted": 1792713600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "posting page renders",
    "status": "live",
    "strikes": 0,
    "url": "https://go.vansh.nyc/Pj",
@@ -182343,11 +182930,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -182437,7 +183026,7 @@
    "https://www.jobleads.com/us/job/brand-ads-ml-engineer-graduate-2027-start--san-jose--northern--e5fd6fd0f60917a25203b73537e048e05"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1789603200,
@@ -182827,7 +183416,7 @@
    "https://campus-amd.icims.com/jobs/91181/login"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -182867,7 +183456,7 @@
    "https://campus-amd.icims.com/jobs/91170/login"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -183143,7 +183732,7 @@
    "https://gaig.wd1.myworkdayjobs.com/en-US/gaig_external/job/Remote-USA/Junior-Data-Scientist_R9395"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -183170,11 +183759,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -183305,13 +183896,12 @@
    "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/Data-Scientist---Finance-AI---Analytics_R10246371"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 115,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 116,
    "url": "https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-Virginia-Falls-Church/Data-Scientist---Finance-AI---Analytics_R10246371",
    "v": 1,
    "via": "workday",
@@ -184174,13 +184764,12 @@
    "https://compass.wd501.myworkdayjobs.com/en-US/radian_external_career_site/job/New-York-NY/Data-Scientist-I--MIRS--Hybrid---at-least-3-days-in-NYC-office-_R20260095"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": null,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 429",
-   "status": "unknown",
-   "strikes": 167,
+   "reason": "requisition not in board search",
+   "status": "closed",
+   "strikes": 168,
    "url": "https://compass.wd501.myworkdayjobs.com/en-US/radian_external_career_site/job/New-York-NY/Data-Scientist-I--MIRS--Hybrid---at-least-3-days-in-NYC-office-_R20260095",
    "v": 1,
    "via": "workday",
@@ -185830,12 +186419,12 @@
    "https://tsenta.com/jobs/tiktok-software-engineer-graduate-tiktok-global-e-commerc-d2e5bd42-ad4a-4cb9-adc9-614aa8d60fee"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": 1785726969,
    "reason": "HTTP 410",
    "status": "closed",
-   "strikes": 119,
+   "strikes": 120,
    "url": "https://tsenta.com/jobs/tiktok-software-engineer-graduate-tiktok-global-e-commerc-d2e5bd42-ad4a-4cb9-adc9-614aa8d60fee",
    "v": 1,
    "via": "page",
@@ -186139,6 +186728,7 @@
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -186539,7 +187129,7 @@
    "https://www.akunacapital.com/careers/job/7846695?gh_jid=7846695"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "1+ years of experience in a quantitative or programming role, preferably within the trading sector.",
    "posted": 1777413575,
@@ -186617,11 +187207,11 @@
    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Washington-DC/AI-Engineer_R0246909"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
-   "reason": "blocked: HTTP 403",
+   "reason": "blocked: HTTP 429",
    "status": "unknown",
    "strikes": 117,
    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Washington-DC/AI-Engineer_R0246909",
@@ -186657,7 +187247,7 @@
    "https://smithnephew.wd5.myworkdayjobs.com/en-US/external/job/Pittsburgh-PA/Quality-Engineer---Data-Science_R91792"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -186684,11 +187274,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -187348,6 +187940,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -187387,11 +187980,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -187429,11 +188024,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -187642,6 +188239,7 @@
   "salary": "$122K/yr - $243K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -187718,11 +188316,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -187925,6 +188525,7 @@
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -187970,6 +188571,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188010,11 +188612,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -188058,6 +188662,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188096,11 +188701,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -188138,11 +188745,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -188186,6 +188795,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188230,6 +188840,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188285,7 +188896,7 @@
    "https://nuro.ai/careersitem?gh_jid=7895818"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "BS, MS, or PhD in Computer Science, Electrical Engineering, or a closely related field, plus 1+ years of relevant work experience.",
    "posted": 1786475626,
@@ -188524,6 +189135,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188610,6 +189222,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188656,6 +189269,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -188827,7 +189441,7 @@
    "https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Bellevue-Washington/Associate-AI-Engineer_REQ368120"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -189172,11 +189786,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -189892,7 +190508,7 @@
    "https://jobs.lever.co/jobgether/9f57e1ee-4628-45de-9888-df6acf52f710"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -190288,7 +190904,7 @@
    "https://jobs.lever.co/weride/5cde0d09-ba2d-408d-947e-4a42028cd4f7"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1786394541,
@@ -190564,6 +191180,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190732,7 +191349,7 @@
    "https://www.jobleads.com/us/job/general-hire-machine-learning-engineer-graduate-tiktok-recommendation-2027-start-san-jose--san-jose--e18e8e59f38c6e68646995540c4c8c29f"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -191162,12 +191779,12 @@
    "https://jobs.bytedance.com/en/position/7669789046777940229"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "HTTP 404",
    "status": "closed",
-   "strikes": 381,
+   "strikes": 382,
    "url": "https://jobs.bytedance.com/en/position/7669789046777940229",
    "v": 1,
    "via": "page",
@@ -191602,7 +192219,7 @@
    "https://sralab.wd1.myworkdayjobs.com/SRAlabCareers/job/Chicago-IL/Engineer-I--Machine-Learning-Ops-CBM-Lab_JR-1065210-2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1785801600,
@@ -191635,6 +192252,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -192190,7 +192808,7 @@
    "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Waltham---MA/Scientist--Data-Science_R-257580"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Minimum 2 years of experience working with large patient-derived \u2018omics datasets and clinical data to identify disease-associated pathways, candidate therapeutic targets, and biomarkers.",
    "posted": 1793145600,
@@ -192230,7 +192848,7 @@
    "https://blackstone.wd1.myworkdayjobs.com/bx_external_site/job/New-York/XMLNAME-2027-Data-Science-Analyst_44305"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -192528,11 +193146,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -192616,6 +193236,7 @@
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -192660,6 +193281,7 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -192706,6 +193328,7 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -192758,7 +193381,7 @@
    "https://deluxe.wd5.myworkdayjobs.com/en-US/usa_can/job/New-York-NY-USA/Data-Scientist-1_260475WD-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Education and Experience : Bachelor\u2019s degree in C omputer Science, Math, Statistics, Machine Learning, Analytic, Data Science and 0 to 2 years experience.",
    "posted": 1785888000,
@@ -193505,11 +194128,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -193554,6 +194179,7 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -193592,11 +194218,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -193634,11 +194262,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -193724,6 +194354,7 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -193768,6 +194399,7 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -193992,11 +194624,12 @@
    "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Austin-TX/Software-Engineer--AI-ML-_2639414"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": "Master's Level Degree and 0 years related work experience;",
    "posted": 1785801600,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 57,
    "url": "https://kla.wd1.myworkdayjobs.com/en-US/search/job/Austin-TX/Software-Engineer--AI-ML-_2639414",
    "v": 1,
@@ -194031,11 +194664,12 @@
    "https://roberthalf.wd1.myworkdayjobs.com/en-US/roberthalfcareers/job/NEW-YORK-MIDTOWN/Software-Engineer-I--Generative-AI-Applications_JR-261077"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": 1785801600,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 93,
    "url": "https://roberthalf.wd1.myworkdayjobs.com/en-US/roberthalfcareers/job/NEW-YORK-MIDTOWN/Software-Engineer-I--Generative-AI-Applications_JR-261077",
    "v": 1,
@@ -194070,7 +194704,7 @@
    "https://morningstar.wd5.myworkdayjobs.com/en-US/americas/job/Chicago/Associate-AI-Engineer_REQ-055574"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -194110,7 +194744,7 @@
    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/Machine-Learning-Engineer--Firefly-Services_R168300"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -194150,12 +194784,12 @@
    "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---Remote/Adversarial-AI---Research-Engineer_JR332451"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 182,
+   "strikes": 183,
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---Remote/Adversarial-AI---Research-Engineer_JR332451",
    "v": 1,
    "via": "workday",
@@ -194189,11 +194823,12 @@
    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/Artificial-Intelligence-Engineer_R0233274"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": null,
    "posted": null,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 115,
    "url": "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/Atlanta-GA/Artificial-Intelligence-Engineer_R0233274",
    "v": 1,
@@ -194228,11 +194863,12 @@
    "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Artificial-Intelligence---Machine-Learning--Off--US-Only-_R-792375"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
+   "confirmed": null,
    "evidence": "Candidate should have 1-2+ years of experience in financial services, including relevant responsibilities.",
    "posted": 1789603200,
-   "reason": "requisition not in board search",
-   "status": "closed",
+   "reason": "blocked: HTTP 429",
+   "status": "unknown",
    "strikes": 105,
    "url": "https://statestreet.wd1.myworkdayjobs.com/en-US/global/job/Boston-Massachusetts/Artificial-Intelligence---Machine-Learning--Off--US-Only-_R-792375",
    "v": 1,
@@ -194267,7 +194903,7 @@
    "https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Fraud---Credit-Data-Scientist--Risk-Solutions_R21716"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -194307,12 +194943,12 @@
    "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 184,
+   "strikes": 185,
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085-1",
    "v": 1,
    "via": "workday",
@@ -194346,12 +194982,12 @@
    "https://salesforce.wd12.myworkdayjobs.com/en-US/slack/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 184,
+   "strikes": 185,
    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/slack/job/California---San-Francisco/Software-Engineer--Machine-Learning--Senior--SWE-II---SWE-I-_JR328085",
    "v": 1,
    "via": "workday",
@@ -194878,7 +195514,7 @@
    "https://equifax.wd5.myworkdayjobs.com/en-US/external/job/USA---Atlanta---One-Atlantic-Center/Generative-AI-Engineer_J00178093"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -195038,12 +195674,12 @@
    "https://corp.roblox.com"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "redirected off the posting",
    "status": "closed",
-   "strikes": 54,
+   "strikes": 55,
    "url": "https://corp.roblox.com",
    "v": 1,
    "via": "page",
@@ -195104,11 +195740,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify"
   ],
@@ -195153,6 +195791,7 @@
   "salary": "$95K/yr - $216K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -195198,6 +195837,7 @@
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -195235,11 +195875,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196417,11 +197059,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196458,10 +197102,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196498,10 +197144,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196538,10 +197186,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196620,11 +197270,13 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196668,6 +197320,7 @@
   "salary": "$128K/yr - $256K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -196713,6 +197366,7 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -196874,10 +197528,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196920,6 +197576,7 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -196958,10 +197615,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "San Jose, CA"
+   "San Jose, CA",
+   "San Jose, California, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -196998,10 +197657,12 @@
   "is_usa": true,
   "last_seen": 1798070400,
   "locations": [
-   "Seattle, WA"
+   "Seattle, WA",
+   "Seattle, Washington, United States of America"
   ],
   "salary": null,
   "sources": [
+   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -197045,6 +197706,7 @@
   "salary": "$128K/yr - $256K/yr",
   "sources": [
    "aprameyak",
+   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -197637,7 +198299,7 @@
    "https://jobs.lever.co/steerbridge/1df9b3c6-cbf5-4566-b2d3-0e16d902f295"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -198227,7 +198889,7 @@
    "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers/job/USA---IL-Remote/Applied-Machine-Learning-Engineer--All-Levels-_R27180-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Entry-Level: 0\u20132 years (academic, internship, or professional).",
    "posted": 1789344000,
@@ -198544,7 +199206,7 @@
    "https://www.oldmissioncapital.com/careers?gh_jid=7814534003"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": 1735060934,
@@ -198584,7 +199246,7 @@
    "https://autostore.wd3.myworkdayjobs.com/en-US/autostore/job/Atlanta-USA/AI-Engineer---HW-Development_JR102615"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "2\u20135 years of experience delivering data and AI solutions, or equivalent",
    "posted": 1785974400,
@@ -198899,7 +199561,7 @@
    "https://careers-lynker.icims.com/jobs/1633/marine-sensor-data-scientist-%e2%80%93-ai-ml/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -199616,7 +200278,7 @@
    "https://www.amazon.jobs/jobs/10485323/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -199656,7 +200318,7 @@
    "https://www.amazon.jobs/jobs/10471616/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -200014,7 +200676,7 @@
    "https://www.amazon.jobs/jobs/10484131/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "- 3+ years of non-internship professional software development experience",
    "posted": 1785024000,
@@ -200054,7 +200716,7 @@
    "https://careers-cotiviti.icims.com/jobs/19583/generative-ai-scientist---%28model-risk-%26-validation%29/job"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -202042,7 +202704,7 @@
    "https://jobs.lever.co/jobgether/4adf2fcb-fb41-4480-9bb3-18cd1a81cb21"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -203451,7 +204113,7 @@
    "https://blackrock.wd1.myworkdayjobs.com/en-US/blackrock_professional/job/Atlanta-GA/Portfolio-Management-Group-Tech-AI-Engineer--Associate_R265434"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204032,7 +204694,7 @@
    "https://www.tesla.com/careers/search/job/256595"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204072,7 +204734,7 @@
    "https://www.tesla.com/careers/search/job/255357"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204112,7 +204774,7 @@
    "https://www.tesla.com/careers/search/job/249570"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204234,7 +204896,7 @@
    "https://www.tesla.com/careers/search/job/248886"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204356,7 +205018,7 @@
    "https://www.tesla.com/careers/search/job/243628"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204396,7 +205058,7 @@
    "https://www.tesla.com/careers/search/job/233715"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204436,7 +205098,7 @@
    "https://www.tesla.com/careers/search/job/246089"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204476,7 +205138,7 @@
    "https://www.tesla.com/careers/search/job/250195"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -204516,7 +205178,7 @@
    "https://www.smxtech.com/careers/?gh_jid=7498313003"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -205462,7 +206124,7 @@
    "https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Software-Engineer--Autonomous-Vehicles-Software-Systems---Early-Career_JR-202604759"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -205542,7 +206204,7 @@
    "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/Engineer-I--Data-Scientist---New-Grad--Hybrid-_R29382-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -206412,7 +207074,7 @@
    "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Human-Performance-Data-Scientist-I_RQ210954"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "0 + years of related experience",
    "posted": 1787702400,
@@ -206452,7 +207114,7 @@
    "https://www.akunacapital.com/careers/job/7863348?gh_jid=7863348"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -206864,7 +207526,7 @@
    "https://www.billtrust.com/careers/job-openings?gh_jid=7790504003"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Bachelor\u2019s degree in Computer Science or a related field and 1 year of experience in the job offered or any related occupation.",
    "posted": 1782845484,
@@ -207065,7 +207727,7 @@
    "https://www.citadelsecurities.com/careers/details/quantitative-research-analyst-university-graduate-us"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -207298,7 +207960,7 @@
    "https://www.amazon.jobs/jobs/10464040/apply"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -207376,7 +208038,7 @@
    "https://fox.wd1.myworkdayjobs.com/en-US/domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033083"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -207455,12 +208117,12 @@
    "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/New-York-NY/Applied-Researcher-I--AI-Foundations--LLM-Core-and-Agentic-AI-_R240034-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "evidence": null,
    "posted": null,
    "reason": "requisition not in board search",
    "status": "closed",
-   "strikes": 178,
+   "strikes": 179,
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/capital_one/job/New-York-NY/Applied-Researcher-I--AI-Foundations--LLM-Core-and-Agentic-AI-_R240034-1",
    "v": 1,
    "via": "workday",
@@ -207649,7 +208311,7 @@
    "https://bah.wd1.myworkdayjobs.com/en-US/bah_jobs/job/San-Diego-CA/Data-Scientist--Junior_R0243527-1"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -207689,7 +208351,7 @@
    "https://cw.wd1.myworkdayjobs.com/en-US/external/job/Chicago-Illinois-USA/Junior-Data-Scientist_R325784"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -207729,7 +208391,7 @@
    "https://usc.wd5.myworkdayjobs.com/en-US/externalusccareers/job/Los-Angeles-CA---University-Park-Campus/Associate-Data-Scientist_REQ20174846"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": "Minimum 2 years of experience in data science, data analytics, or a related field",
    "posted": 1785196800,
@@ -207885,7 +208547,7 @@
    "https://okgov.wd1.myworkdayjobs.com/en-US/okgovjobs/job/Oklahoma-County/Data-Scientist-I_JR62520"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -208007,7 +208669,7 @@
    "https://revionics.com/about/careers/open-jobs?gh_jid=7172125"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -208249,7 +208911,7 @@
    "https://jobs.lever.co/jobgether/ab74bb6a-5a27-48df-a62a-f25117c72754"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -214225,7 +214887,7 @@
    "https://jobs.lever.co/spotify/5e91f92c-7487-40c5-92d8-b335b3b52ae9"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
@@ -216835,7 +217497,7 @@
    "https://jobs.lever.co/outreach/aa98974b-096f-403c-8d38-ba08961f0fd2"
   ],
   "verification": {
-   "checked": 1798135200,
+   "checked": 1798149600,
    "confirmed": null,
    "evidence": null,
    "posted": null,
