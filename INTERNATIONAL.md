@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**222** open roles
+**223** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-25 20:45 UTC_
+_Last refreshed: 2026-12-25 22:12 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -26,6 +26,7 @@ cliff after the first few days of a posting being live.
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start | Seattle, WA (+10 others) | **today** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **[Deluxe Media](https://simplify.jobs/c/Deluxe-Media)** | Junior Data Scientist | London, UK +2 | **1d** | [Apply](https://bydeluxe.wd5.myworkdayjobs.com/en-US/Deluxe_External/job/UK-GB-London/Junior-Data-Scientist_R0016578) |
 | **[Accenture](https://www.accenture.com)** | AI/ML Computational Science Analyst | Bengaluru, India | **1d** | [Apply](https://accenture.wd103.myworkdayjobs.com/en-US/accenturecareers/job/Bengaluru/AI-ML-Computational-Science-Analyst_R00382761) |
 | **D. E. Shaw** | Quantitative Researcher | New York | **1d** | [Apply](https://www.deshaw.com/careers/quantitative-researcher-2636) |
@@ -88,6 +89,7 @@ and autonomy set.
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start | Seattle, WA (+10 others) | **today** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) |
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, California | **1d** | [Apply](https://joinbytedance.com/search/7668862426676775173) |
 | **Amazon** | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | US, WA, Seattle | **1d** | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - NLP/LLM - 2027 New Grad | Beijing, China | **2d** | [Apply](https://jobs.apple.com/en-us/details/200702747-0351) |
@@ -95,9 +97,9 @@ and autonomy set.
 | **Apple** | Machine Learning Engineer - NLP/LLM (2027 New Grad) | Beijing | **2d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad) |
 | **Apple** | Machine Learning Engineer - LLM/Agentic AI (2027 New Grad) | Beijing | **2d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **3d** | [Apply](https://jobs.apple.com/en-us/details/200698338/ai-ml-engineering-retail-marcom-engineering) |
-| **[Uber](https://www.uber.com)** | Machine Learning Engineer II | San Francisco, CA +3 | **6d** | [Apply](https://www.uber.com/global/en/careers/list/304685) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | **7d** | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | **7d** | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | **7d** | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | 8d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | 8d | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | 8d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
