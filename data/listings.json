@@ -41,362 +41,39 @@
  },
  {
   "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7668582542044072245",
-  "category": null,
-  "company": "TikTok",
+  "category": "Other",
+  "company": "ByteDance",
   "company_url": null,
-  "date_posted": null,
+  "date_posted": 1798329600,
   "experience": null,
-  "family": "swe_ml",
+  "family": "ml",
   "first_seen": 1798329600,
-  "id": "1eb358cca487",
+  "id": "3804a33ea952",
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, Washington, United States of America"
+   "San Jose, CA, United States"
   ],
-  "salary": null,
+  "salary": "$162K/yr - $317K/yr",
   "sources": [
-   "ats"
+   "coconight"
   ],
   "tier": "bigtech",
-  "title": "Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start",
-  "url": "https://lifeattiktok.com/search/7668582542044072245",
+  "title": "Research Scientist Graduate (Intelligent Creation) - 2027 Start (PhD)",
+  "url": "https://jobright.ai/jobs/info/6b30e4bf2b2cc6cccfe76f0b",
   "urls": [
-   "https://lifeattiktok.com/search/7668582542044072245",
-   "https://lifeattiktok.com/search/7668582086900680965"
+   "https://jobright.ai/jobs/info/6b30e4bf2b2cc6cccfe76f0b"
   ],
   "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
+   "checked": 1798376400,
    "evidence": null,
    "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
+   "reason": "aggregator link",
+   "status": "unresolvable",
    "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7668582542044072245",
+   "url": "https://jobright.ai/jobs/info/6b30e4bf2b2cc6cccfe76f0b",
    "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7674029284265838853",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 2,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "14632b709838",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer - TikTok Search Engine",
-  "url": "https://lifeattiktok.com/search/7674029284265838853",
-  "urls": [
-   "https://lifeattiktok.com/search/7674029284265838853"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7674029284265838853",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7639632990934960389",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 2,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "6017dfe36177",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer, Pangle - SIA",
-  "url": "https://lifeattiktok.com/search/7639632990934960389",
-  "urls": [
-   "https://lifeattiktok.com/search/7639632990934960389"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7639632990934960389",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7626968373985429765",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 1,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "faa17f31e130",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer, AI Agent",
-  "url": "https://lifeattiktok.com/search/7626968373985429765",
-  "urls": [
-   "https://lifeattiktok.com/search/7626968373985429765"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7626968373985429765",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7231665935751940413",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 2,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "c63e890710d1",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer, Ads Integrity",
-  "url": "https://lifeattiktok.com/search/7231665935751940413",
-  "urls": [
-   "https://lifeattiktok.com/search/7231665935751940413"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7231665935751940413",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7675829388634392837",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 0,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "dcdb7d7708b0",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer Graduate (TikTok Search Data Infra) - 2027 Start",
-  "url": "https://lifeattiktok.com/search/7675829388634392837",
-  "urls": [
-   "https://lifeattiktok.com/search/7675829388634392837"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7675829388634392837",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7668724383120804149",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": null,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "24962c917cba",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start",
-  "url": "https://lifeattiktok.com/search/7668724383120804149",
-  "urls": [
-   "https://lifeattiktok.com/search/7668724383120804149"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7668724383120804149",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7280570149262117179",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": 2,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "4f2301fc23ec",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California, United States of America"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer - Infrastructure, TikTok Search Engine",
-  "url": "https://lifeattiktok.com/search/7280570149262117179",
-  "urls": [
-   "https://lifeattiktok.com/search/7280570149262117179"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7280570149262117179",
-   "v": 1,
-   "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://lifeattiktok.com/search/7657821105365027077",
-  "category": null,
-  "company": "TikTok",
-  "company_url": null,
-  "date_posted": null,
-  "experience": null,
-  "family": "swe_ml",
-  "first_seen": 1798329600,
-  "id": "d3f1ebe1aec0",
-  "is_usa": false,
-  "last_seen": 1798329600,
-  "locations": [
-   "Sydney, New South Wales, Australia"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS)",
-  "url": "https://lifeattiktok.com/search/7657821105365027077",
-  "urls": [
-   "https://lifeattiktok.com/search/7657821105365027077"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://lifeattiktok.com/search/7657821105365027077",
-   "v": 1,
-   "via": "tiktok",
+   "via": "jobright.ai",
    "years": null
   }
  },
@@ -1585,15 +1262,10 @@
    "Bellevue, WA",
    "Sunnyvale, CA",
    "Seattle, WA +9",
-   "Seattle, Washington, USA",
-   "Sunnyvale, California, USA",
-   "Bellevue, Washington, USA",
-   "Arlington, Virginia, USA",
-   "New York, New York, USA"
+   "Seattle, Washington, USA"
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight",
    "dreamworkhq",
    "harrycodingnow",
@@ -1608,8 +1280,7 @@
    "https://amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
    "https://go.vansh.nyc/28W",
    "https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us",
-   "https://www.dreamworkhq.com/job/d5204635-d025-470f-b55a-e7ed9743c6ec",
-   "https://account.amazon.jobs/jobs/10637561/apply"
+   "https://www.dreamworkhq.com/job/d5204635-d025-470f-b55a-e7ed9743c6ec"
   ],
   "verification": {
    "checked": 1798351200,
@@ -1997,10 +1668,10 @@
  {
   "active": true,
   "apply_url": "https://joinbytedance.com/search/7668862426676775173",
-  "category": null,
+  "category": "AI / Machine Learning",
   "company": "ByteDance",
   "company_url": null,
-  "date_posted": null,
+  "date_posted": 1798070400,
   "experience": null,
   "family": "swe_ml",
   "first_seen": 1798070400,
@@ -2010,8 +1681,9 @@
   "locations": [
    "San Jose, California"
   ],
-  "salary": null,
+  "salary": "$162000 - $316800 annually",
   "sources": [
+   "coconight",
    "zapply"
   ],
   "tier": "bigtech",
@@ -3225,7 +2897,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -3636,11 +3307,11 @@
    "https://www.dreamworkhq.com/job/de176328-2dfd-4b21-905b-329c0c8334a8"
   ],
   "verification": {
-   "checked": 1798318800,
-   "confirmed": 1798318800,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "1\u20134 years of experience in sovereign or country risk analysis, geopolitical risk, international economic research, or quantitative research, gained for example at a rating agency, multilateral institu",
    "posted": 1797897600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/de176328-2dfd-4b21-905b-329c0c8334a8",
@@ -4523,7 +4194,8 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "coconight"
+   "coconight",
+   "zapply"
   ],
   "tier": "other",
   "title": "AI/ML Security Specialist Junior",
@@ -4689,7 +4361,6 @@
   ],
   "salary": null,
   "sources": [
-   "ats",
    "dreamworkhq",
    "harrycodingnow"
   ],
@@ -4698,8 +4369,7 @@
   "url": "https://www.amazon.jobs/en/jobs/10628801/machine-learning-engineer-exr-ops-tech-team",
   "urls": [
    "https://www.amazon.jobs/en/jobs/10628801/machine-learning-engineer-exr-ops-tech-team",
-   "https://www.dreamworkhq.com/job/8553d92a-2b79-4244-9694-d1e81b24d431",
-   "https://account.amazon.jobs/jobs/10628801/apply"
+   "https://www.dreamworkhq.com/job/8553d92a-2b79-4244-9694-d1e81b24d431"
   ],
   "verification": {
    "checked": 1798200000,
@@ -5641,49 +5311,6 @@
  },
  {
   "active": true,
-  "apply_url": "https://account.amazon.jobs/jobs/10585203/apply",
-  "category": "Other",
-  "company": "Amazon",
-  "company_url": null,
-  "date_posted": 1797811200,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1792540800,
-  "id": "3305de935287",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "North Reading, Massachusetts, USA",
-   "Pasadena, California, USA"
-  ],
-  "salary": "Not listed",
-  "sources": [
-   "ats",
-   "coconight"
-  ],
-  "tier": "bigtech",
-  "title": "Applied Scientist II",
-  "url": "https://account.amazon.jobs/jobs/10585203/apply",
-  "urls": [
-   "https://account.amazon.jobs/jobs/10585203/apply",
-   "https://account.amazon.jobs/jobs/10634364/apply"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": null,
-   "evidence": "- At least 1 year of relevant academic research or industry experience within Robotics, Computer Vision, Machine Learning, Optimization, Manipulation, Perception, Motion Planning and Controls, Movemen",
-   "posted": 1792540800,
-   "reason": "mass closure suppressed (not in search)",
-   "status": "unknown",
-   "strikes": 44,
-   "url": "https://account.amazon.jobs/jobs/10585203/apply",
-   "v": 1,
-   "via": "amazon",
-   "years": "1+ yrs"
-  }
- },
- {
-  "active": true,
   "apply_url": "https://account.amazon.jobs/jobs/10631671/apply",
   "category": "Other",
   "company": "Amazon",
@@ -5700,7 +5327,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -5785,7 +5411,6 @@
   ],
   "salary": "$186k/yr",
   "sources": [
-   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -6157,13 +5782,12 @@
    "https://www.dreamworkhq.com/job/d6ee75f1-54d7-4369-ae39-18e1ebdb477e"
   ],
   "verification": {
-   "checked": 1798200000,
-   "confirmed": 1798200000,
+   "checked": 1798376400,
    "evidence": "0 + years of related experience",
    "posted": 1797897600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "requisition not in board search (strike 1/2)",
    "status": "live",
-   "strikes": 0,
+   "strikes": 1,
    "url": "https://www.dreamworkhq.com/job/d6ee75f1-54d7-4369-ae39-18e1ebdb477e",
    "v": 1,
    "via": "workday",
@@ -6964,11 +6588,11 @@
    "https://www.dreamworkhq.com/job/6fa39a06-891e-4289-a0b9-63e8a7906f2a"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "0 + years of related experience",
    "posted": 1797897600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/6fa39a06-891e-4289-a0b9-63e8a7906f2a",
@@ -7130,7 +6754,7 @@
    "confirmed": 1798207200,
    "evidence": "0-2 years of experience in credit risk analysis or corporate banking",
    "posted": 1797632808,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "recheck failed: blocked: HTTP 403",
    "status": "live",
    "strikes": 1,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Analista-de-Advanced-Analytics-y-Machine-Learning_261008163",
@@ -7154,7 +6778,7 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA / San Jose, California",
+   "San Jose, CA +2",
    "San Jose, California"
   ],
   "salary": "$128000 - $256000 annually",
@@ -7289,7 +6913,7 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA / San Jose, California",
+   "San Jose, CA +2",
    "San Jose, California"
   ],
   "salary": "$128000 - $256000 annually",
@@ -7827,7 +7451,6 @@
   "salary": "$162000 - $387600 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -7870,13 +7493,11 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA +2",
-   "San Jose, California, United States of America"
+   "San Jose, CA +2"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -10243,11 +9864,11 @@
    "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1"
   ],
   "verification": {
-   "checked": 1798207200,
-   "confirmed": 1798207200,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
-   "posted": 1797519313,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1797465600,
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1",
@@ -10351,15 +9972,67 @@
  },
  {
   "active": true,
-  "apply_url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+  "apply_url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+  "category": "AI/ML/Data",
+  "company": "Roblox",
+  "company_url": "https://simplify.jobs/c/Roblox",
+  "date_posted": 1797552000,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1797292800,
+  "id": "11f6dc2ae667",
+  "is_usa": true,
+  "last_seen": 1798329600,
+  "locations": [
+   "San Mateo, CA",
+   "San Mateo, CA / San Mateo, CA, United States",
+   "San Mateo, CA, United States"
+  ],
+  "salary": "$150k/yr",
+  "sources": [
+   "applyguy",
+   "aprameyak",
+   "coconight",
+   "dreamworkhq",
+   "simplify",
+   "speedyapply",
+   "vanshb03",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Machine Learning Engineer \u2013 Early Career",
+  "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+  "urls": [
+   "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+   "https://go.vansh.nyc/21K",
+   "https://job-boards.greenhouse.io/roblox/jobs/8486186",
+   "https://www.dreamworkhq.com/job/33ffa046-70fc-4fe4-98f5-4850d33e2fff"
+  ],
+  "verification": {
+   "checked": 1798351200,
+   "confirmed": 1798351200,
+   "evidence": null,
+   "posted": 1797376728,
+   "reason": "",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+   "v": 1,
+   "via": "greenhouse",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
   "category": "AI/ML/Data",
   "company": "Roblox",
   "company_url": "https://simplify.jobs/c/Roblox",
   "date_posted": 1797552000,
   "experience": null,
   "family": "ds",
-  "first_seen": 1794873600,
-  "id": "a64e08fa4de4",
+  "first_seen": 1796947200,
+  "id": "4770e0a218e1",
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
@@ -10376,108 +10049,21 @@
    "zapply"
   ],
   "tier": "bigtech",
-  "title": "Data Scientist \u2013 PhD Early Career - Safety",
-  "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+  "title": "Data Scientist PhD Early Career - Economy",
+  "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
   "urls": [
-   "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
-   "https://job-boards.greenhouse.io/roblox/jobs/8384186"
+   "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+   "https://job-boards.greenhouse.io/roblox/jobs/8379556"
   ],
   "verification": {
    "checked": 1798351200,
    "confirmed": 1798351200,
    "evidence": null,
-   "posted": 1794871843,
+   "posted": 1796950702,
    "reason": "",
    "status": "live",
    "strikes": 0,
-   "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
-   "v": 1,
-   "via": "greenhouse",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://account.amazon.jobs/jobs/10633466/apply",
-  "category": null,
-  "company": "Amazon",
-  "company_url": null,
-  "date_posted": 1797552000,
-  "experience": null,
-  "family": "swe_ml",
-  "first_seen": 1797552000,
-  "id": "a759785b6830",
-  "is_usa": false,
-  "last_seen": 1798329600,
-  "locations": [
-   "Toronto, Ontario, CAN"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
-  "url": "https://account.amazon.jobs/jobs/10633466/apply",
-  "urls": [
-   "https://account.amazon.jobs/jobs/10633466/apply"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": 1797552000,
-   "reason": "",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://account.amazon.jobs/jobs/10633466/apply",
-   "v": 1,
-   "via": "amazon",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
-  "category": "AI/ML/Data",
-  "company": "Roblox",
-  "company_url": "https://simplify.jobs/c/Roblox",
-  "date_posted": 1797465600,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1797292800,
-  "id": "11f6dc2ae667",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Mateo, CA",
-   "San Mateo, CA, United States"
-  ],
-  "salary": "$150k/yr",
-  "sources": [
-   "applyguy",
-   "aprameyak",
-   "simplify",
-   "speedyapply",
-   "vanshb03",
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "Machine Learning Engineer \u2013 Early Career",
-  "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
-  "urls": [
-   "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
-   "https://go.vansh.nyc/21K"
-  ],
-  "verification": {
-   "checked": 1798351200,
-   "confirmed": 1798351200,
-   "evidence": null,
-   "posted": 1797376728,
-   "reason": "",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+   "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
    "v": 1,
    "via": "greenhouse",
    "years": null
@@ -10921,13 +10507,11 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA +2",
-   "San Jose, California, United States of America"
+   "San Jose, CA +2"
   ],
   "salary": "$162000 - $387600 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -11705,7 +11289,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -11951,7 +11534,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -16643,13 +16225,12 @@
    "https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Senior-Autonomy-Systems-Engineering-Specialist_R0000398223"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": 1798135200,
+   "checked": 1798376400,
    "evidence": null,
    "posted": 1797552000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "requisition not in board search (strike 1/2)",
    "status": "live",
-   "strikes": 0,
+   "strikes": 1,
    "url": "https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Senior-Autonomy-Systems-Engineering-Specialist_R0000398223",
    "v": 1,
    "via": "workday",
@@ -17018,50 +16599,6 @@
    "v": 1,
    "via": "greenhouse",
    "years": "1-2 yrs"
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
-  "category": "AI/ML/Data",
-  "company": "Roblox",
-  "company_url": "https://simplify.jobs/c/Roblox",
-  "date_posted": 1797033600,
-  "experience": null,
-  "family": "ds",
-  "first_seen": 1796947200,
-  "id": "4770e0a218e1",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Mateo, CA",
-   "San Mateo, CA, United States"
-  ],
-  "salary": "$150k/yr",
-  "sources": [
-   "aprameyak",
-   "simplify",
-   "speedyapply",
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "Data Scientist PhD Early Career - Economy",
-  "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
-  "urls": [
-   "https://careers.roblox.com/jobs/8379556?gh_jid=8379556"
-  ],
-  "verification": {
-   "checked": 1798351200,
-   "confirmed": 1798351200,
-   "evidence": null,
-   "posted": 1796950702,
-   "reason": "",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
-   "v": 1,
-   "via": "greenhouse",
-   "years": null
   }
  },
  {
@@ -17456,7 +16993,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -21009,7 +20545,6 @@
   ],
   "salary": "Not listed",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -22493,12 +22028,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
-   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -23375,12 +22908,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
-   "ats",
    "coconight",
    "speedyapply"
   ],
@@ -23549,11 +23080,11 @@
    "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Green-Valley-Arizona/Autonomy-Engineer_R0000408766"
   ],
   "verification": {
-   "checked": 1798135200,
-   "confirmed": 1798135200,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "REQS: This position requires a Bachelor\u2019s degree or foreign equivalent in Mechanical Engineering, Electrical Engineering, Automotive Engineering, Computer Engineering, Computer Science or a related fi",
    "posted": 1796688000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://cat.wd5.myworkdayjobs.com/en-US/caterpillarcareers/job/Green-Valley-Arizona/Autonomy-Engineer_R0000408766",
@@ -23593,11 +23124,11 @@
    "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "or equivalent experience / Master's degree in Computer Science or a related field, or 3 years of professional experience",
    "posted": 1796688000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582",
@@ -24418,11 +23949,11 @@
    "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1796688000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Applied-AI-Engineer-I_R9639",
@@ -24886,11 +24417,11 @@
    "https://astrazeneca.wd3.myworkdayjobs.com/en-US/careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958"
   ],
   "verification": {
-   "checked": 1798272000,
-   "confirmed": 1798272000,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": ": 0-2 years of hands-on experience in Data Science, AI, Machine Learning, Statistics, Computational Biology, Computational Chemistry, Bioinformatics, or Cheminformatics.",
-   "posted": 1796601600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1796650824,
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI---US---Cambridge--MA_R-265958",
@@ -28309,7 +27840,6 @@
   "salary": "$128000 - $316800 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -32462,13 +31992,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "speedyapply"
   ],
@@ -34038,11 +33566,11 @@
    "https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/Data-Scientist_REQ811"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1796256000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/Data-Scientist_REQ811",
@@ -34119,11 +33647,11 @@
    "https://www.dreamworkhq.com/job/d8b40144-aa96-45a5-a866-64a870687d65"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
-   "posted": 1796106565,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1795996800,
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://www.dreamworkhq.com/job/d8b40144-aa96-45a5-a866-64a870687d65",
@@ -35758,7 +35286,6 @@
   "salary": "$128000 - $256000 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -39786,11 +39313,11 @@
    "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
-   "posted": 1795674567,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "posted": 1795564800,
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Generative-AI-for-Physical-AI---PhD-New-College-Grad-2026_JR2016032",
@@ -42884,11 +42411,11 @@
    "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Glasgow/Data---AI-Engineer_R00374265"
   ],
   "verification": {
-   "checked": 1798297200,
-   "confirmed": 1798297200,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1791244800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Leeds/Data---AI-Engineer_R00355262",
@@ -47337,6 +46864,50 @@
    "v": 1,
    "via": "amazon",
    "years": "1 yr"
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+  "category": "AI/ML/Data",
+  "company": "Roblox",
+  "company_url": "https://simplify.jobs/c/Roblox",
+  "date_posted": 1794960000,
+  "experience": null,
+  "family": "ds",
+  "first_seen": 1794873600,
+  "id": "a64e08fa4de4",
+  "is_usa": true,
+  "last_seen": 1798329600,
+  "locations": [
+   "San Mateo, CA",
+   "San Mateo, CA, United States"
+  ],
+  "salary": "$150k/yr",
+  "sources": [
+   "aprameyak",
+   "simplify",
+   "speedyapply",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Data Scientist \u2013 PhD Early Career - Safety",
+  "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+  "urls": [
+   "https://careers.roblox.com/jobs/8384186?gh_jid=8384186"
+  ],
+  "verification": {
+   "checked": 1798351200,
+   "confirmed": 1798351200,
+   "evidence": null,
+   "posted": 1794871843,
+   "reason": "",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://careers.roblox.com/jobs/8384186?gh_jid=8384186",
+   "v": 1,
+   "via": "greenhouse",
+   "years": null
   }
  },
  {
@@ -52283,12 +51854,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
-   "ats",
    "coconight",
    "simplify",
    "vanshb03"
@@ -54772,7 +54341,6 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -58596,6 +58164,79 @@
    "url": "https://techstrasolutions.applytojob.com/apply/h0W1v7gpzI/AI-Engineer",
    "v": 1,
    "via": "page",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+  "category": "AI/ML/Data",
+  "company": "Google",
+  "company_url": "https://simplify.jobs/c/Google",
+  "date_posted": 1794355200,
+  "experience": null,
+  "family": "swe_ml",
+  "first_seen": 1787529600,
+  "id": "c82cf59a26b3",
+  "is_usa": true,
+  "last_seen": 1798329600,
+  "locations": [
+   "Madison, WI",
+   "Seattle, WA",
+   "Raleigh, NC",
+   "San Bruno, CA",
+   "Durham, NC",
+   "Kirkland, WA",
+   "NYC",
+   "Sunnyvale, CA",
+   "Mountain View, CA",
+   "Atlanta, GA",
+   "United States",
+   "Seattle, WA, United States",
+   "San Bruno, CA, United States",
+   "Durham, NC, United States",
+   "Mountain View, CA, United States",
+   "Madison, WI, United States",
+   "Sunnyvale, CA, United States",
+   "Kirkland, WA, United States",
+   "New York, NY, United States",
+   "Atlanta, GA, United States",
+   "Raleigh, NC, United States"
+  ],
+  "salary": "$147000 - $210000",
+  "sources": [
+   "aprameyak",
+   "coconight",
+   "simplify",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Software Engineer - AI/Machine Learning - PhD",
+  "url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+  "urls": [
+   "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+   "https://jobright.ai/jobs/info/6a8d37002f736c304f2a8fef",
+   "https://jobright.ai/jobs/info/6a8d370b581f2d7bfdfe6e44",
+   "https://jobright.ai/jobs/info/6a8d370325fc4e7ae3dbb8cd",
+   "https://jobright.ai/jobs/info/6a8c2330cde3717f9e9bbba0",
+   "https://jobright.ai/jobs/info/6a8c1b02cde3717f9e9bbaca",
+   "https://jobright.ai/jobs/info/6a8c1b2dd34f700f87fcf0dd",
+   "https://jobright.ai/jobs/info/6a8c23291d96e6541c8bf701",
+   "https://jobright.ai/jobs/info/6a8c1b2e4afae74a083520ae",
+   "https://jobright.ai/jobs/info/6a8c233725fc4e7ae3db6ee3",
+   "https://jobright.ai/jobs/info/6a8c1b51d34f700f87fcf0e1"
+  ],
+  "verification": {
+   "checked": 1798336800,
+   "confirmed": 1798336800,
+   "evidence": null,
+   "posted": null,
+   "reason": "on the employer's board",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
+   "v": 1,
+   "via": "google",
    "years": null
   }
  },
@@ -63121,7 +62762,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -67466,7 +67106,7 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA +3",
+   "San Jose, CA +4",
    "San Jose, California"
   ],
   "salary": "$218400 - $387600 annually",
@@ -67561,7 +67201,6 @@
   "salary": "$121,600 - $243,200 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -67605,7 +67244,6 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "vanshb03",
@@ -67819,7 +67457,7 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA / San Jose, California",
+   "San Jose, CA +2",
    "San Jose, California"
   ],
   "salary": "$128000 - $256000 annually",
@@ -67912,9 +67550,10 @@
    "Seattle, WA",
    "Seattle, Washington"
   ],
-  "salary": null,
+  "salary": "$207480 - $368220 annually",
   "sources": [
    "aprameyak",
+   "coconight",
    "vanshb03",
    "zapply"
   ],
@@ -68246,7 +67885,7 @@
   "last_seen": 1798329600,
   "locations": [
    "San Jose, CA",
-   "San Jose, CA / San Jose, California",
+   "San Jose, CA +2",
    "San Jose, California"
   ],
   "salary": "$128000 - $256000 annually",
@@ -69969,7 +69608,6 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -70014,7 +69652,6 @@
   "salary": "$128,000 - $256,000 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -70060,7 +69697,6 @@
   "salary": "$128,000 - $316,800 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -70108,7 +69744,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -70156,7 +69791,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -78518,7 +78152,6 @@
   ],
   "salary": "$108000 - $208800 annually",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -79171,13 +78804,13 @@
    "https://mbda.wd3.myworkdayjobs.com/en-US/virtual-posting/job/Bristol/Computer-Vision-and-Artificial-Intelligence-Engineer---Summer-Placement-2027_R37483-1"
   ],
   "verification": {
-   "checked": 1798336800,
-   "confirmed": 1798336800,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1793232000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
-   "strikes": 1,
+   "strikes": 0,
    "url": "https://mbda.wd3.myworkdayjobs.com/en-US/virtual-posting/job/Bristol/Computer-Vision-and-Artificial-Intelligence-Engineer---Summer-Placement-2027_R37483-1",
    "v": 1,
    "via": "workday",
@@ -79223,6 +78856,46 @@
    "v": 1,
    "via": "greenhouse",
    "years": "1-4 yrs"
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://account.amazon.jobs/jobs/10585203/apply",
+  "category": "Other",
+  "company": "Amazon",
+  "company_url": null,
+  "date_posted": 1792713600,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1792540800,
+  "id": "3305de935287",
+  "is_usa": true,
+  "last_seen": 1798329600,
+  "locations": [
+   "North Reading, Massachusetts, USA"
+  ],
+  "salary": "Not listed",
+  "sources": [
+   "coconight"
+  ],
+  "tier": "bigtech",
+  "title": "Applied Scientist II",
+  "url": "https://account.amazon.jobs/jobs/10585203/apply",
+  "urls": [
+   "https://account.amazon.jobs/jobs/10585203/apply"
+  ],
+  "verification": {
+   "checked": 1798372800,
+   "confirmed": null,
+   "evidence": "- At least 1 year of relevant academic research or industry experience within Robotics, Computer Vision, Machine Learning, Optimization, Manipulation, Perception, Motion Planning and Controls, Movemen",
+   "posted": 1792540800,
+   "reason": "mass closure suppressed (not in search)",
+   "status": "unknown",
+   "strikes": 44,
+   "url": "https://account.amazon.jobs/jobs/10585203/apply",
+   "v": 1,
+   "via": "amazon",
+   "years": "1+ yrs"
   }
  },
  {
@@ -82742,11 +82415,11 @@
    "https://www.dreamworkhq.com/job/80d87561-94e6-43af-a85c-bddeb514afcc"
   ],
   "verification": {
-   "checked": 1798254000,
-   "confirmed": 1798254000,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "2+ years of experience working in software development.",
    "posted": 1791936000,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://harriscomputer.wd3.myworkdayjobs.com/GBS/job/Remote---Costa-Rica/AI-Engineer_R0046936-1",
@@ -86233,7 +85906,6 @@
   ],
   "salary": "$136800 - $277200 annually",
   "sources": [
-   "ats",
    "coconight"
   ],
   "tier": "bigtech",
@@ -86271,13 +85943,11 @@
   "last_seen": 1798329600,
   "locations": [
    "San Diego, CA",
-   "San Diego, CA +2",
-   "San Diego, California, United States of America"
+   "San Diego, CA +2"
   ],
   "salary": "$122574 - $300960 annually",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -86785,10 +86455,10 @@
  {
   "active": true,
   "apply_url": "https://joinbytedance.com/search/7698902624389482757",
-  "category": null,
+  "category": "Other",
   "company": "ByteDance",
   "company_url": null,
-  "date_posted": null,
+  "date_posted": 1792627200,
   "experience": null,
   "family": "ml",
   "first_seen": 1792627200,
@@ -86798,8 +86468,9 @@
   "locations": [
    "San Jose, California"
   ],
-  "salary": null,
+  "salary": "$254400 - $480000 annually",
   "sources": [
+   "coconight",
    "zapply"
   ],
   "tier": "bigtech",
@@ -92846,11 +92517,11 @@
    "https://gdit.wd5.myworkdayjobs.com/en-US/external_career_site/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ229928-2"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "0 + years of related experience",
    "posted": 1796169600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_empl_ref/job/USA-FL-Hurlburt-Field---229-Cody-Ave-FLC017/Data-Scientist_RQ230485",
@@ -94788,13 +94459,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -94835,13 +94504,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "speedyapply"
@@ -98190,7 +97857,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -98229,13 +97895,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -99085,7 +98749,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "speedyapply",
    "wonofakind"
@@ -99133,7 +98796,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -99177,13 +98839,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "speedyapply"
   ],
@@ -100959,7 +100619,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -115775,46 +115434,6 @@
   }
  },
  {
-  "active": true,
-  "apply_url": "https://joinbytedance.com/search/7668365756950137141",
-  "category": null,
-  "company": "ByteDance",
-  "company_url": null,
-  "date_posted": null,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1790812800,
-  "id": "c24b1a6b0a8b",
-  "is_usa": false,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California"
-  ],
-  "salary": null,
-  "sources": [
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD)",
-  "url": "https://joinbytedance.com/search/7668365756950137141",
-  "urls": [
-   "https://joinbytedance.com/search/7668365756950137141"
-  ],
-  "verification": {
-   "checked": 1798351200,
-   "confirmed": 1798351200,
-   "evidence": null,
-   "posted": null,
-   "reason": "posting page renders its title",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://joinbytedance.com/search/7668365756950137141",
-   "v": 1,
-   "via": "bytedance",
-   "years": null
-  }
- },
- {
   "active": false,
   "apply_url": "https://equifax.wd5.myworkdayjobs.com/External/job/USA---Georgia---Alpharetta---30005/Generative-AI-Engineer_J00179159",
   "category": "ai_first",
@@ -129178,12 +128797,10 @@
   "is_usa": false,
   "last_seen": 1798329600,
   "locations": [
-   "Singapore",
-   "Singapore, Singapore, Singapore"
+   "Singapore"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "speedyapply"
   ],
   "tier": "bigtech",
@@ -129203,49 +128820,6 @@
    "url": "https://lifeattiktok.com/search/7688653987118106933",
    "v": 1,
    "via": "tiktok",
-   "years": null
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://account.amazon.jobs/jobs/10558915/apply",
-  "category": null,
-  "company": "Amazon",
-  "company_url": null,
-  "date_posted": 1790208000,
-  "experience": null,
-  "family": "swe_ml",
-  "first_seen": 1790208000,
-  "id": "8294107e7dca",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "Austin, Texas, USA",
-   "Seattle, Washington, USA",
-   "New York, New York, USA",
-   "Cupertino, California, USA"
-  ],
-  "salary": null,
-  "sources": [
-   "ats"
-  ],
-  "tier": "bigtech",
-  "title": "Software Development Engineer I, Annapurna Labs, Early Career - 2027",
-  "url": "https://account.amazon.jobs/jobs/10558915/apply",
-  "urls": [
-   "https://account.amazon.jobs/jobs/10558915/apply"
-  ],
-  "verification": {
-   "checked": 1798372800,
-   "confirmed": 1798372800,
-   "evidence": null,
-   "posted": 1790208000,
-   "reason": "",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://account.amazon.jobs/jobs/10558915/apply",
-   "v": 1,
-   "via": "amazon",
    "years": null
   }
  },
@@ -134539,12 +134113,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Los Angeles, CA",
-   "Los Angeles, California, United States of America"
+   "Los Angeles, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
-   "ats",
    "speedyapply"
   ],
   "tier": "bigtech",
@@ -136726,7 +136298,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "speedyapply",
@@ -147685,58 +147256,6 @@
    "v": 1,
    "via": "workday",
    "years": "2 yrs"
-  }
- },
- {
-  "active": true,
-  "apply_url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
-  "category": "AI/ML/Data",
-  "company": "Google",
-  "company_url": "https://simplify.jobs/c/Google",
-  "date_posted": 1789344000,
-  "experience": null,
-  "family": "swe_ml",
-  "first_seen": 1787529600,
-  "id": "c82cf59a26b3",
-  "is_usa": true,
-  "last_seen": 1798329600,
-  "locations": [
-   "Madison, WI",
-   "Seattle, WA",
-   "Raleigh, NC",
-   "San Bruno, CA",
-   "Durham, NC",
-   "Kirkland, WA",
-   "NYC",
-   "Sunnyvale, CA",
-   "Mountain View, CA",
-   "Atlanta, GA",
-   "United States"
-  ],
-  "salary": null,
-  "sources": [
-   "aprameyak",
-   "simplify",
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "Software Engineer - AI/Machine Learning - PhD",
-  "url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
-  "urls": [
-   "https://www.google.com/about/careers/applications/jobs/results/123087196289671878"
-  ],
-  "verification": {
-   "checked": 1798336800,
-   "confirmed": 1798336800,
-   "evidence": null,
-   "posted": null,
-   "reason": "on the employer's board",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://www.google.com/about/careers/applications/jobs/results/123087196289671878",
-   "v": 1,
-   "via": "google",
-   "years": null
   }
  },
  {
@@ -161549,10 +161068,10 @@
  {
   "active": true,
   "apply_url": "https://joinbytedance.com/search/7672392998192154885",
-  "category": null,
+  "category": "Other",
   "company": "ByteDance",
   "company_url": null,
-  "date_posted": null,
+  "date_posted": 1789084800,
   "experience": null,
   "family": "ml",
   "first_seen": 1789084800,
@@ -161562,8 +161081,9 @@
   "locations": [
    "Seattle, Washington"
   ],
-  "salary": null,
+  "salary": "$153900 - $300960 annually",
   "sources": [
+   "coconight",
    "zapply"
   ],
   "tier": "bigtech",
@@ -169012,46 +168532,6 @@
  },
  {
   "active": true,
-  "apply_url": "https://joinbytedance.com/search/7671103763276663045",
-  "category": null,
-  "company": "ByteDance",
-  "company_url": null,
-  "date_posted": null,
-  "experience": null,
-  "family": "ml",
-  "first_seen": 1788998400,
-  "id": "f3be1e3bea14",
-  "is_usa": false,
-  "last_seen": 1798329600,
-  "locations": [
-   "San Jose, California"
-  ],
-  "salary": null,
-  "sources": [
-   "zapply"
-  ],
-  "tier": "bigtech",
-  "title": "Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
-  "url": "https://joinbytedance.com/search/7671103763276663045",
-  "urls": [
-   "https://joinbytedance.com/search/7671103763276663045"
-  ],
-  "verification": {
-   "checked": 1798351200,
-   "confirmed": 1798351200,
-   "evidence": null,
-   "posted": null,
-   "reason": "posting page renders its title",
-   "status": "live",
-   "strikes": 0,
-   "url": "https://joinbytedance.com/search/7671103763276663045",
-   "v": 1,
-   "via": "bytedance",
-   "years": null
-  }
- },
- {
-  "active": true,
   "apply_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267",
   "category": null,
   "company": "NVIDIA",
@@ -174192,6 +173672,88 @@
   }
  },
  {
+  "active": true,
+  "apply_url": "https://joinbytedance.com/search/7668365756950137141",
+  "category": "Infrastructure / Systems",
+  "company": "ByteDance",
+  "company_url": null,
+  "date_posted": 1788652800,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1790812800,
+  "id": "c24b1a6b0a8b",
+  "is_usa": false,
+  "last_seen": 1798329600,
+  "locations": [
+   "San Jose, California"
+  ],
+  "salary": "$162000 - $316800 annually",
+  "sources": [
+   "coconight",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD)",
+  "url": "https://joinbytedance.com/search/7668365756950137141",
+  "urls": [
+   "https://joinbytedance.com/search/7668365756950137141"
+  ],
+  "verification": {
+   "checked": 1798351200,
+   "confirmed": 1798351200,
+   "evidence": null,
+   "posted": null,
+   "reason": "posting page renders its title",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://joinbytedance.com/search/7668365756950137141",
+   "v": 1,
+   "via": "bytedance",
+   "years": null
+  }
+ },
+ {
+  "active": true,
+  "apply_url": "https://joinbytedance.com/search/7671103763276663045",
+  "category": "Other",
+  "company": "ByteDance",
+  "company_url": null,
+  "date_posted": 1788652800,
+  "experience": null,
+  "family": "ml",
+  "first_seen": 1788998400,
+  "id": "f3be1e3bea14",
+  "is_usa": false,
+  "last_seen": 1798329600,
+  "locations": [
+   "San Jose, California"
+  ],
+  "salary": "$162000 - $316800 annually",
+  "sources": [
+   "coconight",
+   "zapply"
+  ],
+  "tier": "bigtech",
+  "title": "Visual Generation & Multimodal Evaluation Researcher Graduate (AML-Ark-US) - 2027 Start (PhD)",
+  "url": "https://joinbytedance.com/search/7671103763276663045",
+  "urls": [
+   "https://joinbytedance.com/search/7671103763276663045"
+  ],
+  "verification": {
+   "checked": 1798351200,
+   "confirmed": 1798351200,
+   "evidence": null,
+   "posted": null,
+   "reason": "posting page renders its title",
+   "status": "live",
+   "strikes": 0,
+   "url": "https://joinbytedance.com/search/7671103763276663045",
+   "v": 1,
+   "via": "bytedance",
+   "years": null
+  }
+ },
+ {
   "active": false,
   "apply_url": "http://omegahires.applytojob.com/apply/DyzLqajYUl/AI-Engineer",
   "category": "AI/ML",
@@ -178655,11 +178217,11 @@
    "https://medline.wd5.myworkdayjobs.com/en-US/medline/job/Pune/Sr-Assoc-Developer-IT_R2615946"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": "1-3 years of experience in data science, machine learning, or AI-related roles.",
    "posted": 1788134400,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/medline/job/Pune/Sr-Assoc-Developer-IT_R2615946",
@@ -179083,7 +178645,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "speedyapply",
    "wonofakind"
@@ -180607,13 +180168,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "vanshb03"
   ],
@@ -180652,13 +180211,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -180937,7 +180494,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -184202,11 +183758,11 @@
    "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Science--Master-s-degree---2027-Grads-_R000157919"
   ],
   "verification": {
-   "checked": 1798178400,
-   "confirmed": 1798178400,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1792713600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "",
    "status": "live",
    "strikes": 0,
    "url": "https://pg.wd5.myworkdayjobs.com/1000/job/CINCINNATI-GENERAL-OFFICES/Data-Science--Master-s-degree---2027-Grads-_R000157919",
@@ -184635,11 +184191,11 @@
    "https://go.vansh.nyc/Pj"
   ],
   "verification": {
-   "checked": 1798149600,
-   "confirmed": 1798149600,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1792713600,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "posting page renders",
    "status": "live",
    "strikes": 0,
    "url": "https://go.vansh.nyc/Pj",
@@ -184662,13 +184218,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -185491,13 +185045,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -188462,7 +188014,6 @@
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -189006,13 +188557,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -189673,7 +189222,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -189713,13 +189261,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -189757,13 +189303,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -189972,7 +189516,6 @@
   "salary": "$122K/yr - $243K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190049,13 +189592,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -190258,7 +189799,6 @@
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -190304,7 +189844,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190345,13 +189884,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -190395,7 +189932,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190434,13 +189970,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -190478,13 +190012,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -190528,7 +190060,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190573,7 +190104,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190868,7 +190398,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -190955,7 +190484,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -191002,7 +190530,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -191520,13 +191047,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -192914,7 +192439,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -193988,7 +193512,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -194884,13 +194407,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -194974,7 +194495,6 @@
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -195019,7 +194539,6 @@
   "salary": "$202k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -195066,7 +194585,6 @@
   "salary": "$128K/yr - $317K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -195868,13 +195386,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -195919,7 +195435,6 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -195958,13 +195473,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -196002,13 +195515,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -196093,7 +195604,6 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -196138,7 +195648,6 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -197477,13 +196986,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify"
   ],
@@ -197528,7 +197035,6 @@
   "salary": "$95K/yr - $216K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -197574,7 +197080,6 @@
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify",
    "wonofakind"
   ],
@@ -197612,13 +197117,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -198795,13 +198298,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -198838,12 +198339,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -198880,12 +198379,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -198922,12 +198419,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -199006,13 +198501,11 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
    "aprameyak",
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -199056,7 +198549,6 @@
   "salary": "$128K/yr - $256K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -199102,7 +198594,6 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -199264,12 +198755,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -199312,7 +198801,6 @@
   "salary": "$200k/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -199351,12 +198839,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "San Jose, CA",
-   "San Jose, California, United States of America"
+   "San Jose, CA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -199393,12 +198879,10 @@
   "is_usa": true,
   "last_seen": 1798329600,
   "locations": [
-   "Seattle, WA",
-   "Seattle, Washington, United States of America"
+   "Seattle, WA"
   ],
   "salary": null,
   "sources": [
-   "ats",
    "simplify"
   ],
   "tier": "bigtech",
@@ -199442,7 +198926,6 @@
   "salary": "$128K/yr - $256K/yr",
   "sources": [
    "aprameyak",
-   "ats",
    "coconight",
    "simplify",
    "wonofakind"
@@ -204696,11 +204179,11 @@
    "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Data-Scientist-I--DSAP-_R116014-1"
   ],
   "verification": {
-   "checked": 1798246800,
-   "confirmed": 1798246800,
+   "checked": 1798376400,
+   "confirmed": 1798376400,
    "evidence": null,
    "posted": 1785196800,
-   "reason": "recheck failed: blocked: HTTP 429",
+   "reason": "found by board search",
    "status": "live",
    "strikes": 0,
    "url": "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Alpharetta-GA/Data-Scientist-I--DSAP-_R116014-1",
