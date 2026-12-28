@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**218** open roles
+**217** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-28 03:19 UTC_
+_Last refreshed: 2026-12-28 11:57 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,7 +25,7 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
+| **Axos** | AI Engineer | HQ - San Diego, CA +3 +2 | **today** | [Apply](https://axos.wd5.myworkdayjobs.com/axos/job/hq---san-diego-ca/ai-engineer_jr6032-1) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) | Seattle, Washington | **1d** | [Apply](https://joinbytedance.com/search/7675472998912051461) |
 | **Tapestry** | 2027 PhD Resident, Machine Learning & Optimization | Mountain View, CA ( | **2d** | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002) |
 | **[QinetiQ](https://simplify.jobs/c/QinetiQ)** | Data Scientist Graduate | Malvern, UK / Farnborough, UK | **2d** | [Apply](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) |
@@ -44,7 +44,7 @@ cliff after the first few days of a posting being live.
 | **[BarmeniaGothaer](https://www.barmeniagothaer.de)** | Data Scientist / AI Engineer Claims | Köln, Germany | **4d** | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000168766594-data-scientist-ai-engineer-claims?oga=true) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - NLP/LLM - 2027 New Grad | Beijing, China | **4d** | [Apply](https://jobs.apple.com/en-us/details/200702747-0351) |
 | **[KLA](https://www.kla.com)** | AI/ML Engineer 3 | Chennai, India | **4d** | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/AI-ML-Engineer-3_2643093-1) |
-| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **4d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
+| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **5d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **[Manulife Financial](https://simplify.jobs/c/Manulife-Financial)** | Associate Data Scientist | Toronto, ON, Canada | **5d** | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149) |
 | **Apple** | Machine Learning Engineer - NLP/LLM (2027 New Grad) | Beijing | **5d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad) |
 | **[Mistral AI](https://simplify.jobs/c/Mistral-AI)** | Applied Scientist | London, UK / Île-de-France, France | **5d** | [Apply](https://jobs.ashbyhq.com/mistral.ai/538da5e5-3f09-4eeb-8df2-07667a4161dd/application?embed=true) |
@@ -85,13 +85,12 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) | Seattle, Washington | **1d** | [Apply](https://joinbytedance.com/search/7675472998912051461) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start | Seattle, WA (+10 others) | **3d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) |
 | **ByteDance** | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, California | **4d** | [Apply](https://joinbytedance.com/search/7668862426676775173) |
 | **Amazon** | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | US, WA, Seattle | **4d** | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - NLP/LLM - 2027 New Grad | Beijing, China | **4d** | [Apply](https://jobs.apple.com/en-us/details/200702747-0351) |
-| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **4d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
+| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **5d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **Apple** | Machine Learning Engineer - NLP/LLM (2027 New Grad) | Beijing | **5d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-nlp-llm-2027-new-grad) |
 | **Apple** | Machine Learning Engineer - LLM/Agentic AI (2027 New Grad) | Beijing | **5d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **6d** | [Apply](https://jobs.apple.com/en-us/details/200698338/ai-ml-engineering-retail-marcom-engineering) |
@@ -99,7 +98,6 @@ and autonomy set.
 | **[Intel](https://www.intel.com)** | AI Frameworks Engineer | Folsom, CA +1 | 9d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | 10d | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | 10d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
-| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | 10d | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | 11d | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | 11d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | 11d | [Apply](https://jobs.apple.com/en-us/details/200700410) |
@@ -131,6 +129,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer, Data Lake Infrastructure & Data Analytics Graduate (AML-Ark-US) - 2027 Start... | Seattle, Washington | 82d | [Apply](https://joinbytedance.com/search/7672398686110910773) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control) - 2027 Start (PhD) | San Jose, California | 87d | [Apply](https://joinbytedance.com/search/7675473897004861749) |
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | San Jose, California / Seattle, Washington | 88d | [Apply](https://joinbytedance.com/search/7673264681083898165) |
+| **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 88d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 <!-- TABLE_BIGTECH_END -->
 
 ---
@@ -164,6 +163,7 @@ new grads.
 <!-- TABLE_OTHER_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **Axos** | AI Engineer | HQ - San Diego, CA +3 +2 | **today** | [Apply](https://axos.wd5.myworkdayjobs.com/axos/job/hq---san-diego-ca/ai-engineer_jr6032-1) |
 | **Tapestry** | 2027 PhD Resident, Machine Learning & Optimization | Mountain View, CA ( | **2d** | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002) |
 | **[QinetiQ](https://simplify.jobs/c/QinetiQ)** | Data Scientist Graduate | Malvern, UK / Farnborough, UK | **2d** | [Apply](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) |
 | **Amazon.com Services LLC** | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Bellevue, WA (+4 others) | **2d** | [Apply](https://atoz.amazon/en-us/jobs/job/10637561) |
@@ -317,7 +317,6 @@ new grads.
 | **[Cambridge Consultants](https://simplify.jobs/c/Cambridge-Consultants)** | Graduate Human-Centric AI Engineer | United Kingdom | 88d | [Apply](https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971959101) |
 | **OneStream** | AI Engineer | Birmingham +3 | 88d | [Apply](https://job-boards.greenhouse.io/onestream/jobs/4424953009) |
 | **Schrödinger** | Scientific Machine Learning Engineer | New York | 89d | [Apply](https://job-boards.greenhouse.io/schrdinger/jobs/8008663003) |
-| **[Quantcast](https://simplify.jobs/c/Quantcast)** | Machine Learning Engineer | London, UK / London, United Kingdom | 89d | [Apply](https://jobs.ashbyhq.com/quantcast/c7c68a81-188a-463c-96b7-0bdfac6be655/application?embed=true) |
 | **[DBS Bank](https://www.dbs.com)** | 2027 Management Associate Programme - Technology and AI & Data Science | Singapore | 93d | [Apply](https://dbs.wd3.myworkdayjobs.com/en-US/dbs_careers/job/Singapore---Central/XMLNAME-2027-Management-Associate-Programme--Technology-and-AI---Data-Science-_WD88186) |
 | **[Ema](https://simplify.jobs/c/Ema)** | Software Engineer - Machine Learning | Vancouver, BC, Canada / Vancouver, BC | 97d | [Apply](https://jobs.ashbyhq.com/ema/85fe8e2a-c480-4a3b-8f31-ef231ad21f8c/application?embed=true) |
 <!-- TABLE_OTHER_END -->
