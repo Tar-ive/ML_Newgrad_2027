@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**216** open roles
+**218** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-28 02:59 UTC_
+_Last refreshed: 2026-12-28 03:19 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,6 +25,7 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) | Seattle, Washington | **1d** | [Apply](https://joinbytedance.com/search/7675472998912051461) |
 | **Tapestry** | 2027 PhD Resident, Machine Learning & Optimization | Mountain View, CA ( | **2d** | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002) |
 | **[QinetiQ](https://simplify.jobs/c/QinetiQ)** | Data Scientist Graduate | Malvern, UK / Farnborough, UK | **2d** | [Apply](https://careers.qinetiq.com/job/Farnborough-Data-Science-Graduate,-Farnborough-or-Malvern-UKI-2027-Engl/1466762933/?ats=successfactors) |
@@ -84,6 +85,7 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) | Seattle, Washington | **1d** | [Apply](https://joinbytedance.com/search/7675472998912051461) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start | Seattle, WA (+10 others) | **3d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) |
 | **ByteDance** | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, California | **4d** | [Apply](https://joinbytedance.com/search/7668862426676775173) |
@@ -97,6 +99,7 @@ and autonomy set.
 | **[Intel](https://www.intel.com)** | AI Frameworks Engineer | Folsom, CA +1 | 9d | [Apply](https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | 10d | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | 10d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
+| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | 10d | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | 11d | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | 11d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | 11d | [Apply](https://jobs.apple.com/en-us/details/200700410) |
