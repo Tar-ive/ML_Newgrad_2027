@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**206** open roles
+**207** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-29 04:49 UTC_
+_Last refreshed: 2026-12-29 13:46 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,6 +25,7 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **Jane Street** | Machine Learning Talk at UChicago · Jan 11, 2027 | Chicago | **today** | [Apply](https://www.janestreet.com/join-jane-street/programs-and-events) |
 | **Axos** | AI Engineer | HQ - San Diego, CA +3 +2 | **1d** | [Apply](https://axos.wd5.myworkdayjobs.com/axos/job/hq---san-diego-ca/ai-engineer_jr6032-1) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD) | Seattle, WA (+11 others) | **1d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-0mv33kkgvc9rpfx0) |
 | **Artellence** | Strong junior Machine learning engineer | Ukraine | **1d** | [Apply](https://djinni.co/jobs/863743-strong-junior-machine-learning-engineer/) |
@@ -45,7 +46,7 @@ cliff after the first few days of a posting being live.
 | **[BarmeniaGothaer](https://www.barmeniagothaer.de)** | Data Scientist / AI Engineer Claims | Köln, Germany | **5d** | [Apply](https://jobs.smartrecruiters.com/BarmeniaGothaerAG/744000168766594-data-scientist-ai-engineer-claims?oga=true) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - NLP/LLM - 2027 New Grad | Beijing, China | **5d** | [Apply](https://jobs.apple.com/en-us/details/200702747-0351) |
 | **[KLA](https://www.kla.com)** | AI/ML Engineer 3 | Chennai, India | **5d** | [Apply](https://kla.wd1.myworkdayjobs.com/en-US/search/job/Chennai-India/AI-ML-Engineer-3_2643093-1) |
-| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **5d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
+| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **6d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **[Manulife Financial](https://simplify.jobs/c/Manulife-Financial)** | Associate Data Scientist | Toronto, ON, Canada | **6d** | [Apply](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Associate-Data-Scientist_JR26120149) |
 | **[Mistral AI](https://simplify.jobs/c/Mistral-AI)** | Applied Scientist | London, UK / Île-de-France, France | **6d** | [Apply](https://jobs.ashbyhq.com/mistral.ai/538da5e5-3f09-4eeb-8df2-07667a4161dd/application?embed=true) |
 | **Apple** | Machine Learning Engineer - LLM/Agentic AI (2027 New Grad) | Beijing | **6d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad) |
@@ -86,7 +87,7 @@ and autonomy set.
 | **ByteDance** | AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD) | San Jose, California | **5d** | [Apply](https://joinbytedance.com/search/7668862426676775173) |
 | **Amazon** | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | US, WA, Seattle | **5d** | [Apply](https://www.amazon.jobs/en/jobs/10637561/software-development-engineer-machine-learning-automated-reasoning-early-career-2027-us) |
 | **[Apple](https://www.apple.com)** | Machine Learning Engineer - NLP/LLM - 2027 New Grad | Beijing, China | **5d** | [Apply](https://jobs.apple.com/en-us/details/200702747-0351) |
-| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **5d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
+| **Adobe** | 2027 University Graduate - Research Scientist | Seattle | **6d** | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist_R173591) |
 | **Apple** | Machine Learning Engineer - LLM/Agentic AI (2027 New Grad) | Beijing | **6d** | [Apply](https://jobs.apple.com/en-us/details/200702747/machine-learning-engineer-llm-agentic-ai-2027-new-grad) |
 | **Apple** | AI/ML Engineering, Retail & Marcom Engineering | Sunnyvale | **7d** | [Apply](https://jobs.apple.com/en-us/details/200698338/ai-ml-engineering-retail-marcom-engineering) |
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | 11d | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
@@ -123,6 +124,7 @@ and autonomy set.
 | **ByteDance** | Research Engineer, Data Lake Infrastructure & Data Analytics Graduate (AML-Ark-US) - 2027 Start... | Seattle, Washington | 83d | [Apply](https://joinbytedance.com/search/7672398686110910773) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control) - 2027 Start (PhD) | San Jose, California | 88d | [Apply](https://joinbytedance.com/search/7675473897004861749) |
 | **ByteDance** | Research Engineer Graduate (Seed Model - AI Foundation Model Infrastructure) - 2027 Start (PhD) | San Jose, California / Seattle, Washington | 89d | [Apply](https://joinbytedance.com/search/7673264681083898165) |
+| **ByteDance** | Research Scientist Graduate (Distributed NoSQL Database Systems) - 2027 Start (PhD) | San Jose, California | 89d | [Apply](https://joinbytedance.com/search/7668365756950137141) |
 <!-- TABLE_BIGTECH_END -->
 
 ---
@@ -134,8 +136,8 @@ Quant research and ML roles at trading firms. These pay the most and close the f
 <!-- TABLE_QUANT_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
+| **Jane Street** | Machine Learning Talk at UChicago · Jan 11, 2027 | Chicago | **today** | [Apply](https://www.janestreet.com/join-jane-street/programs-and-events) |
 | **D. E. Shaw** | Quantitative Researcher | New York | **5d** | [Apply](https://www.deshaw.com/careers/quantitative-researcher-2636) |
-| **[AQR](https://careers.aqr.com)** | Engineering - Quant Research Development - PI Analytics- Analyst | Bengaluru, India | 27d | [Apply](https://careers.aqr.com/jobs?gh_jid=8432928&gh_jid=8432928) |
 | **DRW** | Research Engineer (Options) | Chicago | 35d | [Apply](https://job-boards.greenhouse.io/drweng/jobs/8414528) |
 | **Jane Street** | Machine Learning Engineer | New York / NYC | 46d | [Apply](https://www.janestreet.com/join-jane-street/position/8611307002) |
 | **DRW** | Quantitative Researcher | Chicago, New York | 46d | [Apply](https://www.drw.com/work-at-drw/listings/quantitative-researcher-3481214) |
