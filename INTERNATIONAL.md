@@ -7,12 +7,12 @@ down from the general new-grad lists so you are not scrolling past 3,000 backend
 to find the twelve that train models.
 
 <!-- COUNT_START -->
-**209** open roles
+**206** open roles
 <!-- COUNT_END -->
 outside the US · [🇺🇸 US roles](/README.md) · **refreshed hourly**
 
 <!-- UPDATED_START -->
-_Last refreshed: 2026-12-29 01:18 UTC_
+_Last refreshed: 2026-12-29 04:49 UTC_
 <!-- UPDATED_END -->
 
 ---
@@ -25,8 +25,6 @@ cliff after the first few days of a posting being live.
 <!-- TABLE_NEW_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | **today** | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **Axos** | AI Engineer | HQ - San Diego, CA +3 +2 | **1d** | [Apply](https://axos.wd5.myworkdayjobs.com/axos/job/hq---san-diego-ca/ai-engineer_jr6032-1) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD) | Seattle, WA (+11 others) | **1d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-0mv33kkgvc9rpfx0) |
 | **Artellence** | Strong junior Machine learning engineer | Ukraine | **1d** | [Apply](https://djinni.co/jobs/863743-strong-junior-machine-learning-engineer/) |
@@ -82,8 +80,6 @@ and autonomy set.
 <!-- TABLE_BIGTECH_START -->
 | Company | Role | Location | Posted | Apply |
 |---|---|---|---|---|
-| **NVIDIA** | AI Research Scientist - New College Grad 2027 | US, CA, Santa Clara | **today** | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) |
-| **TikTok** | Backend Software Engineer Graduate (Multimedia Platform) - 2027 Start (BS/MS) | Sydney, New South Wales, Australia | **today** | [Apply](https://lifeattiktok.com/search/7657821105365027077) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD) | Seattle, WA (+11 others) | **1d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-0mv33kkgvc9rpfx0) |
 | **ByteDance** | Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD) | Seattle, Washington | **2d** | [Apply](https://joinbytedance.com/search/7675472998912051461) |
 | **TikTok** | Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start | Seattle, WA (+10 others) | **4d** | [Apply](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) |
@@ -96,7 +92,6 @@ and autonomy set.
 | **Amazon** | Software Engineer I, Product Engineering - Discovery & Recommendations | US, CA, San Francisco | 11d | [Apply](https://www.amazon.jobs/en/jobs/10633738/software-engineer-i-product-engineering-discovery-recommendations) |
 | **[Google](https://www.google.com)** | Research Scientist - Quantum Error Correction - Quantum AI | Goleta, CA +3 | 11d | [Apply](https://www.google.com/about/careers/applications/jobs/results/94903870806729414) |
 | **[NVIDIA](https://www.nvidia.com)** | Developer Technology Engineer - AI - New College Grad 2026 | Santa Clara, CA +5 | 11d | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
-| **Amazon** | Software Development Engineer, ROBOTICS, Early Career - 2027 | Toronto, Ontario, CAN | 11d | [Apply](https://account.amazon.jobs/jobs/10633466/apply) |
 | **Apple** | AIML - Machine Learning Research | Cupertino | 12d | [Apply](https://jobs.apple.com/en-us/details/200666843/aiml-machine-learning-research) |
 | **Nvidia** | Developer Technology Engineer, AI - New College Grad 2026 | US, CA, Santa Clara +4 | 12d | [Apply](https://nvidia.wd5.myworkdayjobs.com/NvidiaExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) |
 | **[Apple](https://simplify.jobs/c/Apple)** | AI/ML Resident - Machine Learning Research | SF | 12d | [Apply](https://jobs.apple.com/en-us/details/200700410) |
@@ -190,6 +185,7 @@ new grads.
 | **[Axel Springer](https://www.axelspringer.com)** | Data Scientist - m/w/d | Berlin, Germany | **7d** | [Apply](https://jobs.smartrecruiters.com/AxelSpringerNewsMediaNational/744000168252758-data-scientist-m-w-d-?oga=true) |
 | **VeraData** | Junior Data Scientist | Europe | 8d | [Apply](https://djinni.co/jobs/258565-junior-data-scientist/) |
 | **[Actively AI](https://simplify.jobs/c/Actively-AI)** | Applied Research Engineer New Grad | NYC | 9d | [Apply](http://www.actively.ai/careers?gh_jid=5516477008) |
+| **[Citi](https://www.citigroup.com)** | BANAMEX Analista de Advanced Analytics y Machine Learning | Mexico City, Mexico | 10d | [Apply](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Ciudad-De-Mexico-Distrito-Federal-Mexico/BANAMEX-Analista-de-Advanced-Analytics-y-Machine-Learning_261008163) |
 | **[Havas](https://www.havas.com/)** | Junior Data Scientist - all gender | Düsseldorf, Germany | 10d | [Apply](https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/XMLNAME--Junior--Data-Scientist--all-gender-_JR0102339-1) |
 | **[Havas](https://www.havas.com/)** | Junior Data Scientist - all gender mit Schwerpunkt UI/UX | Düsseldorf, Germany | 10d | [Apply](https://havas.wd3.myworkdayjobs.com/en-US/groupexternalcareersite/job/Dsseldorf/XMLNAME--Junior--Data-Scientist--all-gender--mit-Schwerpunkt-UI-UX_JR0102341-1) |
 | **[Bosch](https://www.bosch.com/)** | PhD - Holistic Explainable AI for Multimodal Medical Diagnostic Systems | Renningen, Germany | 10d | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000167858999-phd-holistic-explainable-ai-for-multimodal-medical-diagnostic-systems?oga=true) |
@@ -218,7 +214,6 @@ new grads.
 | **[Continental AG](https://www.continental.com)** | Bachelor angewandte Mathematik & Data Science - Fachrichtung Technomathematik ab 01.09.2027 - m/w/d - Tires | Hannover, Germany | 14d | [Apply](https://jobs.smartrecruiters.com/Continental/744000166941574-bachelor-angewandte-mathematik-data-science-fachrichtung-technomathematik-ab-01-09-2027-m-w-d-tires?oga=true) |
 | **Provectus** | Junior AI Engineer | New York | 15d | [Apply](https://jobs.lever.co/provectus/0ace7e70-b83d-44e1-b895-b9176662fbf2) |
 | **Caterpillar** | Autonomy Systems Engineering Specialist | East Peoria Illinois | 16d | [Apply](https://cat.wd5.myworkdayjobs.com/caterpillarcareers/job/East-Peoria-Illinois/Senior-Autonomy-Systems-Engineering-Specialist_R0000398223) |
-| **Atoms** | New Grad: AI Researcher | San Francisco, CA +2 / San Francisco, CA / Mountain View, CA | 17d | [Apply](https://go.vansh.nyc/1Yu) |
 | **Invesco** | Quantitative Researcher | Atlanta, Georgia | 17d | [Apply](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Quantitative-Researcher_R-15755-1) |
 | **Psu** | Research Data Scientist | Penn State University Park | 18d | [Apply](https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/Research-Data-Scientist_REQ_0000084689-2) |
 | **GlobalFoundries** | AI/ML Device Modeling Engineer (2027 New College Graduate) | Illinois (+1 other) | 18d | [Apply](https://careers.gf.com/careers/job/563980770945693-ai-ml-device-modeling-engineer-2027-new-college-graduate--austin-texas-united-states-of-america) |
